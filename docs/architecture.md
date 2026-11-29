@@ -1,6 +1,7 @@
-# CLAUDE.md
+# Architecture
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+How CheevosRoms is put together, the dev workflow, and the operational
+gotchas you need to know to work on it.
 
 ## What this is
 
@@ -38,7 +39,7 @@ CI (`.github/workflows/ci.yml`):
 
 - Integration branch: `dev`. Work branches come off `dev` and PR into `dev`, never `main`. `main` only moves when a release PR `dev → main` is cut.
 - Release PRs get squash-merged into `main`, so `main` ends up with a commit `dev` doesn't have and the *next* release PR conflicts. Fix: on a branch from `dev`, merge `origin/main` keeping `dev`'s side, and PR it to `dev` **as a merge commit** (not squash).
-- Commits: Conventional Commits, `tipo(scope): descripción` (`fix`, `feat`, `refactor`, `docs`, …).
+- Commits: Conventional Commits, `type(scope): description` (`fix`, `feat`, `refactor`, `docs`, …).
 
 ## Architecture — console app (`src/`)
 
@@ -79,7 +80,7 @@ See `Data/README.md` for every file. Key points:
 - `Data/TamperMonkeyRetroachievements.json` is the canonical dataset: `{ game_id: [ { HASH: rom_path } ] }`. The `rom_path` root folder encodes the console (`SNES-Super Famicom/...`, `PlayStation 2/...`) — `src/` and `api/` parse that instead of a console field. The parent folder is the game name the web shows.
 - When a console's archive.org source dies, `scripts/sync_source.py` matches our hashes against a replacement item by **hash** and writes `Data/<label>_source_override.json` (`rom_path → file in the new item`) plus `Data/<label>_missing_sources.txt`. The generator for that console reads the override; `rom_path`s in the dataset stay untouched. SNES works this way.
 - `Data/retroachievements_metadata.json` does **not** update itself: rerun `scripts/sync_games_metadata.py` after changing the dataset, or new games show up without covers.
-- Adding games or a new console: `docs/agregar-fuente-de-juegos.md`.
+- Adding games or a new console: `docs/adding-a-game-source.md`.
 
 ## RetroAchievements API and archive.org
 
