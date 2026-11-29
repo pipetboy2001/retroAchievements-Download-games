@@ -1,63 +1,68 @@
-# Contribuir
+# Contributing
 
-Gracias por el interés en contribuir a CheevosRoms. Esta
-guía resume cómo está organizado el flujo de trabajo del repo.
+Thanks for your interest in contributing to CheevosRoms. This guide
+summarizes how the repo's workflow is organized. For an overview of how
+the codebase is put together, see [docs/architecture.md](docs/architecture.md).
 
-## Flujo de ramas
+## Branching workflow
 
-- La rama de integración es **`dev`**, no `main`. Todas las ramas de trabajo
-  salen de `dev` y hacen Pull Request hacia `dev`.
-- `main` se actualiza solo cuando se corta un release con cambios ya
-  probados en `dev` — no abras PRs directamente contra `main`.
+- The integration branch is **`dev`**, not `main`. All work branches come
+  off `dev` and open Pull Requests against `dev`.
+- `main` only updates when a release is cut with changes already tested
+  on `dev` — don't open PRs directly against `main`.
 
 ```bash
 git checkout dev
 git pull
-git checkout -b tipo/nombre-descriptivo
-# ... tus cambios ...
-git push origin tipo/nombre-descriptivo
-# abrí el PR con base dev
+git checkout -b type/short-descriptive-name
+# ... your changes ...
+git push origin type/short-descriptive-name
+# open the PR with base dev
 ```
 
-## Mensajes de commit
+## Commit messages
 
-Formato [Conventional Commits](https://www.conventionalcommits.org/):
-`tipo(scope): descripción`.
+[Conventional Commits](https://www.conventionalcommits.org/) format:
+`type(scope): description`.
 
-Tipos usados en este repo: `feat`, `fix`, `refactor`, `docs`, `chore`,
-`test`, `ci`. Ejemplos reales:
+Types used in this repo: `feat`, `fix`, `refactor`, `docs`, `chore`,
+`test`, `ci`. Real examples:
 
 ```
-feat(metadata): actualizar la metada wii-gamecube
-fix(mobile): corregir overflow del buscador
-ci: agregar workflow de lint + typecheck + build
+feat(metadata): update wii-gamecube metadata
+fix(mobile): fix search bar overflow
+ci: add lint + typecheck + build workflow
 ```
 
-## Antes de abrir el PR
+## Before opening a PR
 
 ```bash
 pip install -r requirements-dev.txt   # Python
 npm install && npm install --prefix web  # Node
 
-pytest                                 # tests de Python
+pytest                                 # Python tests
 npm run lint --prefix web              # ESLint
 npm run test --prefix web              # Vitest
-npm run build --prefix web             # build de producción
+npm run build --prefix web             # production build
 ```
 
-El CI corre estos mismos chequeos en cada PR — si algo de esto falla
-localmente, también va a fallar ahí.
+CI runs these same checks on every PR — if any of this fails locally,
+it will fail there too.
 
-## Ideas para contribuir
+## Ideas to contribute
 
-- 🆕 Agregar soporte para nuevas consolas (ver `src/factories/url_factory.py`
-  y `src/core/rom_info.py`).
-- 🎮 Encontrar juegos que faltan: `Data/*_missing_sources.txt` lista los hashes
-  reconocidos por RetroAchievements que todavía no tienen fuente de descarga
-  (ver [Data/README.md](Data/README.md)).
-- 🔧 Mejorar la interfaz de usuario (`web/`).
-- 🐛 Reportar y corregir bugs.
-- 📚 Mejorar documentación.
+- 🆕 Add support for new consoles (see `src/factories/url_factory.py`
+  and `src/core/rom_info.py`).
+- 🎮 Find missing games: `Data/*_missing_sources.txt` lists the hashes
+  recognized by RetroAchievements that still don't have a download source
+  (see [Data/README.md](Data/README.md)).
+- 📦 Know of another archive.org collection with games we're missing? See
+  [docs/adding-a-game-source.md](docs/adding-a-game-source.md) for
+  the step-by-step process to hash and verify candidates against
+  RetroAchievements before adding them — PRs very welcome.
+- 🔧 Improve the UI (`web/`).
+- 🐛 Report and fix bugs.
+- 📚 Improve documentation.
 
-Para reportar una vulnerabilidad de seguridad (no un bug común), seguí
-[SECURITY.md](SECURITY.md) en vez de abrir un issue público.
+To report a security vulnerability (not a regular bug), follow
+[SECURITY.md](SECURITY.md) instead of opening a public issue.
