@@ -1,38 +1,38 @@
 # Data
 
-Los datos de los que vive todo el proyecto: la web (`api/index.py`), la app de consola y los scripts de `scripts/`.
+The data the whole project runs on: the website (`api/index.py`), the console app, and the `scripts/` scripts.
 
-## Archivos que usa la app
+## Files the app uses
 
-| Archivo | Qué es | Quién lo genera |
+| File | What it is | Who generates it |
 |---|---|---|
-| `TamperMonkeyRetroachievements.json` | **El catálogo.** `{ "<GameID de RA>": [ { "<HASH>": "<rom_path>" } ] }`. La carpeta raíz del `rom_path` define la consola (`SNES-Super Famicom/...`, `PlayStation 2/...`) y, junto con `src/factories/url_factory.py`, de él sale la URL de descarga. El nombre es histórico: los datos originales vinieron de un script de Tampermonkey. | A mano o con `scripts/sync_gamecube.py` / `scripts/sync_wii.py` (ver [la guía para agregar juegos](../docs/agregar-fuente-de-juegos.md)) |
-| `retroachievements_metadata.json` | Carátula, título oficial y cantidad de logros de cada juego, íconos de consola y los hashes que RetroAchievements reconoce (la etiqueta "reconocido por RA"). **No se actualiza solo:** correr el script después de tocar el catálogo, si no los juegos nuevos salen sin carátula. | `scripts/sync_games_metadata.py` (necesita `API_KEY` en `.env`) |
-| `snes_source_override.json` | `rom_path → archivo en la colección nueva`. La colección original de SNES en archive.org murió; la de reemplazo (`retroachievementscompatibleromsSNES`) usa otros nombres. El mapeo se armó comparando **hashes**, no nombres. Los `rom_path` del catálogo se dejan como estaban (de ahí sale el nombre del juego que muestra la web) y `SNESURLGenerator` traduce a la fuente nueva. | `scripts/sync_source.py --console SNES --item retroachievementscompatibleromsSNES` |
+| `TamperMonkeyRetroachievements.json` | **The catalog.** `{ "<RA GameID>": [ { "<HASH>": "<rom_path>" } ] }`. The `rom_path`'s root folder defines the console (`SNES-Super Famicom/...`, `PlayStation 2/...`) and, together with `src/factories/url_factory.py`, produces the download URL. The name is historical: the original data came from a Tampermonkey script. | By hand, or with `scripts/sync_gamecube.py` / `scripts/sync_wii.py` (see [the guide for adding games](../docs/adding-a-game-source.md)) |
+| `retroachievements_metadata.json` | Cover art, official title and achievement count for each game, console icons, and the hashes RetroAchievements recognizes (the "RA recognized" tag). **Doesn't update itself:** run the script after touching the catalog, or new games show up without a cover. | `scripts/sync_games_metadata.py` (needs `API_KEY` in `.env`) |
+| `snes_source_override.json` | `rom_path → file in the new collection`. The original SNES collection on archive.org died; the replacement (`retroachievementscompatibleromsSNES`) uses different names. The mapping was built by comparing **hashes**, not names. The catalog's `rom_path`s are left as-is (that's where the web's displayed game name comes from) and `SNESURLGenerator` translates to the new source. | `scripts/sync_source.py --console SNES --item retroachievementscompatibleromsSNES` |
 
-## Listas de faltantes (`*_missing_sources.txt`)
+## Missing-source lists (`*_missing_sources.txt`)
 
-La app **no las lee**. Son hashes que RetroAchievements reconoce pero para los que no se encontró ninguna ROM en archive.org cuando se sincronizó esa consola. Esos hashes **no están en el catálogo**: o se borraron al morir la fuente (SNES) o nunca se dieron de alta (GameCube, Wii).
+The app **doesn't read these**. They're hashes RetroAchievements recognizes but for which no ROM was found on archive.org when that console was synced. Those hashes **aren't in the catalog**: they either got removed when the source died (SNES) or were never added in the first place (GameCube, Wii).
 
-| Archivo | Faltantes | Contexto |
+| File | Missing | Context |
 |---|---|---|
-| `snes_missing_sources.txt` | 327 | Sin match en la colección nueva de SNES. Muchos son hacks y versiones MSU-1. |
-| `wii_missing_sources.txt` | 233 | Sobre todo discos (169 `.rvz`/`.iso`); 64 son canales WiiWare (`.wad`). |
+| `snes_missing_sources.txt` | 327 | No match in the new SNES collection. Many are hacks and MSU-1 versions. |
+| `wii_missing_sources.txt` | 233 | Mostly discs (169 `.rvz`/`.iso`); 64 are WiiWare channels (`.wad`). |
 | `gamecube_missing_sources.txt` | 30 | |
 
-Formato: una línea por hash, separada por tabs: `nombre<TAB>rom_path<TAB>hash`.
+Format: one line per hash, tab-separated: `name<TAB>rom_path<TAB>hash`.
 
-### ¿Tenés o encontraste alguno de estos juegos?
+### Do you have or did you find one of these games?
 
-Es la mejor forma de ayudar: cada línea es un juego (o una versión) con logros que hoy no se puede descargar desde CheevosRoms.
+This is the best way to help: each line is a game (or a version of one) with achievements that can't currently be downloaded from CheevosRoms.
 
-1. Buscá el hash de la lista en un item de archive.org (o verificá un archivo tuyo con **Verificar ROM** en la web, que calcula el hash en el navegador sin subir nada).
-2. Si coincide, seguí [la guía para agregar juegos](../docs/agregar-fuente-de-juegos.md): explica cómo hashear, verificar contra RetroAchievements y dar de alta en el catálogo.
-3. Abrí el PR contra `dev` siguiendo [CONTRIBUTING.md](../CONTRIBUTING.md). Si no querés tocar código, abrí un issue con el hash y el link al item de archive.org.
+1. Look up the hash from the list in an archive.org item (or verify a file of yours with **Verify ROM** on the website, which hashes it in your browser without uploading anything).
+2. If it matches, follow [the guide for adding games](../docs/adding-a-game-source.md): it explains how to hash, verify against RetroAchievements, and add it to the catalog.
+3. Open a PR against `dev` following [CONTRIBUTING.md](../CONTRIBUTING.md). If you don't want to touch code, open an issue with the hash and a link to the archive.org item.
 
-Solo sirven coincidencias **por hash**: un archivo con el mismo nombre pero otro dump no desbloquea los logros.
+Only **hash** matches count: a file with the same name but a different dump won't unlock achievements.
 
-## Otros
+## Other
 
-- `Data/.*_hash_cache.json`: cache temporal de `scripts/sync_source.py` para retomar un resync cortado. Está en `.gitignore`.
-- `game_hashes.json` (raíz del repo, no acá): tu lista personal de "Want to Play", generada por `scripts/sync_want_to_play.py`. También en `.gitignore`.
+- `Data/.*_hash_cache.json`: temporary cache for `scripts/sync_source.py` to resume an interrupted resync. In `.gitignore`.
+- `game_hashes.json` (repo root, not here): your personal "Want to Play" list, generated by `scripts/sync_want_to_play.py`. Also in `.gitignore`.

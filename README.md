@@ -1,94 +1,94 @@
 # 🎮 CheevosRoms
 
-**CheevosRoms** es una aplicación en **Python** que facilita la descarga de ROMs compatibles con los logros de **RetroAchievements** 🏆.
+**CheevosRoms** is a **Python** application that makes it easier to download ROMs compatible with **RetroAchievements** 🏆.
 
-Permite explorar un catálogo de más de 8.400 juegos, buscar por nombre o por hash, armar un carrito y descargar en lote — además del modo tradicional de "Want to Play" por consola. Está disponible tanto en **versión web** como en **scripts de consola**.
+Browse a catalog of 8,400+ games, search by name or hash, build a cart and batch-download — plus the classic console "Want to Play" mode. Available both as a **web app** and as **console scripts**.
 
-## 🌐 Catálogo web
+## 🌐 Web catalog
 
-![Catálogo de juegos](docs/screenshots/catalogo.jpg)
+![Game catalog](docs/screenshots/catalogo.jpg)
 
-Grid con portada, logros y versiones por juego; filtros rápidos por consola (y acceso al resto desde "+N más"); carrito persistido en tu navegador (`localStorage`, nunca en el servidor).
+Grid with cover art, achievement count and versions per game; quick filters by console (and access to the rest from "+N more"); cart persisted in your browser (`localStorage`, never on the server).
 
-![Búsqueda por hash](docs/screenshots/busqueda-por-hash.jpg)
+![Hash search](docs/screenshots/busqueda-por-hash.jpg)
 
-Pegás un hash y te dice si es válido, si está reconocido por RetroAchievements y si el enlace de descarga responde — antes de agregarlo al carrito.
+Paste a hash and it tells you if it's valid, if it's recognized by RetroAchievements, and if the download link responds — before you add it to the cart.
 
-![Carrito de descarga](docs/screenshots/carrito.jpg)
+![Download cart](docs/screenshots/carrito.jpg)
 
-"Descargar todo" abre el enlace de cada juego del carrito.
+"Download all" opens the link for every game in the cart.
 
-Además, **Verificar ROM** calcula el hash de un archivo tuyo directo en el navegador (nunca se sube) y te dice si RetroAchievements lo reconoce, y **Conectar RA** trae tu lista "Want to Play" de RetroAchievements al catálogo.
+There's also **Verify ROM**, which hashes a file of yours directly in the browser (never uploaded) and tells you whether RetroAchievements recognizes it, and **Connect RA**, which pulls your RetroAchievements "Want to Play" list into the catalog.
 
-## 🚀 Características Principales
+## 🚀 Main Features
 
-✅ **Catálogo navegable**: más de 8.400 juegos, filtrables por consola  
-✅ **Búsqueda por hash directo**: pegás el hash y te dice si es válido y descargable  
-✅ **Carrito con descarga en lote**: armá una lista y descargá todo de una  
-✅ **Verificar ROM**: hash de tu archivo calculado en el navegador, sin subirlo (consolas de cartucho)  
-✅ **Cuenta de RetroAchievements**: conectala y trae tu "Want to Play" a la web  
-✅ **Lista de deseos (consola)**: descargá juegos desde tu lista personal de "Want to Play"  
-✅ **Soporte multiplataforma**: SNES, NES, PSP, PS1, PS2, Genesis, Arcade y más de 50 consolas en total  
-✅ **Versión web** disponible en [CheevosRoms](https://cheevosroms.vercel.app/)  
-✅ **Interfaz de consola** con múltiples modos de operación
+✅ **Browsable catalog**: 8,400+ games, filterable by console
+✅ **Direct hash search**: paste the hash and it tells you if it's valid and downloadable
+✅ **Cart with batch download**: build a list and download it all at once
+✅ **Verify ROM**: hashes your file in the browser, without uploading it (cartridge consoles)
+✅ **RetroAchievements account**: connect it and bring your "Want to Play" list to the web
+✅ **Wishlist (console)**: download games from your personal "Want to Play" list
+✅ **Multi-platform support**: SNES, NES, PSP, PS1, PS2, Genesis, Arcade and 50+ consoles total
+✅ **Web version** available at [CheevosRoms](https://cheevosroms.vercel.app/)
+✅ **Console interface** with multiple operation modes
 
 
-## 📋 Tabla de Contenidos
+## 📋 Table of Contents
 
-- [Versiones](#versiones)
-- [Cómo utilizar](#cómo-utilizar)
-- [Requisitos](#requisitos)
-- [Configuración](#configuración)
-- [Preguntas Frecuentes](#preguntas-frecuentes)
-- [Contribuciones](#contribuciones)
+- [Versions](#-versions)
+- [How to Use](#-how-to-use)
+- [Requirements](#-requirements)
+- [Configuration](#️-configuration)
+- [FAQ](#-faq)
+- [Contributing](#-contributing)
 
-## 🌐 Versiones
+## 🌐 Versions
 
-### Versión Web
+### Web Version
 - **URL**: [CheevosRoms](https://cheevosroms.vercel.app/)
-- **Descripción**: Catálogo navegable con carrito y descarga en lote, más búsqueda directa por hash (ver capturas arriba)
+- **Description**: Browsable catalog with cart and batch download, plus direct hash search (see screenshots above)
 
-### Versión de Consola
-- **Modo Unificado**: `python console/main.py` - Permite elegir entre búsqueda directa o lista de deseos
-- **Modo Hash Directo**: `python console/Console_mode.py` - Búsqueda directa por hash
-- **Modo Lista de Deseos**: `python console/want_to_play.py` - Descarga desde tu lista "Want to Play"
+### Console Version
+- **Unified mode**: `python console/main.py` - Lets you choose between direct search or wishlist
+- **Direct Hash mode**: `python console/Console_mode.py` - Direct hash search
+- **Wishlist mode**: `python console/want_to_play.py` - Download from your "Want to Play" list
 
-## 🎯 Cómo Utilizar
+## 🎯 How to Use
 
-### Versión Web
-1. **Accede a la web**: [CheevosRoms](https://cheevosroms.vercel.app/)
-2. **Inicia sesión en archive.org**: Antes de descargar, inicia sesión en <https://archive.org/>
-3. **Buscá**: por nombre (navegás el catálogo filtrando por consola) o pegando un hash directamente
-4. **Agregá al carrito** los que quieras, o descargá uno a la vez con el botón "Descargar"
-5. **Descargá todo**: desde el carrito, un clic abre el enlace de cada juego seleccionado
+### Web Version
+1. **Go to the website**: [CheevosRoms](https://cheevosroms.vercel.app/)
+2. **Log in to archive.org**: before downloading, sign in at <https://archive.org/>
+3. **Search**: by name (browse the catalog filtering by console) or by pasting a hash directly
+4. **Add to cart** whatever you want, or download one at a time with the "Download" button
+5. **Download everything**: from the cart, one click opens the link for each selected game
 
-### Versión de Consola
+### Console Version
 
-#### Opción 1: Modo Unificado (Recomendado)
+#### Option 1: Unified Mode (Recommended)
 ```bash
 python console/main.py
 ```
-Te permite elegir entre búsqueda directa por hash o lista de deseos.
+Lets you choose between direct hash search or wishlist.
 
-#### Opción 2: Modos Específicos
+#### Option 2: Specific Modes
 ```bash
-# Búsqueda directa por hash
+# Direct hash search
 python console/Console_mode.py
 
-# Lista de deseos
+# Wishlist
 python console/want_to_play.py
 ```
 
-> 💡 Estos comandos funcionan igual si los corrés desde la raíz del repo (como arriba) o si entrás a `console/` y corrés `python main.py`: todas las rutas de archivos (`.env`, `game_hashes.json`, `Data/...`) se resuelven relativas a la raíz del proyecto (ver `config.py`), nunca a la carpeta desde la que lanzás el script. Eso sí, el **archivo `.env` en sí siempre va en la raíz** — no dentro de `console/`.
+> 💡 These commands work the same whether you run them from the repo root (as above) or from inside `console/` running `python main.py`: every file path (`.env`, `game_hashes.json`, `Data/...`) is resolved relative to the project root (see `config.py`), never to the folder you launched the script from. That said, the **`.env` file itself always lives at the root** — not inside `console/`.
 
-#### Cambiar de modo sin reiniciar
+#### Switching modes without restarting
 
-No hace falta elegir un modo y quedarte ahí: tanto la búsqueda por hash como la lista de deseos tienen una salida para pasar al otro modo sin cerrar la app.
+You don't have to pick a mode and stay there: both hash search and the wishlist have an exit path to switch to the other mode without closing the app.
 
-- **Búsqueda por hash**: en el prompt del hash, escribí `M` para cambiar de modo o `S` para salir.
-- **Lista de deseos**: en el menú de consola/juego, las últimas dos opciones numeradas son siempre "Cambiar de modo" y "Salir" — y después de descargar un juego, el menú vuelve a aparecer en vez de cerrar la app.
+- **Hash search**: at the hash prompt, type `M` to switch modes or `S` to exit.
+- **Wishlist**: in the console/game menu, the last two numbered options are always "Switch mode" and "Exit" — and after downloading a game, the menu comes back instead of closing the app.
 
-#### Ejemplo de Uso
+#### Usage Example
 ```bash
 $ python console/main.py
 
@@ -96,178 +96,178 @@ $ python console/main.py
 │ 🎮 CheevosRoms │
 └────────────────┘
 
-Seleccioná el modo de operación:
-  1. Búsqueda directa por hash
-  2. Lista de deseos (Want to Play)
+Select operation mode:
+  1. Direct hash search
+  2. Wishlist (Want to Play)
 
   → [1/2] (1): 1
 
 ┌───────────────────────────┐
 │ 🎮 CheevosRoms            │
-│ Búsqueda directa por hash │
+│ Direct hash search        │
 └───────────────────────────┘
 
-🔎 Hash a buscar (M: cambiar de modo, S: salir): ABC123DEF456
+🔎 Hash to search (M: switch mode, S: exit): ABC123DEF456
 
 ┌─────────────────────────────────────────────┐
 │ Super Mario World (SNES)                     │
 │ https://archive.org/download/...             │
 │                                               │
-│ ✅ Descarga verificada   ✅ RA reconocido     │
+│ ✅ Download verified   ✅ RA recognized       │
 └─────────────────────────────────────────────┘
 
-🔎 Hash a buscar (M: cambiar de modo, S: salir): S
-👋 Saliendo...
+🔎 Hash to search (M: switch mode, S: exit): S
+👋 Exiting...
 ```
-## 📌 Requisitos
+## 📌 Requirements
 
-🔹 **Python 3.7+** 🐍  
-🔹 **Dependencias**:
+🔹 **Python 3.7+** 🐍
+🔹 **Dependencies**:
 
 ```bash
 pip install -r requirements.txt
 ```
-## 📁 Estructura del Proyecto
+## 📁 Project Structure
 
 ```
 RetroArchivement-Download-games/
-├── 📁 src/                    # Código fuente refactorizado
-│   ├── 📁 core/               # Componentes centrales
-│   ├── 📁 strategies/         # Estrategias de búsqueda
-│   ├── 📁 factories/          # Generadores de URL
-│   ├── 📁 commands/           # Comandos de descarga
-│   ├── 📁 utils/              # Utilidades
-│   └── 📄 app.py              # Aplicación principal
-├── 📁 Data/                   # Datos JSON principales
-├── 📁 api/                    # Backend Flask (Vercel)
-├── 📁 web/                    # Frontend Next.js/TS (Vercel)
-├── 📁 scripts/                # Scripts de mantenimiento (sync_*.py, check_sources_health.py)
-├── 📁 console/                 # Entry points de la versión consola
-│   ├── 📄 main.py              # Punto de entrada unificado
-│   ├── 📄 Console_mode.py      # Modo hash directo
-│   └── 📄 want_to_play.py      # Modo lista de deseos
-├── 📄 config.py               # Configuraciones centralizadas
-├── 📄 game_hashes.json        # Lista de juegos deseados
-├── 📄 .env                    # Variables de entorno
-├── 📄 ejemplo.env             # Ejemplo de configuración
-└── 📄 requirements.txt        # Dependencias
+├── 📁 src/                    # Refactored source code
+│   ├── 📁 core/               # Core components
+│   ├── 📁 strategies/         # Search strategies
+│   ├── 📁 factories/          # URL generators
+│   ├── 📁 commands/           # Download commands
+│   ├── 📁 utils/              # Utilities
+│   └── 📄 app.py              # Main application
+├── 📁 Data/                   # Main JSON data
+├── 📁 api/                    # Flask backend (Vercel)
+├── 📁 web/                    # Next.js/TS frontend (Vercel)
+├── 📁 scripts/                # Maintenance scripts (sync_*.py, check_sources_health.py)
+├── 📁 console/                 # Console version entry points
+│   ├── 📄 main.py              # Unified entry point
+│   ├── 📄 Console_mode.py      # Direct hash mode
+│   └── 📄 want_to_play.py      # Wishlist mode
+├── 📄 config.py               # Centralized configuration
+├── 📄 game_hashes.json        # Wishlist file
+├── 📄 .env                    # Environment variables
+├── 📄 ejemplo.env             # Example configuration
+└── 📄 requirements.txt        # Dependencies
 ```
 
-## ⚙️ Configuración
+## ⚙️ Configuration
 
-### Archivo de datos principal
-Asegúrate de que existe `Data/TamperMonkeyRetroachievements.json` con los hashes de los juegos.
+### Main data file
+Make sure `Data/TamperMonkeyRetroachievements.json` exists with the game hashes.
 
-### Lista de deseos
-Para usar el modo "Want to Play":
-1. **Archivo de juegos**: `game_hashes.json` con tus juegos deseados — se genera automáticamente con `python scripts/sync_want_to_play.py` (ver abajo), o se puede armar a mano.
-2. **Variables de entorno**: Configura `.env` con tu API Key de RetroAchievements
+### Wishlist
+To use "Want to Play" mode:
+1. **Games file**: `game_hashes.json` with your wanted games — generated automatically with `python scripts/sync_want_to_play.py` (see below), or built by hand.
+2. **Environment variables**: set up `.env` with your RetroAchievements API Key
 
-#### Generar game_hashes.json automáticamente
+#### Generate game_hashes.json automatically
 
 ```bash
 python scripts/sync_want_to_play.py
 ```
 
-Trae tu lista real de "Want to Play" desde la API de RetroAchievements, cruza cada hash contra `Data/TamperMonkeyRetroachievements.json` para quedarse solo con los que sí se pueden descargar, y sobreescribe `game_hashes.json`. Requiere `API_KEY` y `RETROACHIEVEMENTS_USERNAME` en `.env`.
+Pulls your real "Want to Play" list from the RetroAchievements API, cross-references each hash against `Data/TamperMonkeyRetroachievements.json` to keep only the ones that can actually be downloaded, and overwrites `game_hashes.json`. Requires `API_KEY` and `RETROACHIEVEMENTS_USERNAME` in `.env`.
 
-### Configuración de API RetroAchievements (para modo "Want to Play")
+### RetroAchievements API Configuration (for "Want to Play" mode)
 
-El modo "Want to Play" puede requerir credenciales de RetroAchievements para generar la lista de juegos deseados.
+"Want to Play" mode may require RetroAchievements credentials to generate the wishlist.
 
-#### 🔑 **Cómo obtener tu API Key:**
+#### 🔑 **How to get your API Key:**
 
-1. **Visita la página de configuración**: [RetroAchievements Web API Settings](https://retroachievements.org/controlpanel.php)
-2. **Inicia sesión** en tu cuenta de RetroAchievements
-3. **Ve a la sección "Web API Key"**
-4. **Copia tu API Key** (aparece como una cadena alfanumérica)
+1. **Visit the settings page**: [RetroAchievements Web API Settings](https://retroachievements.org/controlpanel.php)
+2. **Log in** to your RetroAchievements account
+3. **Go to the "Web API Key" section**
+4. **Copy your API Key** (shown as an alphanumeric string)
 
-#### ⚙️ **Configurar las credenciales:**
+#### ⚙️ **Setting up credentials:**
 
 ```bash
-# 1. Copia el archivo de ejemplo (corré esto desde la raíz del repo)
+# 1. Copy the example file (run this from the repo root)
 cp ejemplo.env .env
 
-# 2. Edita .env con tus credenciales
-API_KEY=tu_api_key_de_retroachievements_aqui
-RETROACHIEVEMENTS_USERNAME=tu_nombre_de_usuario_de_retroachievements
+# 2. Edit .env with your credentials
+API_KEY=your_retroachievements_api_key_here
+RETROACHIEVEMENTS_USERNAME=your_retroachievements_username
 ```
 
-> `.env` siempre va en la **raíz del repo** (al lado de `ejemplo.env` y `config.py`), nunca dentro de `console/` o `scripts/` — no importa desde qué carpeta corras los scripts después, todos buscan `.env` ahí.
+> `.env` always lives at the **repo root** (next to `ejemplo.env` and `config.py`), never inside `console/` or `scripts/` — no matter which folder you run the scripts from afterward, they all look for `.env` there.
 
-#### 📋 **Ejemplo de archivo .env:**
+#### 📋 **.env file example:**
 
 ```bash
-# Credenciales de RetroAchievements
+# RetroAchievements credentials
 API_KEY=AbCdEf123456789
-RETROACHIEVEMENTS_USERNAME=MiUsuarioRetroAchievements
+RETROACHIEVEMENTS_USERNAME=MyRetroAchievementsUsername
 ```
 
-> **💡 Nota**: La API Key es **opcional** para la búsqueda directa por hash. Solo se necesita para generar y gestionar tu lista personal de "Want to Play".
+> **💡 Note**: the API Key is **optional** for direct hash search. It's only needed to generate and manage your personal "Want to Play" list.
 
-### Variable de entorno del backend web (producción)
+### Web backend environment variable (production)
 
-El catálogo web (`/`) permite conectar tu cuenta de RA para traer tu lista "Want to Play" directo desde el navegador (sin tocar `.env` ni la consola). Esa API Key nunca llega al browser: queda en una cookie de sesión firmada por el servidor (`flask.session`). Para que esa firma sea real en producción, `FLASK_SECRET_KEY` tiene que configurarse como variable de entorno en Vercel (Project Settings → Environment Variables) — sin ella, el backend usa un valor de desarrollo público (seguro para probar en local, no para producción).
+The web catalog (`/`) lets you connect your RA account to pull your "Want to Play" list straight from the browser (no need to touch `.env` or the console). That API Key never reaches the browser: it's kept in a session cookie signed by the server (`flask.session`). For that signature to be real in production, `FLASK_SECRET_KEY` has to be set as an environment variable in Vercel (Project Settings → Environment Variables) — without it, the backend falls back to a public development value (safe for local testing, not for production).
 
-### Personalización avanzada
-Edita `config.py` para personalizar:
-- Rutas de archivos
-- Preferencias de región
-- URLs base de descarga
-- Parámetros de validación
+### Advanced customization
+Edit `config.py` to customize:
+- File paths
+- Region preferences
+- Base download URLs
+- Validation parameters
 
-##  ❓ Preguntas Frecuentes
+## ❓ FAQ
 
-###  **¿Dónde encuentro el hash de un juego?**
+### **Where do I find a game's hash?**
 
-En la página del juego en RetroAchievements, ve a la sección **"Supported Game Files"**. Ahí encontrarás los hashes compatibles.
+On the game's page on RetroAchievements, go to the **"Supported Game Files"** section. You'll find the compatible hashes there.
 
-###  **¿Necesito API Key para usar la aplicación?**
+### **Do I need an API Key to use the app?**
 
--  **Búsqueda por hash**: ❌ No necesitas API Key
+- **Hash search**: ❌ No API Key needed
 
--  **Lista "Want to Play"**: ✅ Sí necesitas API Key para generar/gestionar la lista
+- **"Want to Play" list**: ✅ Yes, you need an API Key to generate/manage the list
 
-###  **¿Dónde obtengo mi API Key de RetroAchievements?**
+### **Where do I get my RetroAchievements API Key?**
 
-1.  Ve a: [retroachievements.org/controlpanel.php](https://retroachievements.org/controlpanel.php)
+1. Go to: [retroachievements.org/controlpanel.php](https://retroachievements.org/controlpanel.php)
 
-2.  Inicia sesión en tu cuenta
+2. Log in to your account
 
-3.  En la sección "Web API Key", copia tu clave
+3. In the "Web API Key" section, copy your key
 
-###  **¿Qué consolas están soportadas?**
+### **Which consoles are supported?**
 
-SNES, NES, PlayStation (1, 2, Portable), Genesis/Mega Drive, Sega CD, Arcade, y más.
+SNES, NES, PlayStation (1, 2, Portable), Genesis/Mega Drive, Sega CD, Arcade, and more.
 
-###  **¿Los archivos se descargan automáticamente?**
+### **Do files download automatically?**
 
-No, la aplicación abre la URL de descarga en tu navegador. Desde ahí puedes descargar el archivo.
+No, the app opens the download URL in your browser. From there you can download the file.
 
-##  🙏 Agradecimientos
+## 🙏 Acknowledgments
 
-Este proyecto está basado en el archivo JSON de **RetroAchievements** disponible en [archive.org](https://archive.org/download/retroachievements_collection_v5).
+This project is based on the **RetroAchievements** JSON file available on [archive.org](https://archive.org/download/retroachievements_collection_v5).
 
-## ⚖️ Aviso legal
+## ⚖️ Legal Notice
 
-- Este proyecto no aloja, modifica ni redistribuye ROMs. Solo facilita el acceso a enlaces públicos en archive.org.
-- Los juegos, marcas y contenidos pertenecen a sus respectivos titulares. Su uso está sujeto a las leyes de derechos de autor aplicables.
-- El autor/desarrollador no se responsabiliza por el uso indebido de la herramienta ni por eventuales infracciones de copyright por parte de los usuarios.
-- El usuario es responsable de verificar que posee los derechos para descargar y usar cada archivo (por ejemplo, copias de seguridad de juegos que posee legalmente).
-- RetroAchievements es una plataforma de terceros sin relación oficial con este proyecto.
+- This project does not host, modify, or redistribute ROMs. It only facilitates access to public links on archive.org.
+- Games, trademarks, and content belong to their respective owners. Their use is subject to applicable copyright laws.
+- The author/developer is not responsible for misuse of the tool or any copyright infringement by users.
+- Users are responsible for verifying they have the rights to download and use each file (e.g., backups of games they legally own).
+- RetroAchievements is a third-party platform with no official relationship to this project.
 
-Consulta también la página de **[FAQ y Aviso legal](/faq)** para más detalles (en la versión desplegada, la encontrarás en el pie de página como "FAQ y Aviso legal").
+See also the **[FAQ and Legal Notice](/faq)** page for more details (in the deployed version, you'll find it in the footer as "FAQ y Aviso legal").
 
-## 📄 Licencia
+## 📄 License
 
-Este proyecto está licenciado bajo la [Licencia MIT](LICENSE).
+This project is licensed under the [MIT License](LICENSE).
 
-## 🤝 Contribuciones
+## 🤝 Contributing
 
-Este proyecto es de **código abierto** y cualquier contribución es bienvenida.
-Ver [CONTRIBUTING.md](CONTRIBUTING.md) para el flujo de ramas, el formato de
-commits y los chequeos a correr antes de abrir un PR.
+This project is **open source** and any contribution is welcome.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branching workflow, commit
+message format, and the checks to run before opening a PR.
 
 ---
 
-¡Disfruta descargando tus ROMs favoritas de RetroAchievements! 🎮✨
+Enjoy downloading your favorite RetroAchievements ROMs! 🎮✨

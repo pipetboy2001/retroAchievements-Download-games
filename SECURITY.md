@@ -1,34 +1,34 @@
-# Política de seguridad
+# Security Policy
 
-## Versiones soportadas
+## Supported Versions
 
-Este proyecto no usa versiones etiquetadas: se despliega de forma continua
-desde la rama `dev` (integración) y `main` (release). Solo se da soporte de
-seguridad a lo que esté en esas dos ramas.
+This project doesn't use tagged versions: it's continuously deployed from
+the `dev` branch (integration) and `main` (release). Security support only
+covers what's on those two branches.
 
-## Reportar una vulnerabilidad
+## Reporting a Vulnerability
 
-Si encontrás una vulnerabilidad de seguridad, reportala de forma **privada**
-usando [GitHub Security Advisories](https://github.com/pipetboy2001/retroAchievements-Download-games/security/advisories/new)
-("Report a vulnerability" en la pestaña Security del repo) en vez de abrir un
-issue público.
+If you find a security vulnerability, report it **privately** using
+[GitHub Security Advisories](https://github.com/pipetboy2001/retroAchievements-Download-games/security/advisories/new)
+("Report a vulnerability" on the repo's Security tab) instead of opening a
+public issue.
 
-Incluí, si es posible:
+If possible, include:
 
-- Pasos para reproducir el problema.
-- Impacto (qué se puede hacer con esto).
-- Versión/commit afectado.
+- Steps to reproduce the issue.
+- Impact (what can be done with it).
+- Affected version/commit.
 
-Vas a recibir una respuesta inicial en un plazo razonable. Este es un
-proyecto de código abierto mantenido por una sola persona en su tiempo
-libre, así que los tiempos de respuesta pueden variar.
+You'll get an initial response within a reasonable timeframe. This is an
+open-source project maintained by a single person in their spare time, so
+response times may vary.
 
-## Alcance
+## Scope
 
-Esta herramienta no aloja, modifica ni redistribuye ROMs: solo genera enlaces
-de descarga hacia archive.org a partir de un hash. Vulnerabilidades fuera de
-alcance (reportalas directamente al tercero correspondiente):
+This tool doesn't host, modify, or redistribute ROMs: it only generates
+download links to archive.org from a hash. Out-of-scope vulnerabilities
+(report these directly to the relevant third party):
 
-- Contenido o disponibilidad de archive.org.
-- Cuentas de RetroAchievements (autenticación/datos de usuario en su propia
-  plataforma).
+- archive.org's content or availability.
+- RetroAchievements accounts (authentication/user data on their own
+  platform).
