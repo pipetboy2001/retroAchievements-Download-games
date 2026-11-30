@@ -638,7 +638,7 @@
     },
     "150": {
       "id": 150,
-      "title": "Strider Returns: Journey from Darkness",
+      "title": "Journey from Darkness: Strider Returns",
       "image_icon": "https://media.retroachievements.org/Images/077477.png",
       "achievements": 16
     },
@@ -4178,7 +4178,7 @@
     },
     "1185": {
       "id": 1185,
-      "title": "Star Trek: Starfleet Academy",
+      "title": "Star Trek: Starfleet Academy - Starship Bridge Simulator",
       "image_icon": "https://media.retroachievements.org/Images/064451.png",
       "achievements": 35
     },
@@ -52211,6 +52211,3156 @@
       "title": "~Unlicensed~ Sonic Jam 6",
       "image_icon": "https://media.retroachievements.org/Images/116081.png",
       "achievements": 15
+    },
+    "13127": {
+      "id": 13127,
+      "title": "3-In-1 Pack: Risk + Battleship + Clue",
+      "image_icon": "https://media.retroachievements.org/Images/114300.png",
+      "achievements": 24
+    },
+    "9135": {
+      "id": 9135,
+      "title": "A Sound of Thunder",
+      "image_icon": "https://media.retroachievements.org/Images/145971.png",
+      "achievements": 43
+    },
+    "531": {
+      "id": 531,
+      "title": "Ace Combat Advance",
+      "image_icon": "https://media.retroachievements.org/Images/130736.png",
+      "achievements": 43
+    },
+    "5190": {
+      "id": 5190,
+      "title": "Aero the Acrobat: Rascal Rival Revenge",
+      "image_icon": "https://media.retroachievements.org/Images/103847.png",
+      "achievements": 0
+    },
+    "16159": {
+      "id": 16159,
+      "title": "Ace Lightning",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9207": {
+      "id": 9207,
+      "title": "007: Everything or Nothing",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9059": {
+      "id": 9059,
+      "title": "Agent Hugo: RoboRumble",
+      "image_icon": "https://media.retroachievements.org/Images/097849.png",
+      "achievements": 0
+    },
+    "9979": {
+      "id": 9979,
+      "title": "Agassi Tennis Generation",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8200": {
+      "id": 8200,
+      "title": "Aggressive Inline",
+      "image_icon": "https://media.retroachievements.org/Images/096960.png",
+      "achievements": 0
+    },
+    "8470": {
+      "id": 8470,
+      "title": "Alex Rider: Stormbreaker",
+      "image_icon": "https://media.retroachievements.org/Images/070345.png",
+      "achievements": 0
+    },
+    "7636": {
+      "id": 7636,
+      "title": "Airforce Delta Storm",
+      "image_icon": "https://media.retroachievements.org/Images/085273.png",
+      "achievements": 0
+    },
+    "8408": {
+      "id": 8408,
+      "title": "All-Star Baseball 2003",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "3616": {
+      "id": 3616,
+      "title": "All-Star Baseball 2004",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "530": {
+      "id": 530,
+      "title": "Altered Beast: Guardian of the Realms",
+      "image_icon": "https://media.retroachievements.org/Images/064776.png",
+      "achievements": 0
+    },
+    "9319": {
+      "id": 9319,
+      "title": "American Bass Challenge",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5717": {
+      "id": 5717,
+      "title": "Amazing Virtual Sea Monkeys",
+      "image_icon": "https://media.retroachievements.org/Images/018309.png",
+      "achievements": 0
+    },
+    "21739": {
+      "id": 21739,
+      "title": "Alex Ferguson's Player Manager 2002",
+      "image_icon": "https://media.retroachievements.org/Images/064984.png",
+      "achievements": 0
+    },
+    "9405": {
+      "id": 9405,
+      "title": "American Dragon: Jake Long - Rise of the Huntsclan",
+      "image_icon": "https://media.retroachievements.org/Images/100992.png",
+      "achievements": 0
+    },
+    "9430": {
+      "id": 9430,
+      "title": "Antz Extreme Racing",
+      "image_icon": "https://media.retroachievements.org/Images/073334.png",
+      "achievements": 0
+    },
+    "8456": {
+      "id": 8456,
+      "title": "All Grown Up! Express Yourself",
+      "image_icon": "https://media.retroachievements.org/Images/100991.png",
+      "achievements": 0
+    },
+    "5689": {
+      "id": 5689,
+      "title": "Army Men: Operation Green",
+      "image_icon": "https://media.retroachievements.org/Images/114199.png",
+      "achievements": 27
+    },
+    "8856": {
+      "id": 8856,
+      "title": "Animaniacs: Lights, Camera, Action!",
+      "image_icon": "https://media.retroachievements.org/Images/141681.png",
+      "achievements": 37
+    },
+    "7734": {
+      "id": 7734,
+      "title": "Army Men: Turf Wars",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7735": {
+      "id": 7735,
+      "title": "Around the World in 80 Days",
+      "image_icon": "https://media.retroachievements.org/Images/110509.png",
+      "achievements": 0
+    },
+    "8227": {
+      "id": 8227,
+      "title": "ATV: Thunder Ridge Riders",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9052": {
+      "id": 9052,
+      "title": "Atomic Betty",
+      "image_icon": "https://media.retroachievements.org/Images/122463.png",
+      "achievements": 19
+    },
+    "8379": {
+      "id": 8379,
+      "title": "Archer Macleans 3D Pool",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9321": {
+      "id": 9321,
+      "title": "Astérix & Obélix: Bash Them All!",
+      "image_icon": "https://media.retroachievements.org/Images/075338.png",
+      "achievements": 0
+    },
+    "8195": {
+      "id": 8195,
+      "title": "Backyard Baseball 2006",
+      "image_icon": "https://media.retroachievements.org/Images/115722.png",
+      "achievements": 0
+    },
+    "8204": {
+      "id": 8204,
+      "title": "Back to Stone",
+      "image_icon": "https://media.retroachievements.org/Images/070347.png",
+      "achievements": 0
+    },
+    "8343": {
+      "id": 8343,
+      "title": "Arctic Tale",
+      "image_icon": "https://media.retroachievements.org/Images/070346.png",
+      "achievements": 0
+    },
+    "8193": {
+      "id": 8193,
+      "title": "Backyard Basketball",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9509": {
+      "id": 9509,
+      "title": "Babar to the Rescue",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7192": {
+      "id": 7192,
+      "title": "Back Track",
+      "image_icon": "https://media.retroachievements.org/Images/125262.png",
+      "achievements": 0
+    },
+    "8186": {
+      "id": 8186,
+      "title": "Backyard Football 2006",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8201": {
+      "id": 8201,
+      "title": "Backyard Baseball",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8098": {
+      "id": 8098,
+      "title": "Backyard Sports: Basketball 2007",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8135": {
+      "id": 8135,
+      "title": "Backyard Sports: Baseball 2007",
+      "image_icon": "https://media.retroachievements.org/Images/070872.png",
+      "achievements": 0
+    },
+    "8086": {
+      "id": 8086,
+      "title": "Backyard Sports: Football 2007",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8188": {
+      "id": 8188,
+      "title": "Backyard Football",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8185": {
+      "id": 8185,
+      "title": "Backyard Hockey",
+      "image_icon": "https://media.retroachievements.org/Images/130071.png",
+      "achievements": 35
+    },
+    "2512": {
+      "id": 2512,
+      "title": "Barbie Horse Adventures: Blue Ribbon Race",
+      "image_icon": "https://media.retroachievements.org/Images/055612.png",
+      "achievements": 0
+    },
+    "7957": {
+      "id": 7957,
+      "title": "Barbie: Groovy Games",
+      "image_icon": "https://media.retroachievements.org/Images/097295.png",
+      "achievements": 0
+    },
+    "7815": {
+      "id": 7815,
+      "title": "Barnyard",
+      "image_icon": "https://media.retroachievements.org/Images/021619.png",
+      "achievements": 0
+    },
+    "8308": {
+      "id": 8308,
+      "title": "Arthur and the Invisibles",
+      "image_icon": "https://media.retroachievements.org/Images/090549.png",
+      "achievements": 0
+    },
+    "5283": {
+      "id": 5283,
+      "title": "Batman: Rise of Sin Tzu",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8139": {
+      "id": 8139,
+      "title": "Backyard Skateboarding",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9046": {
+      "id": 9046,
+      "title": "BattleBots: Design & Destroy",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7814": {
+      "id": 7814,
+      "title": "Battle B-Daman: Fire Spirits",
+      "image_icon": "https://media.retroachievements.org/Images/091333.png",
+      "achievements": 0
+    },
+    "8973": {
+      "id": 8973,
+      "title": "Bionicle: Matoran Adventures",
+      "image_icon": "https://media.retroachievements.org/Images/121255.png",
+      "achievements": 0
+    },
+    "5748": {
+      "id": 5748,
+      "title": "Blackthorne",
+      "image_icon": "https://media.retroachievements.org/Images/109610.png",
+      "achievements": 0
+    },
+    "5287": {
+      "id": 5287,
+      "title": "Batman Begins",
+      "image_icon": "https://media.retroachievements.org/Images/089227.png",
+      "achievements": 27
+    },
+    "8965": {
+      "id": 8965,
+      "title": "Blender Bros.",
+      "image_icon": "https://media.retroachievements.org/Images/073056.png",
+      "achievements": 0
+    },
+    "9767": {
+      "id": 9767,
+      "title": "Blades of Thunder",
+      "image_icon": "https://media.retroachievements.org/Images/086435.png",
+      "achievements": 0
+    },
+    "6730": {
+      "id": 6730,
+      "title": "Bomberman Max 2: Red Advance",
+      "image_icon": "https://media.retroachievements.org/Images/116326.png",
+      "achievements": 0
+    },
+    "9050": {
+      "id": 9050,
+      "title": "BattleBots: Beyond the BattleBox",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9801": {
+      "id": 9801,
+      "title": "Baseball Advance",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5984": {
+      "id": 5984,
+      "title": "Bomberman Max 2: Blue Advance",
+      "image_icon": "https://media.retroachievements.org/Images/116325.png",
+      "achievements": 0
+    },
+    "7497": {
+      "id": 7497,
+      "title": "Bratz: The Movie",
+      "image_icon": "https://media.retroachievements.org/Images/069762.png",
+      "achievements": 0
+    },
+    "2428": {
+      "id": 2428,
+      "title": "Batman: Vengeance",
+      "image_icon": "https://media.retroachievements.org/Images/127883.png",
+      "achievements": 28
+    },
+    "6945": {
+      "id": 6945,
+      "title": "Board Game Classics",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7572": {
+      "id": 7572,
+      "title": "Bratz: Babyz",
+      "image_icon": "https://media.retroachievements.org/Images/069759.png",
+      "achievements": 0
+    },
+    "7435": {
+      "id": 7435,
+      "title": "Bratz",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7651": {
+      "id": 7651,
+      "title": "Boxing Fever",
+      "image_icon": "https://media.retroachievements.org/Images/118131.png",
+      "achievements": 0
+    },
+    "7560": {
+      "id": 7560,
+      "title": "Bratz: Rock Angelz",
+      "image_icon": "https://media.retroachievements.org/Images/131031.png",
+      "achievements": 41
+    },
+    "7438": {
+      "id": 7438,
+      "title": "Broken Sword: The Shadow of the Templars",
+      "image_icon": "https://media.retroachievements.org/Images/110957.png",
+      "achievements": 50
+    },
+    "6224": {
+      "id": 6224,
+      "title": "Buffy the Vampire Slayer: Wrath of the Darkhul King",
+      "image_icon": "https://media.retroachievements.org/Images/109470.png",
+      "achievements": 86
+    },
+    "7337": {
+      "id": 7337,
+      "title": "Cabbage Patch Kids: The Patch Puppy Rescue",
+      "image_icon": "https://media.retroachievements.org/Images/086441.png",
+      "achievements": 0
+    },
+    "4916": {
+      "id": 4916,
+      "title": "Bubble Bobble: Old & New",
+      "image_icon": "https://media.retroachievements.org/Images/106041.png",
+      "achievements": 63
+    },
+    "7331": {
+      "id": 7331,
+      "title": "Cabela's Big Game Hunter 2005 Adventures",
+      "image_icon": "https://media.retroachievements.org/Images/096902.png",
+      "achievements": 0
+    },
+    "5248": {
+      "id": 5248,
+      "title": "Bruce Lee: Return of the Legend",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7372": {
+      "id": 7372,
+      "title": "Butt-Ugly Martians: B.K.M. Battles",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "38024": {
+      "id": 38024,
+      "title": "Caesars Palace Advance: Millennium Gold Edition",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7677": {
+      "id": 7677,
+      "title": "BMX Trick Racer",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13085": {
+      "id": 13085,
+      "title": "Camp Lazlo: Leaky Lake Games",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7303": {
+      "id": 7303,
+      "title": "Care Bears: The Care Quest",
+      "image_icon": "https://media.retroachievements.org/Images/099117.png",
+      "achievements": 0
+    },
+    "23794": {
+      "id": 23794,
+      "title": "Carrera Power Slide",
+      "image_icon": "https://media.retroachievements.org/Images/070433.png",
+      "achievements": 0
+    },
+    "12964": {
+      "id": 12964,
+      "title": "Cartoon Network: Block Party",
+      "image_icon": "https://media.retroachievements.org/Images/115197.png",
+      "achievements": 0
+    },
+    "513": {
+      "id": 513,
+      "title": "Capcom Classics Mini Mix",
+      "image_icon": "https://media.retroachievements.org/Images/039750.png",
+      "achievements": 0
+    },
+    "7563": {
+      "id": 7563,
+      "title": "Bratz: Forever Diamondz",
+      "image_icon": "https://media.retroachievements.org/Images/069760.png",
+      "achievements": 0
+    },
+    "7218": {
+      "id": 7218,
+      "title": "Charlie and the Chocolate Factory",
+      "image_icon": "https://media.retroachievements.org/Images/130806.png",
+      "achievements": 0
+    },
+    "7376": {
+      "id": 7376,
+      "title": "Chessmaster",
+      "image_icon": "https://media.retroachievements.org/Images/077906.png",
+      "achievements": 43
+    },
+    "7323": {
+      "id": 7323,
+      "title": "Cabela's Big Game Hunter",
+      "image_icon": "https://media.retroachievements.org/Images/096906.png",
+      "achievements": 0
+    },
+    "7862": {
+      "id": 7862,
+      "title": "Chicken Shoot 2",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7220": {
+      "id": 7220,
+      "title": "Catz",
+      "image_icon": "https://media.retroachievements.org/Images/112220.png",
+      "achievements": 34
+    },
+    "6875": {
+      "id": 6875,
+      "title": "Choro Q Advance",
+      "image_icon": "https://media.retroachievements.org/Images/159465.png",
+      "achievements": 0
+    },
+    "7216": {
+      "id": 7216,
+      "title": "Charlotte's Web",
+      "image_icon": "https://media.retroachievements.org/Images/118692.png",
+      "achievements": 51
+    },
+    "4050": {
+      "id": 4050,
+      "title": "ChuChu Rocket!",
+      "image_icon": "https://media.retroachievements.org/Images/097972.png",
+      "achievements": 145
+    },
+    "12925": {
+      "id": 12925,
+      "title": "Chicken Shoot",
+      "image_icon": "https://media.retroachievements.org/Images/154481.png",
+      "achievements": 21
+    },
+    "8794": {
+      "id": 8794,
+      "title": "Catwoman",
+      "image_icon": "https://media.retroachievements.org/Images/070350.png",
+      "achievements": 0
+    },
+    "9584": {
+      "id": 9584,
+      "title": "Comix Zone",
+      "image_icon": "https://media.retroachievements.org/Images/121384.png",
+      "achievements": 0
+    },
+    "6972": {
+      "id": 6972,
+      "title": "Cocoto Platform Jumper",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13201": {
+      "id": 13201,
+      "title": "Colin McRae Rally 2.0",
+      "image_icon": "https://media.retroachievements.org/Images/116043.png",
+      "achievements": 0
+    },
+    "39637": {
+      "id": 39637,
+      "title": "Connect Four + Perfection + Trouble",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7006": {
+      "id": 7006,
+      "title": "Cocoto Kart Racer",
+      "image_icon": "https://media.retroachievements.org/Images/073341.png",
+      "achievements": 0
+    },
+    "6782": {
+      "id": 6782,
+      "title": "Crazy Chase",
+      "image_icon": "https://media.retroachievements.org/Images/106672.png",
+      "achievements": 0
+    },
+    "7126": {
+      "id": 7126,
+      "title": "Cinderella: Magical Dreams",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "3618": {
+      "id": 3618,
+      "title": "Crash Bandicoot Purple: Ripto's Rampage",
+      "image_icon": "https://media.retroachievements.org/Images/040178.png",
+      "achievements": 57
+    },
+    "6839": {
+      "id": 6839,
+      "title": "Corvette",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6677": {
+      "id": 6677,
+      "title": "Crushed Baseball",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6006": {
+      "id": 6006,
+      "title": "Crazy Taxi: Catch a Ride",
+      "image_icon": "https://media.retroachievements.org/Images/121731.png",
+      "achievements": 37
+    },
+    "9314": {
+      "id": 9314,
+      "title": "Columns Crown",
+      "image_icon": "https://media.retroachievements.org/Images/103015.png",
+      "achievements": 0
+    },
+    "5535": {
+      "id": 5535,
+      "title": "Crash Bandicoot 2: N-Tranced",
+      "image_icon": "https://media.retroachievements.org/Images/081318.png",
+      "achievements": 64
+    },
+    "6636": {
+      "id": 6636,
+      "title": "CT Special Forces 3: Bioterror",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7204": {
+      "id": 7204,
+      "title": "CT Special Forces",
+      "image_icon": "https://media.retroachievements.org/Images/025374.png",
+      "achievements": 0
+    },
+    "6607": {
+      "id": 6607,
+      "title": "Curious George",
+      "image_icon": "https://media.retroachievements.org/Images/115111.png",
+      "achievements": 52
+    },
+    "9304": {
+      "id": 9304,
+      "title": "Cruis'n Velocity",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6678": {
+      "id": 6678,
+      "title": "Crouching Tiger, Hidden Dragon",
+      "image_icon": "https://media.retroachievements.org/Images/086370.png",
+      "achievements": 0
+    },
+    "6655": {
+      "id": 6655,
+      "title": "CT Special Forces 2: Back in the Trenches | Back to Hell",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6257": {
+      "id": 6257,
+      "title": "Davis Cup Tennis",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5704": {
+      "id": 5704,
+      "title": "Dave Mirra Freestyle BMX 2",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6228": {
+      "id": 6228,
+      "title": "Dead to Rights",
+      "image_icon": "https://media.retroachievements.org/Images/119614.png",
+      "achievements": 0
+    },
+    "6975": {
+      "id": 6975,
+      "title": "Dark Arena",
+      "image_icon": "https://media.retroachievements.org/Images/082455.png",
+      "achievements": 0
+    },
+    "6382": {
+      "id": 6382,
+      "title": "Danny Phantom: Urban Jungle",
+      "image_icon": "https://media.retroachievements.org/Images/128080.png",
+      "achievements": 0
+    },
+    "6223": {
+      "id": 6223,
+      "title": "Defender: For All Mankind",
+      "image_icon": "https://media.retroachievements.org/Images/079863.png",
+      "achievements": 0
+    },
+    "6211": {
+      "id": 6211,
+      "title": "Demon Driver - Time to Burn Rubber!",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6326": {
+      "id": 6326,
+      "title": "Dave Mirra Freestyle BMX 3",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6723": {
+      "id": 6723,
+      "title": "Desert Strike Advance",
+      "image_icon": "https://media.retroachievements.org/Images/070609.png",
+      "achievements": 0
+    },
+    "26151": {
+      "id": 26151,
+      "title": "Dinotopia: The Timestone Pirates",
+      "image_icon": "https://media.retroachievements.org/Images/112793.png",
+      "achievements": 0
+    },
+    "6210": {
+      "id": 6210,
+      "title": "Disney Princess: Royal Adventures",
+      "image_icon": "https://media.retroachievements.org/Images/164352.png",
+      "achievements": 0
+    },
+    "6219": {
+      "id": 6219,
+      "title": "Defender of the Crown",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6141": {
+      "id": 6141,
+      "title": "Crash of the Titans",
+      "image_icon": "https://media.retroachievements.org/Images/122803.png",
+      "achievements": 56
+    },
+    "27229": {
+      "id": 27229,
+      "title": "Disney Sports: Skateboarding",
+      "image_icon": "https://media.retroachievements.org/Images/085246.png",
+      "achievements": 0
+    },
+    "13657": {
+      "id": 13657,
+      "title": "Dogz: Fashion",
+      "image_icon": "https://media.retroachievements.org/Images/086997.png",
+      "achievements": 0
+    },
+    "13658": {
+      "id": 13658,
+      "title": "Dogz",
+      "image_icon": "https://media.retroachievements.org/Images/112086.png",
+      "achievements": 0
+    },
+    "12787": {
+      "id": 12787,
+      "title": "Dora the Explorer: Super Spies",
+      "image_icon": "https://media.retroachievements.org/Images/162215.png",
+      "achievements": 0
+    },
+    "7377": {
+      "id": 7377,
+      "title": "Dexter's Laboratory: Chess Challenge",
+      "image_icon": "https://media.retroachievements.org/Images/106544.png",
+      "achievements": 0
+    },
+    "12788": {
+      "id": 12788,
+      "title": "Dora the Explorer: Super Star Adventures",
+      "image_icon": "https://media.retroachievements.org/Images/115973.png",
+      "achievements": 23
+    },
+    "12923": {
+      "id": 12923,
+      "title": "Disney's Party",
+      "image_icon": "https://media.retroachievements.org/Images/079272.png",
+      "achievements": 0
+    },
+    "27230": {
+      "id": 27230,
+      "title": "Disney Sports: Football",
+      "image_icon": "https://media.retroachievements.org/Images/085247.png",
+      "achievements": 0
+    },
+    "2526": {
+      "id": 2526,
+      "title": "Dragon Tales: Dragon Adventures",
+      "image_icon": "https://media.retroachievements.org/Images/085603.png",
+      "achievements": 0
+    },
+    "6131": {
+      "id": 6131,
+      "title": "Downforce",
+      "image_icon": "https://media.retroachievements.org/Images/169370.png",
+      "achievements": 0
+    },
+    "6010": {
+      "id": 6010,
+      "title": "Dragon's Rock",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "754": {
+      "id": 754,
+      "title": "Dragon Ball Z: Buu's Fury",
+      "image_icon": "https://media.retroachievements.org/Images/094340.png",
+      "achievements": 59
+    },
+    "9720": {
+      "id": 9720,
+      "title": "Drake & Josh",
+      "image_icon": "https://media.retroachievements.org/Images/112078.png",
+      "achievements": 35
+    },
+    "12919": {
+      "id": 12919,
+      "title": "Drome Racers",
+      "image_icon": "https://media.retroachievements.org/Images/079242.png",
+      "achievements": 0
+    },
+    "14311": {
+      "id": 14311,
+      "title": "Droopy's Tennis Open",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "38143": {
+      "id": 38143,
+      "title": "Dr. Muto",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9807": {
+      "id": 9807,
+      "title": "Earthworm Jim 2",
+      "image_icon": "https://media.retroachievements.org/Images/122054.png",
+      "achievements": 0
+    },
+    "3699": {
+      "id": 3699,
+      "title": "Driv3r",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7756": {
+      "id": 7756,
+      "title": "ESPN Final Round Golf 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2528": {
+      "id": 2528,
+      "title": "Extreme Ghostbusters: Code Ecto-1",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5956": {
+      "id": 5956,
+      "title": "Enchanted: Once Upon Andalasia",
+      "image_icon": "https://media.retroachievements.org/Images/081589.png",
+      "achievements": 0
+    },
+    "5869": {
+      "id": 5869,
+      "title": "ESPN International Winter Sports 2002",
+      "image_icon": "https://media.retroachievements.org/Images/170975.png",
+      "achievements": 0
+    },
+    "5960": {
+      "id": 5960,
+      "title": "Ecks vs Sever",
+      "image_icon": "https://media.retroachievements.org/Images/079235.png",
+      "achievements": 0
+    },
+    "5763": {
+      "id": 5763,
+      "title": "Dynasty Warriors: Advance",
+      "image_icon": "https://media.retroachievements.org/Images/094984.png",
+      "achievements": 0
+    },
+    "6689": {
+      "id": 6689,
+      "title": "everGirl",
+      "image_icon": "https://media.retroachievements.org/Images/075016.png",
+      "achievements": 0
+    },
+    "5715": {
+      "id": 5715,
+      "title": "European Super League",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5035": {
+      "id": 5035,
+      "title": "Family Feud",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5338": {
+      "id": 5338,
+      "title": "F-14 Tomcat",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "39520": {
+      "id": 39520,
+      "title": "ESPN Great Outdoor Games: Bass 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5314": {
+      "id": 5314,
+      "title": "F24 Stealth Fighter",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5723": {
+      "id": 5723,
+      "title": "ESPN X Games Skateboarding",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7340": {
+      "id": 7340,
+      "title": "F1 2002",
+      "image_icon": "https://media.retroachievements.org/Images/100198.png",
+      "achievements": 0
+    },
+    "5282": {
+      "id": 5282,
+      "title": "Fantastic Four: Flame On",
+      "image_icon": "https://media.retroachievements.org/Images/073780.png",
+      "achievements": 0
+    },
+    "6233": {
+      "id": 6233,
+      "title": "Fantastic Four",
+      "image_icon": "https://media.retroachievements.org/Images/073776.png",
+      "achievements": 0
+    },
+    "9317": {
+      "id": 9317,
+      "title": "FightBox",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6846": {
+      "id": 6846,
+      "title": "FIFA 2003",
+      "image_icon": "https://media.retroachievements.org/Images/143378.png",
+      "achievements": 0
+    },
+    "9338": {
+      "id": 9338,
+      "title": "FILA Decathlon",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9344": {
+      "id": 9344,
+      "title": "FIFA 2004",
+      "image_icon": "https://media.retroachievements.org/Images/134386.png",
+      "achievements": 0
+    },
+    "12918": {
+      "id": 12918,
+      "title": "Ford Racing 3",
+      "image_icon": "https://media.retroachievements.org/Images/159341.png",
+      "achievements": 0
+    },
+    "7846": {
+      "id": 7846,
+      "title": "Flushed Away",
+      "image_icon": "https://media.retroachievements.org/Images/129730.png",
+      "achievements": 0
+    },
+    "9054": {
+      "id": 9054,
+      "title": "Fortress",
+      "image_icon": "https://media.retroachievements.org/Images/128186.png",
+      "achievements": 29
+    },
+    "7336": {
+      "id": 7336,
+      "title": "Foster's Home for Imaginary Friends",
+      "image_icon": "https://media.retroachievements.org/Images/119583.png",
+      "achievements": 30
+    },
+    "6820": {
+      "id": 6820,
+      "title": "Franklin's Great Adventures",
+      "image_icon": "https://media.retroachievements.org/Images/160371.png",
+      "achievements": 0
+    },
+    "6058": {
+      "id": 6058,
+      "title": "Franklin the Turtle",
+      "image_icon": "https://media.retroachievements.org/Images/163183.png",
+      "achievements": 46
+    },
+    "2536": {
+      "id": 2536,
+      "title": "Freekstyle",
+      "image_icon": "https://media.retroachievements.org/Images/071007.png",
+      "achievements": 0
+    },
+    "13200": {
+      "id": 13200,
+      "title": "Fire Pro Wrestling 2",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "4908": {
+      "id": 4908,
+      "title": "Galidor: Defenders of the Outer Dimension",
+      "image_icon": "https://media.retroachievements.org/Images/106376.png",
+      "achievements": 0
+    },
+    "28405": {
+      "id": 28405,
+      "title": "FIFA World Cup: Germany 2006",
+      "image_icon": "https://media.retroachievements.org/Images/140596.png",
+      "achievements": 0
+    },
+    "7864": {
+      "id": 7864,
+      "title": "Games Explosion!",
+      "image_icon": "https://media.retroachievements.org/Images/025442.png",
+      "achievements": 0
+    },
+    "6971": {
+      "id": 6971,
+      "title": "Garfield: The Search for Pooky",
+      "image_icon": "https://media.retroachievements.org/Images/095050.png",
+      "achievements": 0
+    },
+    "5313": {
+      "id": 5313,
+      "title": "Go Go Beckham! Adventure on Soccer Island",
+      "image_icon": "https://media.retroachievements.org/Images/132219.png",
+      "achievements": 0
+    },
+    "5016": {
+      "id": 5016,
+      "title": "Glory Days",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8203": {
+      "id": 8203,
+      "title": "Gem Smashers",
+      "image_icon": "https://media.retroachievements.org/Images/105690.png",
+      "achievements": 0
+    },
+    "9329": {
+      "id": 9329,
+      "title": "Fire Pro Wrestling",
+      "image_icon": "https://media.retroachievements.org/Images/059074.png",
+      "achievements": 0
+    },
+    "26564": {
+      "id": 26564,
+      "title": "Green Eggs and Ham",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2521": {
+      "id": 2521,
+      "title": "Frogger's Journey: The Forgotten Relic",
+      "image_icon": "https://media.retroachievements.org/Images/080455.png",
+      "achievements": 0
+    },
+    "6402": {
+      "id": 6402,
+      "title": "Gremlins: Stripe vs Gizmo",
+      "image_icon": "https://media.retroachievements.org/Images/008152.png",
+      "achievements": 0
+    },
+    "5078": {
+      "id": 5078,
+      "title": "Hardcore Pool",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6194": {
+      "id": 6194,
+      "title": "Gauntlet: Dark Legacy",
+      "image_icon": "https://media.retroachievements.org/Images/120653.png",
+      "achievements": 42
+    },
+    "8162": {
+      "id": 8162,
+      "title": "GT Advance 2: Rally Racing",
+      "image_icon": "https://media.retroachievements.org/Images/121079.png",
+      "achievements": 95
+    },
+    "12966": {
+      "id": 12966,
+      "title": "Hardcore Pinball",
+      "image_icon": "https://media.retroachievements.org/Images/079112.png",
+      "achievements": 0
+    },
+    "4927": {
+      "id": 4927,
+      "title": "Greg Hastings' Tournament Paintball Max'd",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "4199": {
+      "id": 4199,
+      "title": "Harry Potter and the Order of the Phoenix",
+      "image_icon": "https://media.retroachievements.org/Images/102482.png",
+      "achievements": 0
+    },
+    "9471": {
+      "id": 9471,
+      "title": "High Heat Major League Baseball 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9360": {
+      "id": 9360,
+      "title": "Hey Arnold! The Movie",
+      "image_icon": "https://media.retroachievements.org/Images/122451.png",
+      "achievements": 30
+    },
+    "8821": {
+      "id": 8821,
+      "title": "High Heat Major League Baseball 2003",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8207": {
+      "id": 8207,
+      "title": "Heidi: The Game",
+      "image_icon": "https://media.retroachievements.org/Images/124293.png",
+      "achievements": 20
+    },
+    "5778": {
+      "id": 5778,
+      "title": "Harry Potter: Quidditch World Cup",
+      "image_icon": "https://media.retroachievements.org/Images/044094.png",
+      "achievements": 35
+    },
+    "2525": {
+      "id": 2525,
+      "title": "Hot Potato!",
+      "image_icon": "https://media.retroachievements.org/Images/082453.png",
+      "achievements": 0
+    },
+    "6947": {
+      "id": 6947,
+      "title": "I Spy Challenger!",
+      "image_icon": "https://media.retroachievements.org/Images/116135.png",
+      "achievements": 40
+    },
+    "5718": {
+      "id": 5718,
+      "title": "Harvest Moon: More Friends of Mineral Town",
+      "image_icon": "https://media.retroachievements.org/Images/103397.png",
+      "achievements": 0
+    },
+    "9905": {
+      "id": 9905,
+      "title": "High School Musical: Livin' the Dream",
+      "image_icon": "https://media.retroachievements.org/Images/106673.png",
+      "achievements": 0
+    },
+    "7453": {
+      "id": 7453,
+      "title": "Ice Nine",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9829": {
+      "id": 9829,
+      "title": "Ice Age",
+      "image_icon": "https://media.retroachievements.org/Images/123524.png",
+      "achievements": 25
+    },
+    "9453": {
+      "id": 9453,
+      "title": "Horsez",
+      "image_icon": "https://media.retroachievements.org/Images/087005.png",
+      "achievements": 0
+    },
+    "9296": {
+      "id": 9296,
+      "title": "Hot Wheels: World Race",
+      "image_icon": "https://media.retroachievements.org/Images/118655.png",
+      "achievements": 36
+    },
+    "7374": {
+      "id": 7374,
+      "title": "Hot Wheels: Velocity X",
+      "image_icon": "https://media.retroachievements.org/Images/109461.png",
+      "achievements": 28
+    },
+    "2520": {
+      "id": 2520,
+      "title": "It's Mr Pants",
+      "image_icon": "https://media.retroachievements.org/Images/115496.png",
+      "achievements": 56
+    },
+    "2523": {
+      "id": 2523,
+      "title": "Inspector Gadget Racing",
+      "image_icon": "https://media.retroachievements.org/Images/073376.png",
+      "achievements": 0
+    },
+    "4665": {
+      "id": 4665,
+      "title": "Hugo: Bukkazoom!",
+      "image_icon": "https://media.retroachievements.org/Images/100343.png",
+      "achievements": 0
+    },
+    "9884": {
+      "id": 9884,
+      "title": "International Superstar Soccer Advance",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "10364": {
+      "id": 10364,
+      "title": "Jazz Jackrabbit",
+      "image_icon": "https://media.retroachievements.org/Images/075059.png",
+      "achievements": 0
+    },
+    "2522": {
+      "id": 2522,
+      "title": "Inspector Gadget: Advance Mission",
+      "image_icon": "https://media.retroachievements.org/Images/081586.png",
+      "achievements": 0
+    },
+    "39533": {
+      "id": 39533,
+      "title": "International Karate Advanced",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9975": {
+      "id": 9975,
+      "title": "Jonny Moseley Mad Trix",
+      "image_icon": "https://media.retroachievements.org/Images/082214.png",
+      "achievements": 0
+    },
+    "9887": {
+      "id": 9887,
+      "title": "International Superstar Soccer",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "12989": {
+      "id": 12989,
+      "title": "James Pond: Codename Robocod",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8726": {
+      "id": 8726,
+      "title": "Juka and the Monophonic Menace",
+      "image_icon": "https://media.retroachievements.org/Images/072935.png",
+      "achievements": 0
+    },
+    "6876": {
+      "id": 6876,
+      "title": "Kao the Kangaroo",
+      "image_icon": "https://media.retroachievements.org/Images/094839.png",
+      "achievements": 42
+    },
+    "5711": {
+      "id": 5711,
+      "title": "Jurassic Park III: Island Attack",
+      "image_icon": "https://media.retroachievements.org/Images/123983.png",
+      "achievements": 0
+    },
+    "9700": {
+      "id": 9700,
+      "title": "Justice League: Injustice for All",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7855": {
+      "id": 7855,
+      "title": "Kill.switch",
+      "image_icon": "https://media.retroachievements.org/Images/080307.png",
+      "achievements": 0
+    },
+    "6290": {
+      "id": 6290,
+      "title": "Jimmy Neutron: Boy Genius",
+      "image_icon": "https://media.retroachievements.org/Images/099037.png",
+      "achievements": 23
+    },
+    "17340": {
+      "id": 17340,
+      "title": "Kim Possible 2: Drakken's Demise",
+      "image_icon": "https://media.retroachievements.org/Images/116690.png",
+      "achievements": 30
+    },
+    "7559": {
+      "id": 7559,
+      "title": "Justice League Heroes: The Flash",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8675": {
+      "id": 8675,
+      "title": "Kid Paddle",
+      "image_icon": "https://media.retroachievements.org/Images/087564.png",
+      "achievements": 0
+    },
+    "2542": {
+      "id": 2542,
+      "title": "Konami Collectors Series - Arcade Advanced",
+      "image_icon": "https://media.retroachievements.org/Images/025539.png",
+      "achievements": 0
+    },
+    "6942": {
+      "id": 6942,
+      "title": "Kelly Slater's Pro Surfer",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5549": {
+      "id": 5549,
+      "title": "Justice League Chronicles",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9703": {
+      "id": 9703,
+      "title": "Kong: King of Atlantis",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "12869": {
+      "id": 12869,
+      "title": "Kong: The 8th Wonder of the World",
+      "image_icon": "https://media.retroachievements.org/Images/101027.png",
+      "achievements": 0
+    },
+    "5546": {
+      "id": 5546,
+      "title": "Legends of Wrestling II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7366": {
+      "id": 7366,
+      "title": "Karnaaj Rally",
+      "image_icon": "https://media.retroachievements.org/Images/121068.png",
+      "achievements": 0
+    },
+    "8622": {
+      "id": 8622,
+      "title": "LEGO Island: Xtreme Stunts",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "14167": {
+      "id": 14167,
+      "title": "LEGO Knights' Kingdom",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7454": {
+      "id": 7454,
+      "title": "Let's Ride! Sunshine Stables",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7219": {
+      "id": 7219,
+      "title": "Let's Ride! Friends Forever",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "32072": {
+      "id": 32072,
+      "title": "Little Einsteins",
+      "image_icon": "https://media.retroachievements.org/Images/124213.png",
+      "achievements": 0
+    },
+    "7330": {
+      "id": 7330,
+      "title": "Lizzie McGuire 2: Lizzie Diaries",
+      "image_icon": "https://media.retroachievements.org/Images/146840.png",
+      "achievements": 15
+    },
+    "13817": {
+      "id": 13817,
+      "title": "Kim Possible 3: Team Possible",
+      "image_icon": "https://media.retroachievements.org/Images/116691.png",
+      "achievements": 0
+    },
+    "7068": {
+      "id": 7068,
+      "title": "Lizzie McGuire: On the Go",
+      "image_icon": "https://media.retroachievements.org/Images/144457.png",
+      "achievements": 15
+    },
+    "7294": {
+      "id": 7294,
+      "title": "Kong: The Animated Series",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5132": {
+      "id": 5132,
+      "title": "Let's Ride! Dreamer",
+      "image_icon": "https://media.retroachievements.org/Images/133017.png",
+      "achievements": 0
+    },
+    "9635": {
+      "id": 9635,
+      "title": "Looney Tunes: Back in Action",
+      "image_icon": "https://media.retroachievements.org/Images/071113.png",
+      "achievements": 0
+    },
+    "5700": {
+      "id": 5700,
+      "title": "Little League Baseball 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "1377": {
+      "id": 1377,
+      "title": "M&Ms Blast!",
+      "image_icon": "https://media.retroachievements.org/Images/037362.png",
+      "achievements": 0
+    },
+    "7753": {
+      "id": 7753,
+      "title": "Madden NFL 06",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7101": {
+      "id": 7101,
+      "title": "Madagascar",
+      "image_icon": "https://media.retroachievements.org/Images/115468.png",
+      "achievements": 0
+    },
+    "6877": {
+      "id": 6877,
+      "title": "Lucky Luke: Wanted!",
+      "image_icon": "https://media.retroachievements.org/Images/100344.png",
+      "achievements": 0
+    },
+    "6842": {
+      "id": 6842,
+      "title": "Madden NFL 07",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6404": {
+      "id": 6404,
+      "title": "Madden NFL 2003",
+      "image_icon": "https://media.retroachievements.org/Images/134564.png",
+      "achievements": 0
+    },
+    "6405": {
+      "id": 6405,
+      "title": "Madden NFL 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8172": {
+      "id": 8172,
+      "title": "Lizzie McGuire 3: Homecoming Havoc",
+      "image_icon": "https://media.retroachievements.org/Images/099717.png",
+      "achievements": 0
+    },
+    "13203": {
+      "id": 13203,
+      "title": "Madden NFL 2005",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8945": {
+      "id": 8945,
+      "title": "Looney Tunes: Double Pack",
+      "image_icon": "https://media.retroachievements.org/Images/037276.png",
+      "achievements": 0
+    },
+    "7772": {
+      "id": 7772,
+      "title": "Madden NFL 2004",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9432": {
+      "id": 9432,
+      "title": "Manic Miner",
+      "image_icon": "https://media.retroachievements.org/Images/032129.png",
+      "achievements": 0
+    },
+    "14124": {
+      "id": 14124,
+      "title": "Major League Baseball 2K7",
+      "image_icon": "https://media.retroachievements.org/Images/104818.png",
+      "achievements": 0
+    },
+    "9332": {
+      "id": 9332,
+      "title": "Mary-Kate and Ashley: Girls Night Out",
+      "image_icon": "https://media.retroachievements.org/Images/125865.png",
+      "achievements": 0
+    },
+    "1368": {
+      "id": 1368,
+      "title": "Marvel: Ultimate Alliance",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "11160": {
+      "id": 11160,
+      "title": "Matchbox: Cross Town Heroes",
+      "image_icon": "https://media.retroachievements.org/Images/105299.png",
+      "achievements": 0
+    },
+    "6841": {
+      "id": 6841,
+      "title": "Mat Hoffman's Pro BMX",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13131": {
+      "id": 13131,
+      "title": "Mary-Kate and Ashley: Sweet 16 - Licensed to Drive",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13199": {
+      "id": 13199,
+      "title": "Mat Hoffman's Pro BMX 2",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9446": {
+      "id": 9446,
+      "title": "Lemony Snicket's A Series of Unfortunate Events",
+      "image_icon": "https://media.retroachievements.org/Images/125864.png",
+      "achievements": 0
+    },
+    "10998": {
+      "id": 10998,
+      "title": "Maya the Bee: Sweet Gold",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "39541": {
+      "id": 39541,
+      "title": "Math Patrol: The Kleptoid Threat",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5884": {
+      "id": 5884,
+      "title": "Medabots AX: Rokusho Version",
+      "image_icon": "https://media.retroachievements.org/Images/122122.png",
+      "achievements": 20
+    },
+    "6840": {
+      "id": 6840,
+      "title": "Masters of the Universe He-Man - Power of Grayskull",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "12922": {
+      "id": 12922,
+      "title": "Majesco's Sports Pack",
+      "image_icon": "https://media.retroachievements.org/Images/078476.png",
+      "achievements": 0
+    },
+    "9870": {
+      "id": 9870,
+      "title": "Maya the Bee: The Great Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/024351.png",
+      "achievements": 0
+    },
+    "13404": {
+      "id": 13404,
+      "title": "Mazes of Fate",
+      "image_icon": "https://media.retroachievements.org/Images/093032.png",
+      "achievements": 0
+    },
+    "777": {
+      "id": 777,
+      "title": "Mega Man Battle Network 4: Red Sun",
+      "image_icon": "https://media.retroachievements.org/Images/112985.png",
+      "achievements": 44
+    },
+    "5657": {
+      "id": 5657,
+      "title": "Medal of Honor: Infiltrator",
+      "image_icon": "https://media.retroachievements.org/Images/127484.png",
+      "achievements": 42
+    },
+    "775": {
+      "id": 775,
+      "title": "Mega Man Battle Network 3: White Version",
+      "image_icon": "https://media.retroachievements.org/Images/102930.png",
+      "achievements": 89
+    },
+    "8324": {
+      "id": 8324,
+      "title": "Medal of Honor: Underground",
+      "image_icon": "https://media.retroachievements.org/Images/148663.png",
+      "achievements": 60
+    },
+    "12958": {
+      "id": 12958,
+      "title": "Micro Machines",
+      "image_icon": "https://media.retroachievements.org/Images/081522.png",
+      "achievements": 46
+    },
+    "2511": {
+      "id": 2511,
+      "title": "Mike Tyson's Boxing",
+      "image_icon": "https://media.retroachievements.org/Images/073766.png",
+      "achievements": 0
+    },
+    "29021": {
+      "id": 29021,
+      "title": "MLB SlugFest 2004",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5712": {
+      "id": 5712,
+      "title": "Midway's Greatest Arcade Hits",
+      "image_icon": "https://media.retroachievements.org/Images/078351.png",
+      "achievements": 0
+    },
+    "39553": {
+      "id": 39553,
+      "title": "Minority Report: Everybody Runs",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9336": {
+      "id": 9336,
+      "title": "Monster Jam: Maximum Destruction",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9429": {
+      "id": 9429,
+      "title": "Moorhen 3: ... The Chicken Chase!",
+      "image_icon": "https://media.retroachievements.org/Images/070654.png",
+      "achievements": 0
+    },
+    "5344": {
+      "id": 5344,
+      "title": "Monopoly",
+      "image_icon": "https://media.retroachievements.org/Images/096977.png",
+      "achievements": 36
+    },
+    "2596": {
+      "id": 2596,
+      "title": "Motocross Maniacs Advance",
+      "image_icon": "https://media.retroachievements.org/Images/124338.png",
+      "achievements": 0
+    },
+    "3672": {
+      "id": 3672,
+      "title": "Mr. Nutz",
+      "image_icon": "https://media.retroachievements.org/Images/071744.png",
+      "achievements": 0
+    },
+    "20424": {
+      "id": 20424,
+      "title": "Ms. Pac-Man Maze Madness",
+      "image_icon": "https://media.retroachievements.org/Images/096220.png",
+      "achievements": 33
+    },
+    "9864": {
+      "id": 9864,
+      "title": "Mucha Lucha! Mascaritas of the Lost Code",
+      "image_icon": "https://media.retroachievements.org/Images/123490.png",
+      "achievements": 34
+    },
+    "9615": {
+      "id": 9615,
+      "title": "Monster Trucks Mayhem",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8606": {
+      "id": 8606,
+      "title": "Namco Museum",
+      "image_icon": "https://media.retroachievements.org/Images/078222.png",
+      "achievements": 0
+    },
+    "8210": {
+      "id": 8210,
+      "title": "Moto Racer Advance",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5975": {
+      "id": 5975,
+      "title": "NASCAR Heat 2002",
+      "image_icon": "https://media.retroachievements.org/Images/116759.png",
+      "achievements": 0
+    },
+    "24576": {
+      "id": 24576,
+      "title": "MX 2002 featuring Ricky Carmichael",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8261": {
+      "id": 8261,
+      "title": "NBA Jam 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2426": {
+      "id": 2426,
+      "title": "Mortal Kombat Advance",
+      "image_icon": "https://media.retroachievements.org/Images/152995.png",
+      "achievements": 0
+    },
+    "11661": {
+      "id": 11661,
+      "title": "Need for Speed: Underground",
+      "image_icon": "https://media.retroachievements.org/Images/115236.png",
+      "achievements": 33
+    },
+    "38041": {
+      "id": 38041,
+      "title": "NFL Blitz 2003",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8198": {
+      "id": 8198,
+      "title": "NGT Next Generation Tennis | Roland Garros: French Open 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7800": {
+      "id": 7800,
+      "title": "NHL 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5691": {
+      "id": 5691,
+      "title": "Monster Rancher Advance",
+      "image_icon": "https://media.retroachievements.org/Images/015530.png",
+      "achievements": 0
+    },
+    "6637": {
+      "id": 6637,
+      "title": "Nicktoons: Attack of the Toybots",
+      "image_icon": "https://media.retroachievements.org/Images/126273.png",
+      "achievements": 0
+    },
+    "6609": {
+      "id": 6609,
+      "title": "Nicktoons Unite!",
+      "image_icon": "https://media.retroachievements.org/Images/167027.png",
+      "achievements": 26
+    },
+    "27409": {
+      "id": 27409,
+      "title": "NHL Hitz 20-03",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7757": {
+      "id": 7757,
+      "title": "NFL Blitz 20-02",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "1370": {
+      "id": 1370,
+      "title": "No Rules: Get Phat",
+      "image_icon": "https://media.retroachievements.org/Images/025295.png",
+      "achievements": 0
+    },
+    "2541": {
+      "id": 2541,
+      "title": "Noddy: A Day in Toyland",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "3605": {
+      "id": 3605,
+      "title": "Operation Armored Liberty",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9746": {
+      "id": 9746,
+      "title": "Over the Hedge",
+      "image_icon": "https://media.retroachievements.org/Images/103461.png",
+      "achievements": 24
+    },
+    "39583": {
+      "id": 39583,
+      "title": "Paws & Claws: Pet Resort",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2532": {
+      "id": 2532,
+      "title": "Pac-Man World",
+      "image_icon": "https://media.retroachievements.org/Images/105773.png",
+      "achievements": 38
+    },
+    "9303": {
+      "id": 9303,
+      "title": "Phalanx",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "35036": {
+      "id": 35036,
+      "title": "Paws & Claws: Best Friends - Dogs & Cats",
+      "image_icon": "https://media.retroachievements.org/Images/129724.png",
+      "achievements": 0
+    },
+    "9262": {
+      "id": 9262,
+      "title": "Petz: Hamsterz 2",
+      "image_icon": "https://media.retroachievements.org/Images/112146.png",
+      "achievements": 0
+    },
+    "2535": {
+      "id": 2535,
+      "title": "Phantasy Star Collection",
+      "image_icon": "https://media.retroachievements.org/Images/082332.png",
+      "achievements": 0
+    },
+    "9369": {
+      "id": 9369,
+      "title": "Pinball Challenge Deluxe",
+      "image_icon": "https://media.retroachievements.org/Images/025576.png",
+      "achievements": 0
+    },
+    "5559": {
+      "id": 5559,
+      "title": "Ozzy & Drix",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6951": {
+      "id": 6951,
+      "title": "Pinball Advance",
+      "image_icon": "https://media.retroachievements.org/Images/105682.png",
+      "achievements": 0
+    },
+    "18397": {
+      "id": 18397,
+      "title": "Phil of the Future",
+      "image_icon": "https://media.retroachievements.org/Images/072077.png",
+      "achievements": 0
+    },
+    "2534": {
+      "id": 2534,
+      "title": "Petz Vet",
+      "image_icon": "https://media.retroachievements.org/Images/112382.png",
+      "achievements": 0
+    },
+    "8870": {
+      "id": 8870,
+      "title": "Peter Pan: The Motion Picture Event",
+      "image_icon": "https://media.retroachievements.org/Images/079034.png",
+      "achievements": 0
+    },
+    "29202": {
+      "id": 29202,
+      "title": "Pocket Dogs",
+      "image_icon": "https://media.retroachievements.org/Images/167134.png",
+      "achievements": 0
+    },
+    "12956": {
+      "id": 12956,
+      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "image_icon": "https://media.retroachievements.org/Images/104942.png",
+      "achievements": 0
+    },
+    "7755": {
+      "id": 7755,
+      "title": "Pitfall: The Mayan Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/059070.png",
+      "achievements": 0
+    },
+    "34067": {
+      "id": 34067,
+      "title": "Pitfall: The Lost Expedition",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8767": {
+      "id": 8767,
+      "title": "Payback",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9325": {
+      "id": 9325,
+      "title": "Pocket Music",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13084": {
+      "id": 13084,
+      "title": "Pinky and the Brain: The Master Plan",
+      "image_icon": "https://media.retroachievements.org/Images/103489.png",
+      "achievements": 0
+    },
+    "2431": {
+      "id": 2431,
+      "title": "Pinball Tycoon",
+      "image_icon": "https://media.retroachievements.org/Images/025135.png",
+      "achievements": 0
+    },
+    "5177": {
+      "id": 5177,
+      "title": "Pocket Professor: KwikNotes Volume One",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "21898": {
+      "id": 21898,
+      "title": "Polarium Advance",
+      "image_icon": "https://media.retroachievements.org/Images/065459.png",
+      "achievements": 0
+    },
+    "6315": {
+      "id": 6315,
+      "title": "Popeye: Rush for Spinach",
+      "image_icon": "https://media.retroachievements.org/Images/078057.png",
+      "achievements": 0
+    },
+    "7850": {
+      "id": 7850,
+      "title": "Power Rangers: Dino Thunder",
+      "image_icon": "https://media.retroachievements.org/Images/112392.png",
+      "achievements": 0
+    },
+    "7515": {
+      "id": 7515,
+      "title": "Power Rangers: Ninja Storm",
+      "image_icon": "https://media.retroachievements.org/Images/112853.png",
+      "achievements": 0
+    },
+    "8017": {
+      "id": 8017,
+      "title": "Polly Pocket: Super Splash Island",
+      "image_icon": "https://media.retroachievements.org/Images/086583.png",
+      "achievements": 0
+    },
+    "7292": {
+      "id": 7292,
+      "title": "Power Rangers: Wild Force",
+      "image_icon": "https://media.retroachievements.org/Images/014207.png",
+      "achievements": 0
+    },
+    "6261": {
+      "id": 6261,
+      "title": "Prehistorik Man",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "1369": {
+      "id": 1369,
+      "title": "Pinobee: Wings of Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/059068.png",
+      "achievements": 0
+    },
+    "29867": {
+      "id": 29867,
+      "title": "Premier Manager 2005-2006",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "29866": {
+      "id": 29866,
+      "title": "Premier Manager 2004-2005",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "29335": {
+      "id": 29335,
+      "title": "Princess Natasha - Student, Secret Agent, Princess",
+      "image_icon": "https://media.retroachievements.org/Images/102284.png",
+      "achievements": 0
+    },
+    "5702": {
+      "id": 5702,
+      "title": "Power Rangers: Time Force",
+      "image_icon": "https://media.retroachievements.org/Images/014200.png",
+      "achievements": 0
+    },
+    "4693": {
+      "id": 4693,
+      "title": "Prince of Persia: The Sands of Time",
+      "image_icon": "https://media.retroachievements.org/Images/115404.png",
+      "achievements": 35
+    },
+    "39595": {
+      "id": 39595,
+      "title": "Puppy Luv: Spa and Resort",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7029": {
+      "id": 7029,
+      "title": "Pink Panther: Pinkadelic Pursuit",
+      "image_icon": "https://media.retroachievements.org/Images/129492.png",
+      "achievements": 32
+    },
+    "6252": {
+      "id": 6252,
+      "title": "R-Type III: The Third Lightning",
+      "image_icon": "https://media.retroachievements.org/Images/078038.png",
+      "achievements": 0
+    },
+    "39597": {
+      "id": 39597,
+      "title": "Racing Fever",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "4717": {
+      "id": 4717,
+      "title": "Rampage Puzzle Attack",
+      "image_icon": "https://media.retroachievements.org/Images/080303.png",
+      "achievements": 0
+    },
+    "9460": {
+      "id": 9460,
+      "title": "Rave Master: Special Attack Force",
+      "image_icon": "https://media.retroachievements.org/Images/115499.png",
+      "achievements": 0
+    },
+    "6300": {
+      "id": 6300,
+      "title": "Razor Freestyle Scooter",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2539": {
+      "id": 2539,
+      "title": "Rebelstar: Tactical Command",
+      "image_icon": "https://media.retroachievements.org/Images/128378.png",
+      "achievements": 0
+    },
+    "9702": {
+      "id": 9702,
+      "title": "Reign of Fire",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "39589": {
+      "id": 39589,
+      "title": "Premier Action Soccer",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "4968": {
+      "id": 4968,
+      "title": "Racing Gears Advance",
+      "image_icon": "https://media.retroachievements.org/Images/120635.png",
+      "achievements": 0
+    },
+    "13083": {
+      "id": 13083,
+      "title": "Rec Room Challenge: Darts | Roll-a-Ball | Shuffle Bowl",
+      "image_icon": "https://media.retroachievements.org/Images/078029.png",
+      "achievements": 0
+    },
+    "2510": {
+      "id": 2510,
+      "title": "Road Rash: Jailbreak",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8399": {
+      "id": 8399,
+      "title": "Robopon 2: Ring Version",
+      "image_icon": "https://media.retroachievements.org/Images/078019.png",
+      "achievements": 0
+    },
+    "7548": {
+      "id": 7548,
+      "title": "Rocket Power: Beach Bandits",
+      "image_icon": "https://media.retroachievements.org/Images/113556.png",
+      "achievements": 0
+    },
+    "7758": {
+      "id": 7758,
+      "title": "Rugrats: Castle Capers",
+      "image_icon": "https://media.retroachievements.org/Images/081515.png",
+      "achievements": 0
+    },
+    "6246": {
+      "id": 6246,
+      "title": "Rugrats: Go Wild",
+      "image_icon": "https://media.retroachievements.org/Images/081509.png",
+      "achievements": 0
+    },
+    "8833": {
+      "id": 8833,
+      "title": "Rocket Power: Dream Scheme",
+      "image_icon": "https://media.retroachievements.org/Images/113636.png",
+      "achievements": 0
+    },
+    "5988": {
+      "id": 5988,
+      "title": "Sabre Wulf",
+      "image_icon": "https://media.retroachievements.org/Images/122129.png",
+      "achievements": 60
+    },
+    "5285": {
+      "id": 5285,
+      "title": "Robot Wars: Extreme Destruction",
+      "image_icon": "https://media.retroachievements.org/Images/169393.png",
+      "achievements": 38
+    },
+    "8883": {
+      "id": 8883,
+      "title": "Sabrina the Teenage Witch: Potion Commotion",
+      "image_icon": "https://media.retroachievements.org/Images/101678.png",
+      "achievements": 0
+    },
+    "9322": {
+      "id": 9322,
+      "title": "Salt Lake 2002",
+      "image_icon": "https://media.retroachievements.org/Images/080295.png",
+      "achievements": 0
+    },
+    "9426": {
+      "id": 9426,
+      "title": "Rocket Power: Zero Gravity Zone",
+      "image_icon": "https://media.retroachievements.org/Images/113564.png",
+      "achievements": 0
+    },
+    "5084": {
+      "id": 5084,
+      "title": "Robots",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5390": {
+      "id": 5390,
+      "title": "Scooby-Doo: The Motion Picture",
+      "image_icon": "https://media.retroachievements.org/Images/108663.png",
+      "achievements": 0
+    },
+    "6770": {
+      "id": 6770,
+      "title": "Scooby-Doo and the Cyber Chase",
+      "image_icon": "https://media.retroachievements.org/Images/108665.png",
+      "achievements": 38
+    },
+    "14230": {
+      "id": 14230,
+      "title": "Samurai Deeper Kyo",
+      "image_icon": "https://media.retroachievements.org/Images/024543.png",
+      "achievements": 38
+    },
+    "2530": {
+      "id": 2530,
+      "title": "Sega Rally Championship",
+      "image_icon": "https://media.retroachievements.org/Images/116746.png",
+      "achievements": 16
+    },
+    "18321": {
+      "id": 18321,
+      "title": "Secret Agent Barbie: Royal Jewels Mission",
+      "image_icon": "https://media.retroachievements.org/Images/165882.png",
+      "achievements": 43
+    },
+    "2529": {
+      "id": 2529,
+      "title": "Sega Arcade Gallery",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "4984": {
+      "id": 4984,
+      "title": "Samurai Jack: The Amulet of Time",
+      "image_icon": "https://media.retroachievements.org/Images/096398.png",
+      "achievements": 0
+    },
+    "6952": {
+      "id": 6952,
+      "title": "Scrabble",
+      "image_icon": "https://media.retroachievements.org/Images/021797.png",
+      "achievements": 0
+    },
+    "7240": {
+      "id": 7240,
+      "title": "Sega Smash Pack",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5703": {
+      "id": 5703,
+      "title": "Shaun Palmer's Pro Snowboarder",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7180": {
+      "id": 7180,
+      "title": "SD Gundam Force",
+      "image_icon": "https://media.retroachievements.org/Images/079815.png",
+      "achievements": 0
+    },
+    "9768": {
+      "id": 9768,
+      "title": "Shrek 2: Beg for Mercy!",
+      "image_icon": "https://media.retroachievements.org/Images/123731.png",
+      "achievements": 23
+    },
+    "2161": {
+      "id": 2161,
+      "title": "Shrek: Hassle at the Castle",
+      "image_icon": "https://media.retroachievements.org/Images/108537.png",
+      "achievements": 58
+    },
+    "6227": {
+      "id": 6227,
+      "title": "Shrek 2",
+      "image_icon": "https://media.retroachievements.org/Images/121471.png",
+      "achievements": 77
+    },
+    "9355": {
+      "id": 9355,
+      "title": "Sheep",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6248": {
+      "id": 6248,
+      "title": "Shaman King: Legacy of the Spirits, Sprinting Wolf",
+      "image_icon": "https://media.retroachievements.org/Images/070846.png",
+      "achievements": 0
+    },
+    "10933": {
+      "id": 10933,
+      "title": "Silent Scope",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "32331": {
+      "id": 32331,
+      "title": "Soccer Kid",
+      "image_icon": "https://media.retroachievements.org/Images/113267.png",
+      "achievements": 0
+    },
+    "9150": {
+      "id": 9150,
+      "title": "Smuggler's Run",
+      "image_icon": "https://media.retroachievements.org/Images/171376.png",
+      "achievements": 0
+    },
+    "7960": {
+      "id": 7960,
+      "title": "SimCity 2000",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7206": {
+      "id": 7206,
+      "title": "Shrek: Reekin' Havoc",
+      "image_icon": "https://media.retroachievements.org/Images/111816.png",
+      "achievements": 0
+    },
+    "5512": {
+      "id": 5512,
+      "title": "Riviera: The Promised Land",
+      "image_icon": "https://media.retroachievements.org/Images/108538.png",
+      "achievements": 76
+    },
+    "8584": {
+      "id": 8584,
+      "title": "Space Invaders",
+      "image_icon": "https://media.retroachievements.org/Images/119883.png",
+      "achievements": 0
+    },
+    "2346": {
+      "id": 2346,
+      "title": "Spirits & Spells",
+      "image_icon": "https://media.retroachievements.org/Images/119783.png",
+      "achievements": 60
+    },
+    "7539": {
+      "id": 7539,
+      "title": "Speedball 2",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7698": {
+      "id": 7698,
+      "title": "SpongeBob SquarePants: Creature from the Krusty Krab",
+      "image_icon": "https://media.retroachievements.org/Images/113915.png",
+      "achievements": 40
+    },
+    "39625": {
+      "id": 39625,
+      "title": "Sports Illustrated for Kids: Baseball",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9609": {
+      "id": 9609,
+      "title": "Shaman King: Legacy of the Spirits, Soaring Hawk",
+      "image_icon": "https://media.retroachievements.org/Images/122703.png",
+      "achievements": 0
+    },
+    "9353": {
+      "id": 9353,
+      "title": "Spy Hunter",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9448": {
+      "id": 9448,
+      "title": "Spy Kids 3-D: Game Over",
+      "image_icon": "https://media.retroachievements.org/Images/079043.png",
+      "achievements": 0
+    },
+    "9449": {
+      "id": 9449,
+      "title": "Spy Kids Challenger",
+      "image_icon": "https://media.retroachievements.org/Images/095532.png",
+      "achievements": 0
+    },
+    "9624": {
+      "id": 9624,
+      "title": "SSX 3",
+      "image_icon": "https://media.retroachievements.org/Images/070983.png",
+      "achievements": 0
+    },
+    "4205": {
+      "id": 4205,
+      "title": "Spyro Orange: The Cortex Conspiracy",
+      "image_icon": "https://media.retroachievements.org/Images/040177.png",
+      "achievements": 59
+    },
+    "39626": {
+      "id": 39626,
+      "title": "Sports Illustrated for Kids: Football",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "14222": {
+      "id": 14222,
+      "title": "Stadium Games",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2153": {
+      "id": 2153,
+      "title": "Star Wars: Flight of the Falcon",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9356": {
+      "id": 9356,
+      "title": "Star Wars: Jedi Power Battles",
+      "image_icon": "https://media.retroachievements.org/Images/117181.png",
+      "achievements": 0
+    },
+    "31049": {
+      "id": 31049,
+      "title": "Strawberry Shortcake: Summertime Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "39627": {
+      "id": 39627,
+      "title": "Street Jam Basketball",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "31050": {
+      "id": 31050,
+      "title": "Strawberry Shortcake: Sweet Dreams",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5577": {
+      "id": 5577,
+      "title": "Star Wars Trilogy: Apprentice of the Force",
+      "image_icon": "https://media.retroachievements.org/Images/111791.png",
+      "achievements": 34
+    },
+    "5920": {
+      "id": 5920,
+      "title": "SSX Tricky",
+      "image_icon": "https://media.retroachievements.org/Images/114919.png",
+      "achievements": 0
+    },
+    "6662": {
+      "id": 6662,
+      "title": "Star Wars: The New Droid Army",
+      "image_icon": "https://media.retroachievements.org/Images/075097.png",
+      "achievements": 0
+    },
+    "9370": {
+      "id": 9370,
+      "title": "Stuart Little 2",
+      "image_icon": "https://media.retroachievements.org/Images/170819.png",
+      "achievements": 0
+    },
+    "8395": {
+      "id": 8395,
+      "title": "Steel Empire",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9450": {
+      "id": 9450,
+      "title": "Strike Force Hydra",
+      "image_icon": "https://media.retroachievements.org/Images/039095.png",
+      "achievements": 0
+    },
+    "12961": {
+      "id": 12961,
+      "title": "Super Collapse! II",
+      "image_icon": "https://media.retroachievements.org/Images/023974.png",
+      "achievements": 0
+    },
+    "9343": {
+      "id": 9343,
+      "title": "Super Dropzone: Intergalactic Rescue Mission",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7291": {
+      "id": 7291,
+      "title": "Super Bust-A-Move",
+      "image_icon": "https://media.retroachievements.org/Images/085462.png",
+      "achievements": 0
+    },
+    "9354": {
+      "id": 9354,
+      "title": "Super Hornet F|A-18F",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9140": {
+      "id": 9140,
+      "title": "Star X",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "10996": {
+      "id": 10996,
+      "title": "Super Duper Sumos",
+      "image_icon": "https://media.retroachievements.org/Images/077857.png",
+      "achievements": 0
+    },
+    "9285": {
+      "id": 9285,
+      "title": "Surf's Up",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7729": {
+      "id": 7729,
+      "title": "Tak 2: The Staff of Dreams",
+      "image_icon": "https://media.retroachievements.org/Images/113591.png",
+      "achievements": 29
+    },
+    "4907": {
+      "id": 4907,
+      "title": "Tales of Phantasia",
+      "image_icon": "https://media.retroachievements.org/Images/003975.png",
+      "achievements": 0
+    },
+    "9928": {
+      "id": 9928,
+      "title": "Superman: Countdown to Apokolips",
+      "image_icon": "https://media.retroachievements.org/Images/055617.png",
+      "achievements": 0
+    },
+    "10638": {
+      "id": 10638,
+      "title": "Tarzan: Return to the Jungle",
+      "image_icon": "https://media.retroachievements.org/Images/110026.png",
+      "achievements": 0
+    },
+    "2508": {
+      "id": 2508,
+      "title": "Teen Titans",
+      "image_icon": "https://media.retroachievements.org/Images/096399.png",
+      "achievements": 0
+    },
+    "2507": {
+      "id": 2507,
+      "title": "Teen Titans 2: The Brotherhood's Revenge",
+      "image_icon": "https://media.retroachievements.org/Images/117103.png",
+      "achievements": 33
+    },
+    "9929": {
+      "id": 9929,
+      "title": "Superman Returns: Fortress of Solitude",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7730": {
+      "id": 7730,
+      "title": "Tak: The Great Juju Challenge",
+      "image_icon": "https://media.retroachievements.org/Images/113596.png",
+      "achievements": 0
+    },
+    "8205": {
+      "id": 8205,
+      "title": "Tennis Masters Series 2003",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8448": {
+      "id": 8448,
+      "title": "Ten Pin Alley 2",
+      "image_icon": "https://media.retroachievements.org/Images/025572.png",
+      "achievements": 0
+    },
+    "6606": {
+      "id": 6606,
+      "title": "Texas Hold 'Em Poker",
+      "image_icon": "https://media.retroachievements.org/Images/025754.png",
+      "achievements": 0
+    },
+    "8512": {
+      "id": 8512,
+      "title": "The Adventures of Jimmy Neutron: Boy Genius - Jet Fusion",
+      "image_icon": "https://media.retroachievements.org/Images/086213.png",
+      "achievements": 0
+    },
+    "6835": {
+      "id": 6835,
+      "title": "Terminator 3: Rise of the Machines",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8609": {
+      "id": 8609,
+      "title": "The Adventures of Jimmy Neutron: Boy Genius - Attack of the Twonkies",
+      "image_icon": "https://media.retroachievements.org/Images/086211.png",
+      "achievements": 0
+    },
+    "8652": {
+      "id": 8652,
+      "title": "The Adventures of Jimmy Neutron: Boy Genius vs. Jimmy Negatron",
+      "image_icon": "https://media.retroachievements.org/Images/125360.png",
+      "achievements": 40
+    },
+    "7959": {
+      "id": 7959,
+      "title": "The Barbie Diaries: High School Mystery",
+      "image_icon": "https://media.retroachievements.org/Images/119059.png",
+      "achievements": 18
+    },
+    "7728": {
+      "id": 7728,
+      "title": "Tak and the Power of Juju",
+      "image_icon": "https://media.retroachievements.org/Images/085465.png",
+      "achievements": 0
+    },
+    "7703": {
+      "id": 7703,
+      "title": "The Bee Game",
+      "image_icon": "https://media.retroachievements.org/Images/070348.png",
+      "achievements": 0
+    },
+    "7688": {
+      "id": 7688,
+      "title": "The Berenstain Bears and the Spooky Old Tree",
+      "image_icon": "https://media.retroachievements.org/Images/086430.png",
+      "achievements": 0
+    },
+    "7214": {
+      "id": 7214,
+      "title": "The Cheetah Girls",
+      "image_icon": "https://media.retroachievements.org/Images/122916.png",
+      "achievements": 0
+    },
+    "28435": {
+      "id": 28435,
+      "title": "That's So Raven",
+      "image_icon": "https://media.retroachievements.org/Images/129264.png",
+      "achievements": 0
+    },
+    "36770": {
+      "id": 36770,
+      "title": "The Cat in the Hat (2005)",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9320": {
+      "id": 9320,
+      "title": "The Flintstones: Big Trouble in Bedrock",
+      "image_icon": "https://media.retroachievements.org/Images/093179.png",
+      "achievements": 0
+    },
+    "9055": {
+      "id": 9055,
+      "title": "The Ant Bully",
+      "image_icon": "https://media.retroachievements.org/Images/069756.png",
+      "achievements": 0
+    },
+    "6159": {
+      "id": 6159,
+      "title": "The Invincible Iron Man",
+      "image_icon": "https://media.retroachievements.org/Images/105674.png",
+      "achievements": 0
+    },
+    "6665": {
+      "id": 6665,
+      "title": "The Land Before Time",
+      "image_icon": "https://media.retroachievements.org/Images/103526.png",
+      "achievements": 0
+    },
+    "7177": {
+      "id": 7177,
+      "title": "The Chronicles of Narnia: The Lion, the Witch, and the Wardrobe",
+      "image_icon": "https://media.retroachievements.org/Images/130952.png",
+      "achievements": 0
+    },
+    "9757": {
+      "id": 9757,
+      "title": "The Jungle Book",
+      "image_icon": "https://media.retroachievements.org/Images/080311.png",
+      "achievements": 0
+    },
+    "24822": {
+      "id": 24822,
+      "title": "The Cat in the Hat",
+      "image_icon": "https://media.retroachievements.org/Images/101010.png",
+      "achievements": 0
+    },
+    "26961": {
+      "id": 26961,
+      "title": "The Little Mermaid: Magic in Two Kingdoms",
+      "image_icon": "https://media.retroachievements.org/Images/101032.png",
+      "achievements": 0
+    },
+    "8117": {
+      "id": 8117,
+      "title": "The Mummy",
+      "image_icon": "https://media.retroachievements.org/Images/157689.png",
+      "achievements": 0
+    },
+    "7381": {
+      "id": 7381,
+      "title": "The Lord of the Rings: The Third Age",
+      "image_icon": "https://media.retroachievements.org/Images/131069.png",
+      "achievements": 0
+    },
+    "6982": {
+      "id": 6982,
+      "title": "The Proud Family",
+      "image_icon": "https://media.retroachievements.org/Images/170700.png",
+      "achievements": 0
+    },
+    "4674": {
+      "id": 4674,
+      "title": "The Powerpuff Girls: Mojo Jojo A-Go-Go",
+      "image_icon": "https://media.retroachievements.org/Images/083416.png",
+      "achievements": 18
+    },
+    "7244": {
+      "id": 7244,
+      "title": "The Revenge of Shinobi",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "3640": {
+      "id": 3640,
+      "title": "The Revenge of the Smurfs",
+      "image_icon": "https://media.retroachievements.org/Images/113793.png",
+      "achievements": 0
+    },
+    "9339": {
+      "id": 9339,
+      "title": "The Scorpion King: Sword of Osiris",
+      "image_icon": "https://media.retroachievements.org/Images/119018.png",
+      "achievements": 27
+    },
+    "8367": {
+      "id": 8367,
+      "title": "The Tower SP",
+      "image_icon": "https://media.retroachievements.org/Images/025568.png",
+      "achievements": 0
+    },
+    "9342": {
+      "id": 9342,
+      "title": "The Three Stooges",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "4955": {
+      "id": 4955,
+      "title": "The Wild Thornberrys Movie",
+      "image_icon": "https://media.retroachievements.org/Images/083992.png",
+      "achievements": 0
+    },
+    "7496": {
+      "id": 7496,
+      "title": "The Wild",
+      "image_icon": "https://media.retroachievements.org/Images/070578.png",
+      "achievements": 0
+    },
+    "18376": {
+      "id": 18376,
+      "title": "The Suite Life of Zack & Cody: Tipton Caper",
+      "image_icon": "https://media.retroachievements.org/Images/052149.png",
+      "achievements": 0
+    },
+    "6256": {
+      "id": 6256,
+      "title": "Thunderbirds: International Rescue",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36771": {
+      "id": 36771,
+      "title": "Thunderbirds",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "15708": {
+      "id": 15708,
+      "title": "Three-in-One Pack: Sorry! + Aggravation + Scrabble Junior",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "27205": {
+      "id": 27205,
+      "title": "Tiger Woods PGA Tour Golf",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8088": {
+      "id": 8088,
+      "title": "Thunder Alley",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5034": {
+      "id": 5034,
+      "title": "Tiny Toon Adventures: Wacky Stackers",
+      "image_icon": "https://media.retroachievements.org/Images/025662.png",
+      "achievements": 0
+    },
+    "31313": {
+      "id": 31313,
+      "title": "TOCA World Touring Cars",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9514": {
+      "id": 9514,
+      "title": "Tiny Toon Adventures: Buster's Bad Dream",
+      "image_icon": "https://media.retroachievements.org/Images/083184.png",
+      "achievements": 0
+    },
+    "9498": {
+      "id": 9498,
+      "title": "Tom and Jerry in Infurnal Escape",
+      "image_icon": "https://media.retroachievements.org/Images/093180.png",
+      "achievements": 0
+    },
+    "7492": {
+      "id": 7492,
+      "title": "The Sims 2: Pets",
+      "image_icon": "https://media.retroachievements.org/Images/091022.png",
+      "achievements": 72
+    },
+    "9305": {
+      "id": 9305,
+      "title": "Tom and Jerry: The Magic Ring",
+      "image_icon": "https://media.retroachievements.org/Images/086130.png",
+      "achievements": 0
+    },
+    "6573": {
+      "id": 6573,
+      "title": "Tomb Raider: Legend",
+      "image_icon": "https://media.retroachievements.org/Images/022313.png",
+      "achievements": 0
+    },
+    "9803": {
+      "id": 9803,
+      "title": "Tonka: On the Job",
+      "image_icon": "https://media.retroachievements.org/Images/111507.png",
+      "achievements": 59
+    },
+    "7956": {
+      "id": 7956,
+      "title": "Tony Hawk's American Sk8land",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9126": {
+      "id": 9126,
+      "title": "Top Gun: Combat Zones",
+      "image_icon": "https://media.retroachievements.org/Images/103962.png",
+      "achievements": 0
+    },
+    "9389": {
+      "id": 9389,
+      "title": "Top Gun Firestorm Advance",
+      "image_icon": "https://media.retroachievements.org/Images/080289.png",
+      "achievements": 0
+    },
+    "39680": {
+      "id": 39680,
+      "title": "Total Soccer 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "27204": {
+      "id": 27204,
+      "title": "Tiger Woods PGA Tour 2004",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7727": {
+      "id": 7727,
+      "title": "Tony Hawk's Pro Skater 4",
+      "image_icon": "https://media.retroachievements.org/Images/091206.png",
+      "achievements": 43
+    },
+    "18835": {
+      "id": 18835,
+      "title": "Trick Star",
+      "image_icon": "https://media.retroachievements.org/Images/071011.png",
+      "achievements": 0
+    },
+    "7751": {
+      "id": 7751,
+      "title": "Tom Clancy's Rainbow Six Rogue Spear",
+      "image_icon": "https://media.retroachievements.org/Images/101904.png",
+      "achievements": 75
+    },
+    "18369": {
+      "id": 18369,
+      "title": "Top Gear GT Championship",
+      "image_icon": "https://media.retroachievements.org/Images/051995.png",
+      "achievements": 0
+    },
+    "6188": {
+      "id": 6188,
+      "title": "Tom and Jerry Tales",
+      "image_icon": "https://media.retroachievements.org/Images/161136.png",
+      "achievements": 0
+    },
+    "9088": {
+      "id": 9088,
+      "title": "Ty the Tasmanian Tiger 3: Night of the Quinkan",
+      "image_icon": "https://media.retroachievements.org/Images/102718.png",
+      "achievements": 54
+    },
+    "7922": {
+      "id": 7922,
+      "title": "Ultimate Arcade Games",
+      "image_icon": "https://media.retroachievements.org/Images/037263.png",
+      "achievements": 0
+    },
+    "8587": {
+      "id": 8587,
+      "title": "Turbo Turtle Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/104797.png",
+      "achievements": 23
+    },
+    "8320": {
+      "id": 8320,
+      "title": "Ultimate Card Games",
+      "image_icon": "https://media.retroachievements.org/Images/085452.png",
+      "achievements": 0
+    },
+    "6932": {
+      "id": 6932,
+      "title": "Turok: Evolution",
+      "image_icon": "https://media.retroachievements.org/Images/137909.png",
+      "achievements": 0
+    },
+    "799": {
+      "id": 799,
+      "title": "Ultimate Puzzle Games",
+      "image_icon": "https://media.retroachievements.org/Images/085530.png",
+      "achievements": 0
+    },
+    "34895": {
+      "id": 34895,
+      "title": "Ultimate Beach Soccer",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6970": {
+      "id": 6970,
+      "title": "Tron 2.0: Killer App",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9755": {
+      "id": 9755,
+      "title": "Unfabulous",
+      "image_icon": "https://media.retroachievements.org/Images/106671.png",
+      "achievements": 0
+    },
+    "5015": {
+      "id": 5015,
+      "title": "Tony Hawk's Underground 2",
+      "image_icon": "https://media.retroachievements.org/Images/077773.png",
+      "achievements": 0
+    },
+    "17701": {
+      "id": 17701,
+      "title": "Urban Yeti!",
+      "image_icon": "https://media.retroachievements.org/Images/126712.png",
+      "achievements": 16
+    },
+    "6288": {
+      "id": 6288,
+      "title": "Ultimate Brain Games",
+      "image_icon": "https://media.retroachievements.org/Images/085190.png",
+      "achievements": 0
+    },
+    "12927": {
+      "id": 12927,
+      "title": "Uno Free Fall",
+      "image_icon": "https://media.retroachievements.org/Images/077748.png",
+      "achievements": 0
+    },
+    "6408": {
+      "id": 6408,
+      "title": "Ultimate Spider-Man",
+      "image_icon": "https://media.retroachievements.org/Images/110737.png",
+      "achievements": 80
+    },
+    "12921": {
+      "id": 12921,
+      "title": "Uno 52",
+      "image_icon": "https://media.retroachievements.org/Images/072264.png",
+      "achievements": 0
+    },
+    "9098": {
+      "id": 9098,
+      "title": "Ty the Tasmanian Tiger 2: Bush Rescue",
+      "image_icon": "https://media.retroachievements.org/Images/106582.png",
+      "achievements": 66
+    },
+    "14168": {
+      "id": 14168,
+      "title": "V.I.P.",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "798": {
+      "id": 798,
+      "title": "Tony Hawk's Pro Skater 3",
+      "image_icon": "https://media.retroachievements.org/Images/096548.png",
+      "achievements": 50
+    },
+    "12834": {
+      "id": 12834,
+      "title": "VeggieTales: LarryBoy and the Bad Apple",
+      "image_icon": "https://media.retroachievements.org/Images/017314.png",
+      "achievements": 0
+    },
+    "5779": {
+      "id": 5779,
+      "title": "Van Helsing",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9326": {
+      "id": 9326,
+      "title": "Virtual Kasparov",
+      "image_icon": "https://media.retroachievements.org/Images/106377.png",
+      "achievements": 47
+    },
+    "6739": {
+      "id": 6739,
+      "title": "Virtua Tennis",
+      "image_icon": "https://media.retroachievements.org/Images/118076.png",
+      "achievements": 70
+    },
+    "10970": {
+      "id": 10970,
+      "title": "W.I.T.C.H.",
+      "image_icon": "https://media.retroachievements.org/Images/117132.png",
+      "achievements": 0
+    },
+    "32715": {
+      "id": 32715,
+      "title": "Ultimate Muscle: The Kinnikuman Legacy - The Path of the Superhero",
+      "image_icon": "https://media.retroachievements.org/Images/111854.png",
+      "achievements": 21
+    },
+    "20301": {
+      "id": 20301,
+      "title": "Wakeboarding Unleashed featuring Shaun Murray",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6066": {
+      "id": 6066,
+      "title": "Wild Thornberrys: The Chimp Chase",
+      "image_icon": "https://media.retroachievements.org/Images/113606.png",
+      "achievements": 0
+    },
+    "2586": {
+      "id": 2586,
+      "title": "Whac-A-Mole",
+      "image_icon": "https://media.retroachievements.org/Images/124642.png",
+      "achievements": 0
+    },
+    "9111": {
+      "id": 9111,
+      "title": "Ultimate Winter Games",
+      "image_icon": "https://media.retroachievements.org/Images/077750.png",
+      "achievements": 0
+    },
+    "6275": {
+      "id": 6275,
+      "title": "Woody Woodpecker in Crazy Castle 5",
+      "image_icon": "https://media.retroachievements.org/Images/116443.png",
+      "achievements": 0
+    },
+    "5290": {
+      "id": 5290,
+      "title": "World Poker Tour",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "39659": {
+      "id": 39659,
+      "title": "Winter Sports",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "20073": {
+      "id": 20073,
+      "title": "Word Safari: The Friendship Totems",
+      "image_icon": "https://media.retroachievements.org/Images/070849.png",
+      "achievements": 0
+    },
+    "39662": {
+      "id": 39662,
+      "title": "World Tennis Stars",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "39660": {
+      "id": 39660,
+      "title": "Winx Club: Quest for the Codex",
+      "image_icon": "https://media.retroachievements.org/Images/160779.png",
+      "achievements": 0
+    },
+    "8211": {
+      "id": 8211,
+      "title": "WTA Tour Tennis",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6221": {
+      "id": 6221,
+      "title": "WWE Survivor Series",
+      "image_icon": "https://media.retroachievements.org/Images/083307.png",
+      "achievements": 0
+    },
+    "6222": {
+      "id": 6222,
+      "title": "WWE Road to WrestleMania X8",
+      "image_icon": "https://media.retroachievements.org/Images/083310.png",
+      "achievements": 0
+    },
+    "7843": {
+      "id": 7843,
+      "title": "Wings",
+      "image_icon": "https://media.retroachievements.org/Images/080280.png",
+      "achievements": 0
+    },
+    "12955": {
+      "id": 12955,
+      "title": "XS Moto",
+      "image_icon": "https://media.retroachievements.org/Images/077685.png",
+      "achievements": 0
+    },
+    "6232": {
+      "id": 6232,
+      "title": "XXX",
+      "image_icon": "https://media.retroachievements.org/Images/070613.png",
+      "achievements": 0
+    },
+    "6217": {
+      "id": 6217,
+      "title": "WWF: Road to WrestleMania",
+      "image_icon": "https://media.retroachievements.org/Images/083332.png",
+      "achievements": 0
+    },
+    "8561": {
+      "id": 8561,
+      "title": "Winx Club",
+      "image_icon": "https://media.retroachievements.org/Images/124248.png",
+      "achievements": 42
+    },
+    "14258": {
+      "id": 14258,
+      "title": "Zapper: One Wicked Cricket!",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "17089": {
+      "id": 17089,
+      "title": "Zidane Football Generation 2002",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6642": {
+      "id": 6642,
+      "title": "X2: Wolverine's Revenge",
+      "image_icon": "https://media.retroachievements.org/Images/082403.png",
+      "achievements": 0
+    },
+    "9363": {
+      "id": 9363,
+      "title": "ZooCube",
+      "image_icon": "https://media.retroachievements.org/Images/080276.png",
+      "achievements": 0
+    },
+    "6620": {
+      "id": 6620,
+      "title": "Zooo: Action Puzzle Game",
+      "image_icon": "https://media.retroachievements.org/Images/036704.png",
+      "achievements": 22
+    },
+    "2519": {
+      "id": 2519,
+      "title": "Zoey 101",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "11130": {
+      "id": 11130,
+      "title": "~Unlicensed~ Qwak",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
     }
   },
   "recognized_hashes": [
@@ -64236,6 +67386,7 @@
     "3951615DDAE186F6506BC895E5492323",
     "39518ECF223CB962796C12B407ED6779",
     "3953F9193679D628BB54A559F67C970C",
+    "395506B34C2080FEA0E445616F093820",
     "3955F28AA53F0BC308EFB2C13F65CE09",
     "39564BB823B7286AD977D6428A020E5F",
     "39566861386FB7525B0EAFCF6255C994",
@@ -64867,7 +68018,6 @@
     "3C49BF7386D2C16DC13E04FD87324C20",
     "3C4A05C9F667362C317510ED8C55FEC4",
     "3C4ADDAE3B00A64DDF1108E93DA4E591",
-    "3C4EEAAED3404AEF58C8182518715663",
     "3C55C0562985919476AE0420B68EAC46",
     "3C5636C2DABAB9B5BFAEDC04F3206053",
     "3C56786053418BD1BFAFB144FD767832",
@@ -66752,6 +69902,7 @@
     "451F380C17C09207A2D20BF8B20B6C79",
     "451FED38D7BD918AA1678D4AD650F089",
     "4520EE5D8D0FCF151A3332966F7EBDA0",
+    "452151FD8768842F4067FD4237364666",
     "4522482322A50626BA1C11000A97CF28",
     "4523452D7DDE5E486187B384FEE751A7",
     "45240CB3480802DC4E3D7CC9A1FDE055",
@@ -70516,6 +73667,7 @@
     "577403D2037C527D845E53A935788079",
     "5774C875DFD6FE440E7F4C16FB71E696",
     "57755FFC6B7096567D17E10F4C26D4CE",
+    "577564721CDCB0EFB4734120BC328A67",
     "577645D68DD4B42F3B8FF7B043E843EF",
     "5776965258EE78832E7EABC0DB66FF4B",
     "5778C1E8734E9B0990936DAF2E66F0BD",
@@ -87710,6 +90862,7 @@
     "AA1D5EEFFCD5E4577DB9EE6D9B1100F9",
     "AA1D9DD2A9329530B925E7CBFE5AE8C6",
     "AA1E384BD43B0C607BF3367CCFB4C4C8",
+    "AA1E70E0DF6EF02FFB5B91EBAFBE3138",
     "AA1EA007F07AA246732B3C633FC2AD3C",
     "AA2122E4DCFE20DB01FDD8A1296EC351",
     "AA21FFC28CE73EA677B8146039667C27",

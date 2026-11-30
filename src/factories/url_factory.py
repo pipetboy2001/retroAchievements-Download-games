@@ -324,6 +324,47 @@ class DSiOctober2025URLGenerator(URLGenerator):
         return _item_torrent_url(self.ITEM)
 
 
+class _RetroachievementsRomsReplacementGenerator(URLGenerator):
+    """Base para consolas cuyo reemplazo vive en el item compartido
+    'retroachievements-roms' (un unico zip 'RetroAchievements ROMs.zip'
+    con las roms de varias consolas sueltas adentro, una carpeta por
+    consola, sin subcarpeta por juego). No esta access-restricted y
+    expone cada archivo interno via /download/<item>/<outer>.zip/<interno>
+    igual que los demas reemplazos de un nivel. Las subclases solo
+    definen CONSOLE_ROOT (primer segmento del rom_path) y OVERRIDE_FILE
+    (Data/<consola>_source_override.json, generado a mano matcheando por
+    hash real contra RA -- ver docs/adding-a-game-source.md)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    ITEM = "retroachievements-roms"
+    OUTER_ZIP = "RetroAchievements ROMs.zip"
+    CONSOLE_ROOT = ""
+    OVERRIDE_FILE = ""
+
+    def generate_url(self, rom_path: str) -> str:
+        rel = _normalize_slashes(rom_path)
+        filename = _load_source_override(self.OVERRIDE_FILE).get(rel)
+        if filename:
+            return (
+                f"https://archive.org/download/{self.ITEM}/{quote(self.OUTER_ZIP, safe='')}/{quote(filename, safe='')}"
+            )
+        return self.BASE_URL + _encode_rel_path(rel)
+
+    def can_handle(self, rom_path: str) -> bool:
+        return _normalize_slashes(rom_path).split("/", 1)[0] == self.CONSOLE_ROOT
+
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        rel = _normalize_slashes(rom_path)
+        if rel not in _load_source_override(self.OVERRIDE_FILE):
+            return None
+        return _item_torrent_url(self.ITEM)
+
+
+class GameBoyAdvanceURLGenerator(_RetroachievementsRomsReplacementGenerator):
+    CONSOLE_ROOT = "Game Boy Advance"
+    OVERRIDE_FILE = "Data/gba_source_override.json"
+
+
 class N64URLGenerator(URLGenerator):
     """Generador de URLs para Nintendo 64.
 
@@ -436,6 +477,7 @@ class URLGeneratorFactory:
         DSiOctober2025URLGenerator(),
         N64URLGenerator(),
         PokemonMiniURLGenerator(),
+        GameBoyAdvanceURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -519,6 +561,14 @@ if __name__ == "__main__":  # pragma: no cover
     ) == (
         "https://archive.org/download/sm64-ra/SM64%20RA.zip/"
         "Doki%20Doki%20Mario%2064%20%282018%29%20%5Bby%20Kaze%20Emanuar%5D.zip"
+    )
+
+    # Game Boy Advance: reemplazo compartido en el item 'retroachievements-roms'.
+    assert URLGeneratorFactory.generate_url(
+        "Game Boy Advance/3-In-1 Pack - Risk + Battleship + Clue/3-In-1 Pack Risk + Battleship + Clue.gba"
+    ) == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
+        "3-In-1%20Pack%20Risk%20%2B%20Battleship%20%2B%20Clue.gba"
     )
 
     print("url_factory smoke check: OK")
