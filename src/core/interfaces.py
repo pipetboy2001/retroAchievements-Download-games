@@ -40,6 +40,16 @@ class URLGenerator(ABC):
         """Determina si este generador puede manejar la ROM."""
         pass
 
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        """URL del .torrent del item de archive.org, si hay uno usable.
+
+        Varias colecciones (v5, NES, PSP, PS1, Arcade) estan marcadas
+        access-restricted-item en archive.org -- bloqueadas para todos,
+        con o sin login, no es un tema de disponibilidad de torrent. Por
+        defecto no hay torrent; solo los generadores con item publico lo
+        sobreescriben."""
+        return None
+
 
 class DataProvider(ABC):
     """Proveedor abstracto de datos."""

@@ -3,7 +3,7 @@ Factory para crear generadores de URL según la consola/plataforma.
 """
 
 import json
-from typing import Dict
+from typing import Dict, Optional
 from urllib.parse import quote
 
 from ..core.interfaces import URLGenerator
@@ -37,6 +37,11 @@ def _encode_rel_path(path: str) -> str:
     - No codifica '/', '-', '_', '.' para URLs más limpias.
     """
     return quote(path, safe="/-_.")
+
+
+def _item_torrent_url(item: str) -> str:
+    """URL del .torrent que archive.org genera automaticamente por item."""
+    return f"https://archive.org/download/{item}/{item}_archive.torrent"
 
 
 def _strip_first_segment_if_matches(path: str, segment: str) -> str:
@@ -77,6 +82,13 @@ class SNESURLGenerator(URLGenerator):
 
     def can_handle(self, rom_path: str) -> bool:
         return "SNES-Super Famicom" in rom_path
+
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        # El item viejo (BASE_URL) no tiene torrent -- solo el de reemplazo.
+        rel = _normalize_slashes(rom_path)
+        if rel not in _load_source_override(self.OVERRIDE_FILE):
+            return None
+        return _item_torrent_url("retroachievementscompatibleromsSNES")
 
 
 class NESURLGenerator(URLGenerator):
@@ -137,6 +149,16 @@ class PS2URLGenerator(URLGenerator):
     def can_handle(self, rom_path: str) -> bool:
         return "PlayStation 2" in rom_path
 
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        rel = _strip_first_segment_if_matches(rom_path, "PlayStation 2")
+        game_name = rel.split("/")[-1] if "/" in rel else rel
+        item = (
+            "retroachievements_collection_PlayStation_2_A-M"
+            if (game_name and game_name[0].upper() < "N")
+            else "retroachievements_collection_PlayStation_2_N-Z"
+        )
+        return _item_torrent_url(item)
+
 
 class SegaURLGenerator(URLGenerator):
     """Generador de URLs para consolas Sega (Genesis, Mega Drive, Sega CD)."""
@@ -194,6 +216,9 @@ class WiiURLGenerator(URLGenerator):
     def can_handle(self, rom_path: str) -> bool:
         return _normalize_slashes(rom_path).split("/", 1)[0] == "WiiWare"
 
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        return _item_torrent_url("RetroAchievementsWii")
+
 
 class WiiDiscURLGenerator(URLGenerator):
     """Generador de URLs para discos de Wii (.rvz/.iso). Mismo item de
@@ -209,6 +234,9 @@ class WiiDiscURLGenerator(URLGenerator):
 
     def can_handle(self, rom_path: str) -> bool:
         return _normalize_slashes(rom_path).split("/", 1)[0] == "Wii"
+
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        return _item_torrent_url("RetroAchievementsWii")
 
 
 class GameCubeURLGenerator(URLGenerator):
@@ -227,6 +255,9 @@ class GameCubeURLGenerator(URLGenerator):
 
     def can_handle(self, rom_path: str) -> bool:
         return _normalize_slashes(rom_path).split("/", 1)[0] == "GameCube"
+
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        return _item_torrent_url("RetroAchievementsGameCube")
 
 
 class DSiOctober2025URLGenerator(URLGenerator):
@@ -264,6 +295,9 @@ class DSiOctober2025URLGenerator(URLGenerator):
 
     def can_handle(self, rom_path: str) -> bool:
         return _normalize_slashes(rom_path) in self.INNER_FILES
+
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        return _item_torrent_url(self.ITEM)
 
 
 class DefaultURLGenerator(URLGenerator):
@@ -311,6 +345,12 @@ class URLGeneratorFactory:
         generator = cls.get_generator(rom_path)
         return generator.generate_url(rom_path)
 
+    @classmethod
+    def generate_torrent_url(cls, rom_path: str) -> Optional[str]:
+        """URL del .torrent, si la fuente de esta ROM tiene uno usable."""
+        generator = cls.get_generator(rom_path)
+        return generator.generate_torrent_url(rom_path)
+
 
 if __name__ == "__main__":  # pragma: no cover
     url = URLGeneratorFactory.generate_url("Nintendo DSi/Mario Calculator/Mario Calculator (USA) (En,Fr,Es).zip")
@@ -334,5 +374,14 @@ if __name__ == "__main__":  # pragma: no cover
         URLGeneratorFactory.generate_url("Wii/Boom Blox (USA) (En,Fr,Es).rvz")
         == "https://archive.org/download/RetroAchievementsWii/Boom%20Blox%20%28USA%29%20%28En%2CFr%2CEs%29.rvz"
     )
+
+    # Torrent: solo disponible para las fuentes cuyo item en archive.org no
+    # esta access-restricted (confirmado a mano, ver docs/adding-a-game-source.md).
+    assert (
+        URLGeneratorFactory.generate_torrent_url("Wii/Boom Blox (USA) (En,Fr,Es).rvz")
+        == "https://archive.org/download/RetroAchievementsWii/RetroAchievementsWii_archive.torrent"
+    )
+    assert URLGeneratorFactory.generate_torrent_url("Genesis-Mega Drive/Sonic.zip") is None
+    assert URLGeneratorFactory.generate_torrent_url("Nintendo DSi/Shantae - Risky's Revenge/Shantae - Risky's Revenge (USA).zip") is None
 
     print("url_factory smoke check: OK")

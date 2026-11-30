@@ -135,6 +135,11 @@ def get_download_url(rom_path: str) -> str:
     return URLGeneratorFactory.generate_url(rom_path)
 
 
+# Función para obtener la URL del torrent (None si la fuente no tiene uno usable)
+def get_torrent_url(rom_path: str):
+    return URLGeneratorFactory.generate_torrent_url(rom_path)
+
+
 # Consolas disponibles y conteos (usado por /api/games)
 def _console_counts(games):
     console_counts = {}
@@ -208,7 +213,14 @@ def get_game_versions():
         for item in json_data[game_id]:
             for hash_key, rom_path in item.items():
                 rom_info = analyze_rom_info(rom_path)
-                versions.append({"hash": hash_key, "rom_path": rom_path, "info": rom_info})
+                versions.append(
+                    {
+                        "hash": hash_key,
+                        "rom_path": rom_path,
+                        "info": rom_info,
+                        "torrent_url": get_torrent_url(rom_path),
+                    }
+                )
 
         # Ordenar por prioridad
         versions.sort(key=lambda x: x["info"]["priority"])
@@ -232,6 +244,7 @@ def search():
             return {
                 "success": True,
                 "download_url": download_url,
+                "torrent_url": get_torrent_url(rom_path),
                 "link_ok": is_download_url_reachable(download_url),
                 "ra_recognized": is_hash_recognized_by_ra(search_term),
                 "name": extract_game_name(rom_path),

@@ -225,6 +225,11 @@ export default function HasherModal({ open, onClose }: { open: boolean; onClose:
                 <button type="button" className="btn-ghost" onClick={() => downloadGame(hash, result.name)}>
                   <BoltIcon /> {t("common.download")}
                 </button>
+                {result.torrent_url && (
+                  <a className="btn-ghost" href={result.torrent_url} target="_blank" rel="noopener">
+                    {t("common.downloadTorrent")}
+                  </a>
+                )}
                 <button type="button" className="btn-ghost" disabled={cart.has(hash)} onClick={addToCart}>
                   {cart.has(hash) ? (
                     <span key="added" className="icon-pop" style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
