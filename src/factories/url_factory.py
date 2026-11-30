@@ -370,6 +370,11 @@ class GameBoyColorURLGenerator(_RetroachievementsRomsReplacementGenerator):
     OVERRIDE_FILE = "Data/gbc_source_override.json"
 
 
+class GameBoyURLGenerator(_RetroachievementsRomsReplacementGenerator):
+    CONSOLE_ROOT = "Game Boy"
+    OVERRIDE_FILE = "Data/gb_source_override.json"
+
+
 class N64URLGenerator(URLGenerator):
     """Generador de URLs para Nintendo 64.
 
@@ -484,6 +489,7 @@ class URLGeneratorFactory:
         PokemonMiniURLGenerator(),
         GameBoyAdvanceURLGenerator(),
         GameBoyColorURLGenerator(),
+        GameBoyURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -582,6 +588,14 @@ if __name__ == "__main__":  # pragma: no cover
     ) == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
         "007%20The%20World%20Is%20Not%20Enough.gbc"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "Game Boy/3 Choume no Tama - Tama and Friends - 3 Choume Obake Panic!!/"
+        "3 Choume no Tama Tama and Friends - 3 Choume Obake Panic!!.gb"
+    ) == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
+        "3%20Choume%20no%20Tama%20Tama%20and%20Friends%20-%203%20Choume%20Obake%20Panic%21%21.gb"
     )
 
     print("url_factory smoke check: OK")
