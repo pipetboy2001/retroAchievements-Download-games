@@ -365,6 +365,11 @@ class GameBoyAdvanceURLGenerator(_RetroachievementsRomsReplacementGenerator):
     OVERRIDE_FILE = "Data/gba_source_override.json"
 
 
+class GameBoyColorURLGenerator(_RetroachievementsRomsReplacementGenerator):
+    CONSOLE_ROOT = "Game Boy Color"
+    OVERRIDE_FILE = "Data/gbc_source_override.json"
+
+
 class N64URLGenerator(URLGenerator):
     """Generador de URLs para Nintendo 64.
 
@@ -478,6 +483,7 @@ class URLGeneratorFactory:
         N64URLGenerator(),
         PokemonMiniURLGenerator(),
         GameBoyAdvanceURLGenerator(),
+        GameBoyColorURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -569,6 +575,13 @@ if __name__ == "__main__":  # pragma: no cover
     ) == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
         "3-In-1%20Pack%20Risk%20%2B%20Battleship%20%2B%20Clue.gba"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "Game Boy Color/007 - The World Is Not Enough/007 - The World is Not Enough (U) [C][!].zip"
+    ) == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
+        "007%20The%20World%20Is%20Not%20Enough.gbc"
     )
 
     print("url_factory smoke check: OK")
