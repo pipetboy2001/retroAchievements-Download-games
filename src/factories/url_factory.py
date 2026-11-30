@@ -382,6 +382,11 @@ if __name__ == "__main__":  # pragma: no cover
         == "https://archive.org/download/RetroAchievementsWii/RetroAchievementsWii_archive.torrent"
     )
     assert URLGeneratorFactory.generate_torrent_url("Genesis-Mega Drive/Sonic.zip") is None
-    assert URLGeneratorFactory.generate_torrent_url("Nintendo DSi/Shantae - Risky's Revenge/Shantae - Risky's Revenge (USA).zip") is None
+    assert (
+        URLGeneratorFactory.generate_torrent_url(
+            "Nintendo DSi/Shantae - Risky's Revenge/Shantae - Risky's Revenge (USA).zip"
+        )
+        is None
+    )
 
     print("url_factory smoke check: OK")
