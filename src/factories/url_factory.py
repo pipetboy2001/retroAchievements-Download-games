@@ -300,6 +300,45 @@ class DSiOctober2025URLGenerator(URLGenerator):
         return _item_torrent_url(self.ITEM)
 
 
+class PokemonMiniURLGenerator(URLGenerator):
+    """Generador de URLs para Pokemon Mini.
+
+    La coleccion compartida v5 (BASE_URL, la misma que DefaultURLGenerator)
+    esta access-restricted-item en archive.org -- bloqueada para todos.
+    Item de reemplazo: 'Retroachievements-collection-nintendo-pokemon-
+    mini_202502', un unico zip con las roms sueltas adentro (sin
+    subcarpeta). Data/pokemon_mini_source_override.json (generado a mano,
+    matcheando por hash real contra RA) mapea rom_path -> nombre de
+    archivo dentro del zip; archive.org expone cada archivo interno via
+    /download/<item>/<outer>.zip/<interno> (confirmado: responde 200 al
+    contenido real, hash verificado contra RA). Lo que no tiene match
+    sigue cayendo en BASE_URL (igual de roto que antes, sin empeorar
+    nada)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    ITEM = "Retroachievements-collection-nintendo-pokemon-mini_202502"
+    OUTER_ZIP = "Nintendo - Pokemon Mini.zip"
+    OVERRIDE_FILE = "Data/pokemon_mini_source_override.json"
+
+    def generate_url(self, rom_path: str) -> str:
+        rel = _normalize_slashes(rom_path)
+        filename = _load_source_override(self.OVERRIDE_FILE).get(rel)
+        if filename:
+            return (
+                f"https://archive.org/download/{self.ITEM}/{quote(self.OUTER_ZIP, safe='')}/{quote(filename, safe='')}"
+            )
+        return self.BASE_URL + _encode_rel_path(rel)
+
+    def can_handle(self, rom_path: str) -> bool:
+        return _normalize_slashes(rom_path).split("/", 1)[0] == "Pokemon Mini"
+
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        rel = _normalize_slashes(rom_path)
+        if rel not in _load_source_override(self.OVERRIDE_FILE):
+            return None
+        return _item_torrent_url(self.ITEM)
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -328,6 +367,7 @@ class URLGeneratorFactory:
         WiiDiscURLGenerator(),
         GameCubeURLGenerator(),
         DSiOctober2025URLGenerator(),
+        PokemonMiniURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -387,6 +427,15 @@ if __name__ == "__main__":  # pragma: no cover
             "Nintendo DSi/Shantae - Risky's Revenge/Shantae - Risky's Revenge (USA).zip"
         )
         is None
+    )
+
+    assert URLGeneratorFactory.generate_url("Pokemon Mini/Pichu Bros. mini/Pichu Bros. Mini (Japan).zip") == (
+        "https://archive.org/download/Retroachievements-collection-nintendo-pokemon-mini_202502/"
+        "Nintendo%20-%20Pokemon%20Mini.zip/Pichu%20Bros.%20Mini%20%28Japan%29.min"
+    )
+    # Sin match en el override (ej. revision distinta) sigue cayendo en v5 (roto, sin empeorar nada).
+    assert "retroachievements_collection_v5" in URLGeneratorFactory.generate_url(
+        "Pokemon Mini/~Homebrew~ Frank the Fruit Fly/Frank the Fruit Fly v.1.6.2.zip"
     )
 
     print("url_factory smoke check: OK")
