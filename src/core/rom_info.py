@@ -4,6 +4,8 @@ metadata de región/hack/traducción. Usado tanto por la app de consola como
 por la web (api/index.py), para no duplicar esta lógica en los dos lados.
 """
 
+import re
+
 
 def get_console_from_rom_path(rom_path: str) -> str:
     """Devuelve el nombre canónico de consola a partir de la carpeta raíz.
@@ -118,6 +120,24 @@ def get_console_from_rom_path(rom_path: str) -> str:
     return pretty or raw
 
 
+def _game_folder_segment(rom_path: str) -> str:
+    """Carpeta inmediatamente anterior al archivo, la misma que usa
+    extract_game_name -- es donde RA mete sus tags de nombre ("~Hack~ Foo",
+    "Foo [Subset - Bonus]"). Devuelve "" si no hay una carpeta de juego
+    válida (p.ej. '!_flycast', la raíz de la consola, o rom_path plano como
+    en arcade)."""
+    path = rom_path.replace("\\", "/").strip()
+    parts = [p for p in path.split("/") if p]
+    if len(parts) < 2:
+        return ""
+    root = parts[0]
+    folder = parts[-2]
+    invalid_folder_names = {root.lower(), "arcade"}
+    if (not folder) or folder.lower() in invalid_folder_names or folder.startswith("!_"):
+        return ""
+    return folder
+
+
 def extract_game_name(rom_path: str) -> str:
     """Extrae el nombre del juego de un rom_path.
 
@@ -130,8 +150,6 @@ def extract_game_name(rom_path: str) -> str:
     if not parts:
         return rom_path
     filename = parts[-1]
-    root = parts[0]
-    folder = parts[-2] if len(parts) >= 2 else ""
 
     def clean(name: str) -> str:
         # Quitar extensión y normalizar espacios/guiones bajos
@@ -140,10 +158,37 @@ def extract_game_name(rom_path: str) -> str:
         # Compactar múltiples espacios
         return " ".join(base.split())
 
-    invalid_folder_names = {root.lower(), "arcade"}
-    is_invalid = (not folder) or folder.lower() in invalid_folder_names or folder.startswith("!_")
-    candidate = folder if not is_invalid else clean(filename)
-    return candidate
+    folder = _game_folder_segment(rom_path)
+    return folder if folder else clean(filename)
+
+
+# Orden de prioridad cuando el nombre combina varias tags (ej. "~Homebrew~
+# ~Demo~ Foo"): hack/homebrew son las categorías más "definitorias" (el juego
+# entero es eso), sin_licencia/prototipo son sobre el cartucho/build, demo es
+# la más "liviana". Es un criterio propio, no una regla publicada por RA.
+_GAME_TYPE_TAGS = [
+    ("hack", re.compile(r"~Hack~", re.IGNORECASE)),
+    ("homebrew", re.compile(r"~Homebrew~", re.IGNORECASE)),
+    ("sin_licencia", re.compile(r"~Unlicensed~", re.IGNORECASE)),
+    ("prototipo", re.compile(r"~Prototype~", re.IGNORECASE)),
+    ("demo", re.compile(r"~Demo~", re.IGNORECASE)),
+]
+_SUBSET_RE = re.compile(r"\[Subset\s*-", re.IGNORECASE)
+
+
+def classify_game(rom_path: str) -> dict:
+    """Clasifica un juego a partir de las convenciones de nombre de RA en el
+    segmento de carpeta: prefijo "~Tag~" (hack/homebrew/prototype/unlicensed/
+    demo) y sufijo "[Subset - ...]" para bonus sets. Sin carpeta de juego
+    válida o sin tag, devuelve los valores por defecto (oficial/principal)."""
+    folder = _game_folder_segment(rom_path)
+    game_type = "oficial"
+    for name, pattern in _GAME_TYPE_TAGS:
+        if pattern.search(folder):
+            game_type = name
+            break
+    set_type = "subset" if _SUBSET_RE.search(folder) else "principal"
+    return {"game_type": game_type, "set_type": set_type}
 
 
 def analyze_rom_info(rom_path: str) -> dict:
@@ -201,5 +246,21 @@ if __name__ == "__main__":  # pragma: no cover
 
     info = analyze_rom_info("PlayStation/Foo [Hack].bin")
     assert info["is_hack"] is True and info["priority"] == 3
+
+    assert classify_game("Genesis-Mega Drive/Sonic the Hedgehog/Sonic (U).zip") == {
+        "game_type": "oficial",
+        "set_type": "principal",
+    }
+    assert classify_game("Genesis-Mega Drive/~Hack~ Sonic Megamix/Sonic Mega Mix.zip")["game_type"] == "hack"
+    assert (
+        classify_game("Sega CD/~Homebrew~ Mighty Mighty Missile!/Mighty Mighty Missile (Unl).zip")["game_type"]
+        == "homebrew"
+    )
+    assert classify_game("Atari 2600/~Homebrew~ ~Demo~ Foo/Foo.zip")["game_type"] == "homebrew"
+    assert classify_game("Atari 2600/~Prototype~ Foo/Foo.zip")["game_type"] == "prototipo"
+    assert classify_game("Atari 2600/~Unlicensed~ Foo/Foo.zip")["game_type"] == "sin_licencia"
+    assert classify_game("Atari 2600/~Demo~ Foo/Foo.zip")["game_type"] == "demo"
+    assert classify_game("SNES-Super Famicom/Foo [Subset - Bonus]/Foo.sfc")["set_type"] == "subset"
+    assert classify_game("arcade/pacman.zip") == {"game_type": "oficial", "set_type": "principal"}
 
     print("rom_info smoke check: OK")
