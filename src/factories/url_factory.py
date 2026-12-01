@@ -834,4 +834,8 @@ if __name__ == "__main__":  # pragma: no cover
         "Cardinal Sins - Recycle Edition (World) (Ja) (v1.02) (WonderWitch) (Aftermarket) (Unl).zip"
     ).startswith("https://archive.org/download/")
 
+    assert URLGeneratorFactory.generate_url("Atari Jaguar/Alien vs. Predator/Alien vs Predator (World).j64").startswith(
+        "https://archive.org/download/"
+    )
+
     print("url_factory smoke check: OK")

@@ -74525,6 +74525,30 @@
       "title": "Digimon Tamers: Battle Spirit",
       "image_icon": "https://media.retroachievements.org/Images/104591.png",
       "achievements": 41
+    },
+    "27930": {
+      "id": 27930,
+      "title": "~Homebrew~ ~Demo~ Star Fighter",
+      "image_icon": "https://media.retroachievements.org/Images/121818.png",
+      "achievements": 10
+    },
+    "5221": {
+      "id": 5221,
+      "title": "Alien vs. Predator",
+      "image_icon": "https://media.retroachievements.org/Images/102469.png",
+      "achievements": 30
+    },
+    "16888": {
+      "id": 16888,
+      "title": "Head-On Soccer | Fever Pitch Soccer",
+      "image_icon": "https://media.retroachievements.org/Images/091707.png",
+      "achievements": 24
+    },
+    "16887": {
+      "id": 16887,
+      "title": "Evolution: Dino Dudes",
+      "image_icon": "https://media.retroachievements.org/Images/071054.png",
+      "achievements": 36
     }
   },
   "recognized_hashes": [
