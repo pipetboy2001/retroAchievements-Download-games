@@ -29214,6 +29214,12 @@
       "image_icon": "https://media.retroachievements.org/Images/084682.png",
       "achievements": 7
     },
+    "13389": {
+      "id": 13389,
+      "title": "~Hack~ Crystal Clear",
+      "image_icon": "https://media.retroachievements.org/Images/158370.png",
+      "achievements": 192
+    },
     "13393": {
       "id": 13393,
       "title": "~Homebrew~ Cookie Clicker",
@@ -72689,6 +72695,252 @@
       "title": "bit Generations: Dotstream",
       "image_icon": "https://media.retroachievements.org/Images/102760.png",
       "achievements": 51
+    },
+    "19793": {
+      "id": 19793,
+      "title": "~Homebrew~ Bulb",
+      "image_icon": "https://media.retroachievements.org/Images/058407.png",
+      "achievements": 28
+    },
+    "25705": {
+      "id": 25705,
+      "title": "~Homebrew~ Bub-O Escape",
+      "image_icon": "https://media.retroachievements.org/Images/084878.png",
+      "achievements": 20
+    },
+    "35915": {
+      "id": 35915,
+      "title": "~Homebrew~ Cardinal Island",
+      "image_icon": "https://media.retroachievements.org/Images/119928.png",
+      "achievements": 28
+    },
+    "33493": {
+      "id": 33493,
+      "title": "~Homebrew~ Dashosaur DX",
+      "image_icon": "https://media.retroachievements.org/Images/111154.png",
+      "achievements": 9
+    },
+    "31974": {
+      "id": 31974,
+      "title": "~Homebrew~ Date with Falco",
+      "image_icon": "https://media.retroachievements.org/Images/105152.png",
+      "achievements": 10
+    },
+    "33577": {
+      "id": 33577,
+      "title": "~Homebrew~ Fable: 20th Anniversary Demake",
+      "image_icon": "https://media.retroachievements.org/Images/111512.png",
+      "achievements": 6
+    },
+    "31323": {
+      "id": 31323,
+      "title": "~Homebrew~ G-ZERO World GP",
+      "image_icon": "https://media.retroachievements.org/Images/103875.png",
+      "achievements": 40
+    },
+    "5334": {
+      "id": 5334,
+      "title": "Nushi Tsuri Adventure: Kite no Bouken",
+      "image_icon": "https://media.retroachievements.org/Images/105713.png",
+      "achievements": 104
+    },
+    "28141": {
+      "id": 28141,
+      "title": "~Homebrew~ Frasier Fantasy",
+      "image_icon": "https://media.retroachievements.org/Images/166556.png",
+      "achievements": 25
+    },
+    "18811": {
+      "id": 18811,
+      "title": "~Homebrew~ Go Catch 'Em",
+      "image_icon": "https://media.retroachievements.org/Images/113263.png",
+      "achievements": 29
+    },
+    "30725": {
+      "id": 30725,
+      "title": "~Homebrew~ Hatsune Miku Bomb Squad",
+      "image_icon": "https://media.retroachievements.org/Images/101115.png",
+      "achievements": 6
+    },
+    "7882": {
+      "id": 7882,
+      "title": "Daiku no Gen-san: Kachikachi no Tonkachi ga Kachi",
+      "image_icon": "https://media.retroachievements.org/Images/079842.png",
+      "achievements": 0
+    },
+    "32817": {
+      "id": 32817,
+      "title": "~Homebrew~ Inventory Full",
+      "image_icon": "https://media.retroachievements.org/Images/106550.png",
+      "achievements": 8
+    },
+    "28609": {
+      "id": 28609,
+      "title": "~Homebrew~ Invasion of the Geminorons",
+      "image_icon": "https://media.retroachievements.org/Images/089774.png",
+      "achievements": 11
+    },
+    "29047": {
+      "id": 29047,
+      "title": "~Homebrew~ Hollow Knight Silksong",
+      "image_icon": "https://media.retroachievements.org/Images/111197.png",
+      "achievements": 16
+    },
+    "30896": {
+      "id": 30896,
+      "title": "~Homebrew~ Karpe Diem: Pokémon Fishing Contest",
+      "image_icon": "https://media.retroachievements.org/Images/121540.png",
+      "achievements": 6
+    },
+    "29152": {
+      "id": 29152,
+      "title": "~Homebrew~ The Mayor of Sanctuary",
+      "image_icon": "https://media.retroachievements.org/Images/094389.png",
+      "achievements": 24
+    },
+    "20610": {
+      "id": 20610,
+      "title": "~Homebrew~ Knights of the Zodiac: The Phoenix Returns",
+      "image_icon": "https://media.retroachievements.org/Images/062463.png",
+      "achievements": 52
+    },
+    "31975": {
+      "id": 31975,
+      "title": "~Homebrew~ The Melting Apartment",
+      "image_icon": "https://media.retroachievements.org/Images/105151.png",
+      "achievements": 13
+    },
+    "31955": {
+      "id": 31955,
+      "title": "~Homebrew~ ~Demo~ The New Adventures of Sonic the Hedgehog",
+      "image_icon": "https://media.retroachievements.org/Images/110539.png",
+      "achievements": 16
+    },
+    "30935": {
+      "id": 30935,
+      "title": "~Homebrew~ Noble Blood",
+      "image_icon": "https://media.retroachievements.org/Images/102468.png",
+      "achievements": 8
+    },
+    "33660": {
+      "id": 33660,
+      "title": "~Homebrew~ Oshinui Tune",
+      "image_icon": "https://media.retroachievements.org/Images/112810.png",
+      "achievements": 14
+    },
+    "33630": {
+      "id": 33630,
+      "title": "~Homebrew~ POCKET OF HORROR",
+      "image_icon": "https://media.retroachievements.org/Images/112617.png",
+      "achievements": 21
+    },
+    "8685": {
+      "id": 8685,
+      "title": "~Hack~ Joel's Bizarre Pokeventure",
+      "image_icon": "https://media.retroachievements.org/Images/119347.png",
+      "achievements": 16
+    },
+    "29960": {
+      "id": 29960,
+      "title": "~Homebrew~ Pine Creek",
+      "image_icon": "https://media.retroachievements.org/Images/098624.png",
+      "achievements": 23
+    },
+    "30765": {
+      "id": 30765,
+      "title": "~Homebrew~ Rezal",
+      "image_icon": "https://media.retroachievements.org/Images/102514.png",
+      "achievements": 6
+    },
+    "18276": {
+      "id": 18276,
+      "title": "Sakura Taisen GB: Geki Hanagumi Nyuutai!",
+      "image_icon": "https://media.retroachievements.org/Images/131158.png",
+      "achievements": 0
+    },
+    "22650": {
+      "id": 22650,
+      "title": "~Homebrew~ Repugnant Bounty",
+      "image_icon": "https://media.retroachievements.org/Images/070057.png",
+      "achievements": 30
+    },
+    "31200": {
+      "id": 31200,
+      "title": "~Homebrew~ Super Mario Bros. Mini",
+      "image_icon": "https://media.retroachievements.org/Images/103697.png",
+      "achievements": 75
+    },
+    "38014": {
+      "id": 38014,
+      "title": "~Homebrew~ Walfie's Nonograms",
+      "image_icon": "https://media.retroachievements.org/Images/124659.png",
+      "achievements": 31
+    },
+    "32004": {
+      "id": 32004,
+      "title": "~Homebrew~ Taiyaki Fabulous Museum of Fish",
+      "image_icon": "https://media.retroachievements.org/Images/105175.png",
+      "achievements": 33
+    },
+    "33405": {
+      "id": 33405,
+      "title": "~Homebrew~ Touhou Pocket Festival: Show of Scale",
+      "image_icon": "https://media.retroachievements.org/Images/110178.png",
+      "achievements": 7
+    },
+    "22124": {
+      "id": 22124,
+      "title": "~Homebrew~ Blinky's Revenge",
+      "image_icon": "https://media.retroachievements.org/Images/118223.png",
+      "achievements": 6
+    },
+    "30820": {
+      "id": 30820,
+      "title": "~Homebrew~ FIGHTER on the Path of GLORY",
+      "image_icon": "https://media.retroachievements.org/Images/101463.png",
+      "achievements": 12
+    },
+    "24989": {
+      "id": 24989,
+      "title": "~Prototype~ Magi-Nation: Keeper's Quest",
+      "image_icon": "https://media.retroachievements.org/Images/101661.png",
+      "achievements": 118
+    },
+    "7297": {
+      "id": 7297,
+      "title": "~Homebrew~ Office Combat",
+      "image_icon": "https://media.retroachievements.org/Images/072218.png",
+      "achievements": 8
+    },
+    "28352": {
+      "id": 28352,
+      "title": "~Homebrew~ Postman Pat's Trail Game",
+      "image_icon": "https://media.retroachievements.org/Images/114448.png",
+      "achievements": 7
+    },
+    "30719": {
+      "id": 30719,
+      "title": "~Homebrew~ Super Dassalo Land",
+      "image_icon": "https://media.retroachievements.org/Images/102868.png",
+      "achievements": 14
+    },
+    "30764": {
+      "id": 30764,
+      "title": "~Homebrew~ SWORDSMAN on the ETERNAL JOURNEY",
+      "image_icon": "https://media.retroachievements.org/Images/102763.png",
+      "achievements": 26
+    },
+    "29578": {
+      "id": 29578,
+      "title": "Trip World DX",
+      "image_icon": "https://media.retroachievements.org/Images/109251.png",
+      "achievements": 35
+    },
+    "33108": {
+      "id": 33108,
+      "title": "~Homebrew~ What Friends Are For",
+      "image_icon": "https://media.retroachievements.org/Images/109577.png",
+      "achievements": 10
     }
   },
   "recognized_hashes": [
