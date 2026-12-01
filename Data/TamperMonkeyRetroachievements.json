@@ -43122,6 +43122,9 @@
   "24518": [
     {
       "C3F6201D6A9388E860328C963A3301CC": "Atari 7800/~Homebrew~ Meteor Shower/Meteor Shower by Bob DeCrescenzo (V2001xxxx).zip"
+    },
+    {
+      "A44241D782EE14B53483487CC8216274": "Atari 7800/~Homebrew~ Meteor Shower/Meteor Shower (World) (v1.06) (NTSC) (Aftermarket).a78"
     }
   ],
   "24526": [
@@ -67025,6 +67028,41 @@
   "17292": [
     {
       "6CD6A23E951C0EC6DA23D1335812BFF2": "ColecoVision/Monkey Academy/Monkey Academy (USA).col"
+    }
+  ],
+  "13357": [
+    {
+      "07342C78619BA6FFCC61C10E907E3B50": "Atari 7800/Asteroids/Asteroids (USA).a78"
+    }
+  ],
+  "13358": [
+    {
+      "5A09946E57DBE30408A8F253A28D07DB": "Atari 7800/Centipede/Centipede (USA).a78"
+    }
+  ],
+  "31170": [
+    {
+      "34483432B92F565F4CED82A141119164": "Atari 7800/~Homebrew~ Bentley Bear's Crystal Quest/Bentley Bear's Crystal Quest (World) (NTSC) (Aftermarket).a78"
+    }
+  ],
+  "13363": [
+    {
+      "C3672482CA93F70EAFD9134B936C3FEB": "Atari 7800/Ikari Warriors/Ikari Warriors (USA).a78"
+    }
+  ],
+  "14269": [
+    {
+      "C3A5A8692A423D43D9D28DD5B7D109D9": "Atari 7800/Karateka/Karateka (USA).a78"
+    }
+  ],
+  "16945": [
+    {
+      "F57D0AF323D4E173FB49ED447F0563D7": "Atari 7800/Kung-Fu Master/Kung-Fu Master (USA).a78"
+    }
+  ],
+  "31174": [
+    {
+      "7AB539BB0E99E1E5A1C89230BDE64610": "Atari 7800/~Homebrew~ Super Pac-Man/Super Pac-Man (World) (v1.09) (NTSC) (Aftermarket).a78"
     }
   ]
 }

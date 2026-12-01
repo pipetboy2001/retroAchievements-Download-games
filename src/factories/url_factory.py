@@ -804,4 +804,8 @@ if __name__ == "__main__":  # pragma: no cover
         "ColecoVision/Alcazar - The Forgotten Fortress/Alcazar - The Forgotten Fortress (USA).col"
     ).startswith("https://archive.org/download/")
 
+    assert URLGeneratorFactory.generate_url("Atari 7800/Alien Brigade/Alien Brigade (1990) (Atari) [!].zip").startswith(
+        "https://archive.org/download/"
+    )
+
     print("url_factory smoke check: OK")
