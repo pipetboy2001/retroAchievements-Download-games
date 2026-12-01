@@ -74315,6 +74315,48 @@
       "title": "Monkey Academy",
       "image_icon": "https://media.retroachievements.org/Images/106094.png",
       "achievements": 22
+    },
+    "13357": {
+      "id": 13357,
+      "title": "Asteroids",
+      "image_icon": "https://media.retroachievements.org/Images/121481.png",
+      "achievements": 12
+    },
+    "13358": {
+      "id": 13358,
+      "title": "Centipede",
+      "image_icon": "https://media.retroachievements.org/Images/124261.png",
+      "achievements": 19
+    },
+    "31170": {
+      "id": 31170,
+      "title": "~Homebrew~ Bentley Bear's Crystal Quest",
+      "image_icon": "https://media.retroachievements.org/Images/108898.png",
+      "achievements": 13
+    },
+    "13363": {
+      "id": 13363,
+      "title": "Ikari Warriors",
+      "image_icon": "https://media.retroachievements.org/Images/114283.png",
+      "achievements": 24
+    },
+    "14269": {
+      "id": 14269,
+      "title": "Karateka",
+      "image_icon": "https://media.retroachievements.org/Images/103190.png",
+      "achievements": 11
+    },
+    "16945": {
+      "id": 16945,
+      "title": "Kung-Fu Master",
+      "image_icon": "https://media.retroachievements.org/Images/105647.png",
+      "achievements": 21
+    },
+    "31174": {
+      "id": 31174,
+      "title": "~Homebrew~ Super Pac-Man",
+      "image_icon": "https://media.retroachievements.org/Images/112889.png",
+      "achievements": 13
     }
   },
   "recognized_hashes": [
