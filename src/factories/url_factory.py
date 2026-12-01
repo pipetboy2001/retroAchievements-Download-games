@@ -796,4 +796,6 @@ if __name__ == "__main__":  # pragma: no cover
         "https://archive.org/download/"
     )
 
+    assert URLGeneratorFactory.generate_url("WASM-4/2048/2048.zip").startswith("https://archive.org/download/")
+
     print("url_factory smoke check: OK")
