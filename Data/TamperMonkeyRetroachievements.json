@@ -66723,5 +66723,50 @@
     {
       "0CE0BEAD3EE9911765D3D0EB097EE7E7": "Pokemon Mini/~Homebrew~ ~Demo~ Silver Falls - Monsters in North Island/Silver Falls - Monsters In North Island (World) (Demo) (Aftermarket).min"
     }
+  ],
+  "29892": [
+    {
+      "E8EC91F0A78813A95E17F56CF0B94525": "Arduboy/2048/2048 (World) (v0.5) (Erwin's Collection).hex"
+    }
+  ],
+  "29902": [
+    {
+      "951E1B8F38636343FA8503BD96056304": "Arduboy/ARDUBULLETs/ARDUBULLETs (World) (v0.11) (Erwin's Collection).hex"
+    }
+  ],
+  "29908": [
+    {
+      "D227C87E9009F13DB6057944D164A78A": "Arduboy/ARtillery/ARtillery (World) (Erwin's Collection).hex"
+    }
+  ],
+  "29898": [
+    {
+      "094779213579BF610C1D43D94F6E4EBB": "Arduboy/Ardu Turf Masters/Ardu Turf Masters (World) (Erwin's Collection).hex"
+    }
+  ],
+  "29900": [
+    {
+      "890F6EFF0CFA64AB0F03B5742B1019D5": "Arduboy/Arduboy Says/Arduboy Says (World) (Erwin's Collection).hex"
+    }
+  ],
+  "29924": [
+    {
+      "F73F4F6714539FA8AE5A55EF32D420CA": "Arduboy/Blocks/Blocks (World) (Erwin's Collection).hex"
+    }
+  ],
+  "33095": [
+    {
+      "B29F86EEA51FB11BC388A09C4F09E43F": "Arduboy/Knight Move/Knight Move (World) (v0.11) (Erwin's Collection).hex"
+    }
+  ],
+  "23777": [
+    {
+      "BAB2D1C54921BDED4B03875BC90B2569": "Arduboy/Kemono Patrol/Kemono Patrol (World) (Erwin's Collection).hex"
+    }
+  ],
+  "35173": [
+    {
+      "6A2AB0BA8D2ECB2921D0A41E79D37202": "Arduboy/Quarto!/Quarto! (World) (v0.10) (Erwin's Collection).hex"
+    }
   ]
 }

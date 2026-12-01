@@ -73871,6 +73871,60 @@
       "title": "~Homebrew~ ~Demo~ Silver Falls: Monsters in North Island",
       "image_icon": "https://media.retroachievements.org/Images/103570.png",
       "achievements": 10
+    },
+    "29892": {
+      "id": 29892,
+      "title": "2048",
+      "image_icon": "https://media.retroachievements.org/Images/120045.png",
+      "achievements": 13
+    },
+    "29902": {
+      "id": 29902,
+      "title": "ARDUBULLETs",
+      "image_icon": "https://media.retroachievements.org/Images/121658.png",
+      "achievements": 7
+    },
+    "29908": {
+      "id": 29908,
+      "title": "ARtillery",
+      "image_icon": "https://media.retroachievements.org/Images/121248.png",
+      "achievements": 8
+    },
+    "29898": {
+      "id": 29898,
+      "title": "Ardu Turf Masters",
+      "image_icon": "https://media.retroachievements.org/Images/108603.png",
+      "achievements": 22
+    },
+    "29900": {
+      "id": 29900,
+      "title": "Arduboy Says",
+      "image_icon": "https://media.retroachievements.org/Images/106159.png",
+      "achievements": 6
+    },
+    "29924": {
+      "id": 29924,
+      "title": "Blocks",
+      "image_icon": "https://media.retroachievements.org/Images/099362.png",
+      "achievements": 10
+    },
+    "33095": {
+      "id": 33095,
+      "title": "Knight Move",
+      "image_icon": "https://media.retroachievements.org/Images/109284.png",
+      "achievements": 7
+    },
+    "23777": {
+      "id": 23777,
+      "title": "Kemono Patrol",
+      "image_icon": "https://media.retroachievements.org/Images/108861.png",
+      "achievements": 6
+    },
+    "35173": {
+      "id": 35173,
+      "title": "Quarto!",
+      "image_icon": "https://media.retroachievements.org/Images/119354.png",
+      "achievements": 11
     }
   },
   "recognized_hashes": [
