@@ -49482,6 +49482,12 @@
       "image_icon": "https://media.retroachievements.org/Images/093743.png",
       "achievements": 14
     },
+    "29153": {
+      "id": 29153,
+      "title": "~Homebrew~ Penguin Migrants",
+      "image_icon": "https://media.retroachievements.org/Images/094954.png",
+      "achievements": 8
+    },
     "29174": {
       "id": 29174,
       "title": "~Homebrew~ Storm Storm",
@@ -74435,6 +74441,30 @@
       "title": "~Homebrew~ Galaxy Wars: Space Launcher",
       "image_icon": "https://media.retroachievements.org/Images/092271.png",
       "achievements": 17
+    },
+    "31453": {
+      "id": 31453,
+      "title": "~Homebrew~ Aerial Mini",
+      "image_icon": "https://media.retroachievements.org/Images/104425.png",
+      "achievements": 8
+    },
+    "33639": {
+      "id": 33639,
+      "title": "~Homebrew~ Cacorm Mini",
+      "image_icon": "https://media.retroachievements.org/Images/112602.png",
+      "achievements": 7
+    },
+    "31699": {
+      "id": 31699,
+      "title": "~Homebrew~ Hopman Mini",
+      "image_icon": "https://media.retroachievements.org/Images/104677.png",
+      "achievements": 26
+    },
+    "30904": {
+      "id": 30904,
+      "title": "~Homebrew~ Max Pirate",
+      "image_icon": "https://media.retroachievements.org/Images/101963.png",
+      "achievements": 8
     }
   },
   "recognized_hashes": [

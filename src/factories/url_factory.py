@@ -825,4 +825,8 @@ if __name__ == "__main__":  # pragma: no cover
         "https://archive.org/download/"
     )
 
+    assert URLGeneratorFactory.generate_url("Mega Duck/2nd Space/2nd Space (World).zip").startswith(
+        "https://archive.org/download/"
+    )
+
     print("url_factory smoke check: OK")
