@@ -74411,6 +74411,24 @@
       "title": "~Homebrew~ Soviet Union 2010",
       "image_icon": "https://media.retroachievements.org/Images/121140.png",
       "achievements": 15
+    },
+    "31167": {
+      "id": 31167,
+      "title": "~Homebrew~ Donkey Kong Arcade",
+      "image_icon": "https://media.retroachievements.org/Images/103208.png",
+      "achievements": 16
+    },
+    "33029": {
+      "id": 33029,
+      "title": "Dig Dug",
+      "image_icon": "https://media.retroachievements.org/Images/124506.png",
+      "achievements": 19
+    },
+    "17418": {
+      "id": 17418,
+      "title": "Las Vegas Blackjack and Poker",
+      "image_icon": "https://media.retroachievements.org/Images/101269.png",
+      "achievements": 33
     }
   },
   "recognized_hashes": [
