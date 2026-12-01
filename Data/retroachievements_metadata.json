@@ -69929,6 +69929,54 @@
       "title": "Samurai Shodown! Pocket Fighting Series",
       "image_icon": "https://media.retroachievements.org/Images/092527.png",
       "achievements": 26
+    },
+    "34014": {
+      "id": 34014,
+      "title": "AshGuine Story III - Fukushuu no Honoo",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "10475": {
+      "id": 10475,
+      "title": "AshGuine Story II: Kokuu no Gajou",
+      "image_icon": "https://media.retroachievements.org/Images/108854.png",
+      "achievements": 22
+    },
+    "33991": {
+      "id": 33991,
+      "title": "Magical Kid Wiz",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "32359": {
+      "id": 32359,
+      "title": "Cabbage Patch Kids",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36372": {
+      "id": 36372,
+      "title": "Pac-Man",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "25097": {
+      "id": 25097,
+      "title": "Sky Jaguar",
+      "image_icon": "https://media.retroachievements.org/Images/077119.png",
+      "achievements": 0
+    },
+    "32540": {
+      "id": 32540,
+      "title": "Thexder",
+      "image_icon": "https://media.retroachievements.org/Images/118066.png",
+      "achievements": 0
+    },
+    "25100": {
+      "id": 25100,
+      "title": "Yie Ar Kung-Fu II: The Emperor Yie-Gah",
+      "image_icon": "https://media.retroachievements.org/Images/077134.png",
+      "achievements": 0
     }
   },
   "recognized_hashes": [

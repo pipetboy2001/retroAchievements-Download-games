@@ -423,6 +423,15 @@ class NeoGeoPocketURLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/ngp_source_override.json"
 
 
+class MSXURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/msx_source_override.json
+    (item 'retroachievements-roms', carpeta 'msx2')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "MSX"
+    OVERRIDE_FILE = "Data/msx_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -461,6 +470,7 @@ class URLGeneratorFactory:
         Atari2600URLGenerator(),
         Sega32XURLGenerator(),
         NeoGeoPocketURLGenerator(),
+        MSXURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -590,6 +600,10 @@ if __name__ == "__main__":  # pragma: no cover
 
     assert URLGeneratorFactory.generate_url("Neo Geo Pocket/Cool Boarders Pocket/Cool Boarders Pocket (W).zip") == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/Cool%20Boarders%20Pocket.ngp"
+    )
+
+    assert URLGeneratorFactory.generate_url("MSX/Aleste/Aleste (1988) (Compile) (J).zip") == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/Aleste.rom"
     )
 
     print("url_factory smoke check: OK")
