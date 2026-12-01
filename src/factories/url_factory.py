@@ -414,6 +414,15 @@ class Sega32XURLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/sega32x_source_override.json"
 
 
+class NeoGeoPocketURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/ngp_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Neo Geo Pocket"
+    OVERRIDE_FILE = "Data/ngp_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -451,6 +460,7 @@ class URLGeneratorFactory:
         PCEngineURLGenerator(),
         Atari2600URLGenerator(),
         Sega32XURLGenerator(),
+        NeoGeoPocketURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -576,6 +586,10 @@ if __name__ == "__main__":  # pragma: no cover
         "32X/After Burner Complete/After Burner Complete ~ After Burner (Japan, USA).zip"
     ) == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/After%20Burner%20Complete.32x"
+    )
+
+    assert URLGeneratorFactory.generate_url("Neo Geo Pocket/Cool Boarders Pocket/Cool Boarders Pocket (W).zip") == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/Cool%20Boarders%20Pocket.ngp"
     )
 
     print("url_factory smoke check: OK")

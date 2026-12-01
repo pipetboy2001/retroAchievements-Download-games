@@ -69875,6 +69875,60 @@
       "title": "WWF Raw",
       "image_icon": "https://media.retroachievements.org/Images/083316.png",
       "achievements": 0
+    },
+    "29753": {
+      "id": 29753,
+      "title": "Dive Alert: Becky's Version",
+      "image_icon": "https://media.retroachievements.org/Images/171372.png",
+      "achievements": 0
+    },
+    "12894": {
+      "id": 12894,
+      "title": "Evolution: Eternal Dungeons",
+      "image_icon": "https://media.retroachievements.org/Images/092499.png",
+      "achievements": 0
+    },
+    "29754": {
+      "id": 29754,
+      "title": "Dive Alert: Matt's Version",
+      "image_icon": "https://media.retroachievements.org/Images/171373.png",
+      "achievements": 0
+    },
+    "33456": {
+      "id": 33456,
+      "title": "King of Fighters R-1: Pocket Fighting Series",
+      "image_icon": "https://media.retroachievements.org/Images/110951.png",
+      "achievements": 35
+    },
+    "37610": {
+      "id": 37610,
+      "title": "Mizuki Shigeru no Youkai Shashinkan",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "38902": {
+      "id": 38902,
+      "title": "Renketsu Puzzle Tsunagete Pon!",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "37621": {
+      "id": 37621,
+      "title": "Pocket Love: if",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "37622": {
+      "id": 37622,
+      "title": "Shougi no Tatsujin Color",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "27735": {
+      "id": 27735,
+      "title": "Samurai Shodown! Pocket Fighting Series",
+      "image_icon": "https://media.retroachievements.org/Images/092527.png",
+      "achievements": 26
     }
   },
   "recognized_hashes": [
