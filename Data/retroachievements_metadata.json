@@ -73775,6 +73775,24 @@
       "title": "Wonder Boy in Monster World",
       "image_icon": "https://media.retroachievements.org/Images/109737.png",
       "achievements": 53
+    },
+    "34261": {
+      "id": 34261,
+      "title": "Kaitou Saint Tail",
+      "image_icon": "https://media.retroachievements.org/Images/128353.png",
+      "achievements": 0
+    },
+    "30932": {
+      "id": 30932,
+      "title": "~Homebrew~ Snepzhen Solitaire",
+      "image_icon": "https://media.retroachievements.org/Images/102412.png",
+      "achievements": 6
+    },
+    "14059": {
+      "id": 14059,
+      "title": "Psychic World",
+      "image_icon": "https://media.retroachievements.org/Images/115984.png",
+      "achievements": 29
     }
   },
   "recognized_hashes": [
