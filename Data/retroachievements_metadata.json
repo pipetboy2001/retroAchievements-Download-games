@@ -33894,6 +33894,12 @@
       "image_icon": "https://media.retroachievements.org/Images/036814.png",
       "achievements": 19
     },
+    "16209": {
+      "id": 16209,
+      "title": "~Homebrew~ Celeste Classic",
+      "image_icon": "https://media.retroachievements.org/Images/088036.png",
+      "achievements": 39
+    },
     "16210": {
       "id": 16210,
       "title": "Bare Knuckle III",
@@ -49481,6 +49487,12 @@
       "title": "~Hack~ Yu-Gi-Oh! GX Forbidden Memories",
       "image_icon": "https://media.retroachievements.org/Images/096094.png",
       "achievements": 166
+    },
+    "29758": {
+      "id": 29758,
+      "title": "~Hack~ Pokémon Recharged Yellow",
+      "image_icon": "https://media.retroachievements.org/Images/128312.png",
+      "achievements": 91
     },
     "29764": {
       "id": 29764,
@@ -72185,6 +72197,498 @@
       "title": "Wurm: Journey to the Center of the Earth",
       "image_icon": "https://media.retroachievements.org/Images/105851.png",
       "achievements": 27
+    },
+    "24913": {
+      "id": 24913,
+      "title": "~Homebrew~ Celeste Advance",
+      "image_icon": "https://media.retroachievements.org/Images/117557.png",
+      "achievements": 20
+    },
+    "27042": {
+      "id": 27042,
+      "title": "Chobits: Atashi dake no Hito",
+      "image_icon": "https://media.retroachievements.org/Images/118385.png",
+      "achievements": 33
+    },
+    "30462": {
+      "id": 30462,
+      "title": "~Homebrew~ Discrete Orange",
+      "image_icon": "https://media.retroachievements.org/Images/117665.png",
+      "achievements": 62
+    },
+    "22571": {
+      "id": 22571,
+      "title": "~Hack~ Fire Emblem Wars",
+      "image_icon": "https://media.retroachievements.org/Images/068611.png",
+      "achievements": 60
+    },
+    "753": {
+      "id": 753,
+      "title": "Dragon Ball GT: Transformation",
+      "image_icon": "https://media.retroachievements.org/Images/101557.png",
+      "achievements": 37
+    },
+    "33600": {
+      "id": 33600,
+      "title": "~Hack~ Fire Emblem: A Star Wars Story",
+      "image_icon": "https://media.retroachievements.org/Images/118027.png",
+      "achievements": 9
+    },
+    "29689": {
+      "id": 29689,
+      "title": "~Hack~ Fire Emblem: Sacred Echoes",
+      "image_icon": "https://media.retroachievements.org/Images/121401.png",
+      "achievements": 100
+    },
+    "30883": {
+      "id": 30883,
+      "title": "~Hack~ Andaron Saga [Subset - Secrets Hunt]",
+      "image_icon": "https://media.retroachievements.org/Images/101584.png",
+      "achievements": 30
+    },
+    "30881": {
+      "id": 30881,
+      "title": "~Hack~ Andaron Saga: Randomizer",
+      "image_icon": "https://media.retroachievements.org/Images/101533.png",
+      "achievements": 37
+    },
+    "26735": {
+      "id": 26735,
+      "title": "~Hack~ Andaron Saga",
+      "image_icon": "https://media.retroachievements.org/Images/100603.png",
+      "achievements": 180
+    },
+    "31454": {
+      "id": 31454,
+      "title": "Fire Emblem: Fuuin no Tsurugi [Subset - Trial Map Characters]",
+      "image_icon": "https://media.retroachievements.org/Images/104416.png",
+      "achievements": 8
+    },
+    "15463": {
+      "id": 15463,
+      "title": "Fullmetal Alchemist: Omoide no Sonata",
+      "image_icon": "https://media.retroachievements.org/Images/109343.png",
+      "achievements": 0
+    },
+    "26633": {
+      "id": 26633,
+      "title": "~Hack~ Fire Emblem: Storge",
+      "image_icon": "https://media.retroachievements.org/Images/100410.png",
+      "achievements": 56
+    },
+    "28158": {
+      "id": 28158,
+      "title": "~Homebrew~ GBA Microjam '23",
+      "image_icon": "https://media.retroachievements.org/Images/102370.png",
+      "achievements": 17
+    },
+    "32931": {
+      "id": 32931,
+      "title": "~Hack~ Fire Emblem: Project Ember [Subset - Reverse Recruitment]",
+      "image_icon": "https://media.retroachievements.org/Images/107720.png",
+      "achievements": 43
+    },
+    "30907": {
+      "id": 30907,
+      "title": "~Homebrew~ Knight Owls",
+      "image_icon": "https://media.retroachievements.org/Images/101972.png",
+      "achievements": 12
+    },
+    "22464": {
+      "id": 22464,
+      "title": "~Hack~ Fire Emblem: Project Ember",
+      "image_icon": "https://media.retroachievements.org/Images/107483.png",
+      "achievements": 65
+    },
+    "13941": {
+      "id": 13941,
+      "title": "Magi Nation",
+      "image_icon": "https://media.retroachievements.org/Images/098720.png",
+      "achievements": 80
+    },
+    "567": {
+      "id": 567,
+      "title": "Mega Man Battle Network 4.5: Real Operation",
+      "image_icon": "https://media.retroachievements.org/Images/082480.png",
+      "achievements": 0
+    },
+    "37048": {
+      "id": 37048,
+      "title": "~Hack~ The Szechuan Sword: A PostModern Strategy Game",
+      "image_icon": "https://media.retroachievements.org/Images/122588.png",
+      "achievements": 30
+    },
+    "30059": {
+      "id": 30059,
+      "title": "Mega Man Zero 2 [Subset - Bonus]",
+      "image_icon": "https://media.retroachievements.org/Images/100732.png",
+      "achievements": 27
+    },
+    "30129": {
+      "id": 30129,
+      "title": "Mega Man Battle Network 3: White Version [Subset - Omega S-Ranks]",
+      "image_icon": "https://media.retroachievements.org/Images/099110.png",
+      "achievements": 17
+    },
+    "31768": {
+      "id": 31768,
+      "title": "Mega Man Zero 3 [Subset - Bonus]",
+      "image_icon": "https://media.retroachievements.org/Images/105368.png",
+      "achievements": 28
+    },
+    "29784": {
+      "id": 29784,
+      "title": "Mega Man Battle Network 3: White Version [Subset - Powerless]",
+      "image_icon": "https://media.retroachievements.org/Images/099109.png",
+      "achievements": 25
+    },
+    "32800": {
+      "id": 32800,
+      "title": "Mega Man Zero 4 [Subset - Bonus]",
+      "image_icon": "https://media.retroachievements.org/Images/106400.png",
+      "achievements": 24
+    },
+    "18601": {
+      "id": 18601,
+      "title": "The Morning Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/172051.png",
+      "achievements": 0
+    },
+    "27750": {
+      "id": 27750,
+      "title": "Mr. Driller A",
+      "image_icon": "https://media.retroachievements.org/Images/152391.png",
+      "achievements": 0
+    },
+    "30988": {
+      "id": 30988,
+      "title": "Mother 3 [Subset - Melody Master]",
+      "image_icon": "https://media.retroachievements.org/Images/122955.png",
+      "achievements": 55
+    },
+    "33038": {
+      "id": 33038,
+      "title": "~Hack~ GRAVITY: Sylux's Crusade",
+      "image_icon": "https://media.retroachievements.org/Images/108533.png",
+      "achievements": 32
+    },
+    "30894": {
+      "id": 30894,
+      "title": "~Hack~ Pokémon Emerald Seaglass",
+      "image_icon": "https://media.retroachievements.org/Images/128417.png",
+      "achievements": 68
+    },
+    "33618": {
+      "id": 33618,
+      "title": "~Hack~ Acko's Mach-Bike Race",
+      "image_icon": "https://media.retroachievements.org/Images/112082.png",
+      "achievements": 10
+    },
+    "33566": {
+      "id": 33566,
+      "title": "~Hack~ Pokémon: Cave Escape",
+      "image_icon": "https://media.retroachievements.org/Images/111463.png",
+      "achievements": 8
+    },
+    "30709": {
+      "id": 30709,
+      "title": "~Hack~ Pokémon Battle Ultimate",
+      "image_icon": "https://media.retroachievements.org/Images/100742.png",
+      "achievements": 75
+    },
+    "30137": {
+      "id": 30137,
+      "title": "~Hack~ Pokémon Emerald Rogue V2",
+      "image_icon": "https://media.retroachievements.org/Images/099243.png",
+      "achievements": 260
+    },
+    "32921": {
+      "id": 32921,
+      "title": "~Hack~ Pokémon Emerald Rogue V2 [Subset - Bonus]",
+      "image_icon": "https://media.retroachievements.org/Images/150962.png",
+      "achievements": 67
+    },
+    "33006": {
+      "id": 33006,
+      "title": "Pokémon LeafGreen Version [Subset - Professor Oak Challenge]",
+      "image_icon": "https://media.retroachievements.org/Images/156331.png",
+      "achievements": 136
+    },
+    "33583": {
+      "id": 33583,
+      "title": "~Hack~ Freezai's Mountain",
+      "image_icon": "https://media.retroachievements.org/Images/112706.png",
+      "achievements": 13
+    },
+    "33063": {
+      "id": 33063,
+      "title": "~Hack~ Pokémon Odyssey",
+      "image_icon": "https://media.retroachievements.org/Images/108871.png",
+      "achievements": 90
+    },
+    "28319": {
+      "id": 28319,
+      "title": "~Hack~ Pokémon: National History Museum",
+      "image_icon": "https://media.retroachievements.org/Images/110181.png",
+      "achievements": 10
+    },
+    "33582": {
+      "id": 33582,
+      "title": "~Hack~ PokeEscape",
+      "image_icon": "https://media.retroachievements.org/Images/112178.png",
+      "achievements": 8
+    },
+    "33574": {
+      "id": 33574,
+      "title": "~Hack~ Pokémon: Maxie's Island",
+      "image_icon": "https://media.retroachievements.org/Images/111595.png",
+      "achievements": 11
+    },
+    "32844": {
+      "id": 32844,
+      "title": "~Hack~ Pokémon Recharged Emerald",
+      "image_icon": "https://media.retroachievements.org/Images/117539.png",
+      "achievements": 122
+    },
+    "30146": {
+      "id": 30146,
+      "title": "~Hack~ Pokémon: Pit of 100 Trials",
+      "image_icon": "https://media.retroachievements.org/Images/099394.png",
+      "achievements": 80
+    },
+    "5552": {
+      "id": 5552,
+      "title": "~Hack~ Pokémon Sweet Version",
+      "image_icon": "https://media.retroachievements.org/Images/111071.png",
+      "achievements": 49
+    },
+    "28320": {
+      "id": 28320,
+      "title": "~Hack~ Pokescape: A Pokémon Escape Room",
+      "image_icon": "https://media.retroachievements.org/Images/110511.png",
+      "achievements": 6
+    },
+    "33398": {
+      "id": 33398,
+      "title": "~Hack~ Super Mariomon",
+      "image_icon": "https://media.retroachievements.org/Images/110122.png",
+      "achievements": 64
+    },
+    "18985": {
+      "id": 18985,
+      "title": "~Hack~ Pokémon Sword and Shield Ultimate Plus",
+      "image_icon": "https://media.retroachievements.org/Images/165548.png",
+      "achievements": 102
+    },
+    "33742": {
+      "id": 33742,
+      "title": "~Homebrew~ Portal Advance",
+      "image_icon": "https://media.retroachievements.org/Images/117006.png",
+      "achievements": 6
+    },
+    "21440": {
+      "id": 21440,
+      "title": "~Prototype~ Sea Boy",
+      "image_icon": "https://media.retroachievements.org/Images/124384.png",
+      "achievements": 24
+    },
+    "31892": {
+      "id": 31892,
+      "title": "~Hack~ Pokémon Scorched Silver",
+      "image_icon": "https://media.retroachievements.org/Images/112523.png",
+      "achievements": 84
+    },
+    "9205": {
+      "id": 9205,
+      "title": "Shin Megami Tensei",
+      "image_icon": "https://media.retroachievements.org/Images/104977.png",
+      "achievements": 138
+    },
+    "25856": {
+      "id": 25856,
+      "title": "~Hack~ Pokémon: Too Many Types",
+      "image_icon": "https://media.retroachievements.org/Images/158581.png",
+      "achievements": 19
+    },
+    "13398": {
+      "id": 13398,
+      "title": "Tales of the World: Narikiri Dungeon 2",
+      "image_icon": "https://media.retroachievements.org/Images/106676.png",
+      "achievements": 0
+    },
+    "30940": {
+      "id": 30940,
+      "title": "~Homebrew~ Thinking With Boxes",
+      "image_icon": "https://media.retroachievements.org/Images/102619.png",
+      "achievements": 10
+    },
+    "34877": {
+      "id": 34877,
+      "title": "~Hack~ Pokémon Uncanny Version",
+      "image_icon": "https://media.retroachievements.org/Images/119475.png",
+      "achievements": 90
+    },
+    "27584": {
+      "id": 27584,
+      "title": "~Homebrew~ Goodboy Galaxy",
+      "image_icon": "https://media.retroachievements.org/Images/086185.png",
+      "achievements": 125
+    },
+    "25058": {
+      "id": 25058,
+      "title": "~Hack~ Wario Land 4: Burning Nightmares",
+      "image_icon": "https://media.retroachievements.org/Images/102843.png",
+      "achievements": 22
+    },
+    "8209": {
+      "id": 8209,
+      "title": "GT Advance: Championship Racing",
+      "image_icon": "https://media.retroachievements.org/Images/059072.png",
+      "achievements": 53
+    },
+    "9331": {
+      "id": 9331,
+      "title": "~Homebrew~ Butano Fighter",
+      "image_icon": "https://media.retroachievements.org/Images/118994.png",
+      "achievements": 15
+    },
+    "34096": {
+      "id": 34096,
+      "title": "~Homebrew~ Celeste Classic 2: Lani's Trek",
+      "image_icon": "https://media.retroachievements.org/Images/117569.png",
+      "achievements": 11
+    },
+    "7099": {
+      "id": 7099,
+      "title": "Cinnamon: Fuwafuwa Daisakusen",
+      "image_icon": "https://media.retroachievements.org/Images/107471.png",
+      "achievements": 35
+    },
+    "7100": {
+      "id": 7100,
+      "title": "Cinnamon: Yume no Daibouken",
+      "image_icon": "https://media.retroachievements.org/Images/107470.png",
+      "achievements": 35
+    },
+    "5776": {
+      "id": 5776,
+      "title": "Daredevil",
+      "image_icon": "https://media.retroachievements.org/Images/113726.png",
+      "achievements": 29
+    },
+    "6187": {
+      "id": 6187,
+      "title": "Dogz 2",
+      "image_icon": "https://media.retroachievements.org/Images/112009.png",
+      "achievements": 30
+    },
+    "8315": {
+      "id": 8315,
+      "title": "Dragon Quest Monsters: Caravan Heart",
+      "image_icon": "https://media.retroachievements.org/Images/097025.png",
+      "achievements": 63
+    },
+    "5709": {
+      "id": 5709,
+      "title": "Disney's Extreme Skate Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/101301.png",
+      "achievements": 63
+    },
+    "5521": {
+      "id": 5521,
+      "title": "Genso Suikoden Card Stories",
+      "image_icon": "https://media.retroachievements.org/Images/116886.png",
+      "achievements": 81
+    },
+    "13634": {
+      "id": 13634,
+      "title": "Fullmetal Alchemist: Meisou no Rondo",
+      "image_icon": "https://media.retroachievements.org/Images/109270.png",
+      "achievements": 61
+    },
+    "33564": {
+      "id": 33564,
+      "title": "~Homebrew~ Getting Around It with Pheasant Birdy",
+      "image_icon": "https://media.retroachievements.org/Images/111411.png",
+      "achievements": 7
+    },
+    "10775": {
+      "id": 10775,
+      "title": "Hamepane: Tokyo Mew Mew",
+      "image_icon": "https://media.retroachievements.org/Images/125478.png",
+      "achievements": 12
+    },
+    "13464": {
+      "id": 13464,
+      "title": "The Hobbit: The Prelude to the Lord of the Rings",
+      "image_icon": "https://media.retroachievements.org/Images/111511.png",
+      "achievements": 44
+    },
+    "9295": {
+      "id": 9295,
+      "title": "Hi Hi Puffy AmiYumi: Kaznapped!",
+      "image_icon": "https://media.retroachievements.org/Images/112006.png",
+      "achievements": 51
+    },
+    "24331": {
+      "id": 24331,
+      "title": "~Homebrew~ Mooncat's Trio",
+      "image_icon": "https://media.retroachievements.org/Images/099736.png",
+      "achievements": 8
+    },
+    "21892": {
+      "id": 21892,
+      "title": "Oriental Blue: Ao no Tengai",
+      "image_icon": "https://media.retroachievements.org/Images/066583.png",
+      "achievements": 0
+    },
+    "14483": {
+      "id": 14483,
+      "title": "~Hack~ Pokémon: Orange Islands",
+      "image_icon": "https://media.retroachievements.org/Images/106056.png",
+      "achievements": 49
+    },
+    "13635": {
+      "id": 13635,
+      "title": "~Unlicensed~ Rockman & Crystal",
+      "image_icon": "https://media.retroachievements.org/Images/021126.png",
+      "achievements": 36
+    },
+    "6771": {
+      "id": 6771,
+      "title": "Scooby-Doo! Mystery Mayhem",
+      "image_icon": "https://media.retroachievements.org/Images/108666.png",
+      "achievements": 34
+    },
+    "33567": {
+      "id": 33567,
+      "title": "Shantae Advance: Risky Revolution",
+      "image_icon": "https://media.retroachievements.org/Images/111444.png",
+      "achievements": 53
+    },
+    "9051": {
+      "id": 9051,
+      "title": "Tweety & the Magic Gems",
+      "image_icon": "https://media.retroachievements.org/Images/121023.png",
+      "achievements": 56
+    },
+    "6183": {
+      "id": 6183,
+      "title": "V-Rally 3",
+      "image_icon": "https://media.retroachievements.org/Images/105675.png",
+      "achievements": 77
+    },
+    "37695": {
+      "id": 37695,
+      "title": "~Homebrew~ With the Last Moonbeam",
+      "image_icon": "https://media.retroachievements.org/Images/123177.png",
+      "achievements": 18
+    },
+    "7451": {
+      "id": 7451,
+      "title": "bit Generations: Dotstream",
+      "image_icon": "https://media.retroachievements.org/Images/102760.png",
+      "achievements": 51
     }
   },
   "recognized_hashes": [

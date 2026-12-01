@@ -8727,6 +8727,9 @@
   "2412": [
     {
       "1E52D66F5F8A7C4F207D80BA4FCCF55E": "Game Boy Advance/Yu-Gi-Oh! Worldwide Edition - Stairway to the Destined Duel/Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (U) (M6) [!].zip"
+    },
+    {
+      "9BC1EE3D43963364AD25E687EC867D26": "Game Boy Advance/Yu-Gi-Oh! Worldwide Edition - Stairway to the Destined Duel/Yu-Gi-Oh! Duel Monsters International - Worldwide Edition (Japan) (En,Ja,Fr,De,Es,It) (Rev 1).gba"
     }
   ],
   "2413": [
@@ -14020,6 +14023,12 @@
       "9FC134A926A9F2FE84A141ABA2BA25A9": "Game Boy Advance/Fire Emblem - The Binding Blade/Fire Emblem - The Binding Blade (Translation Redux) (Hack).zip",
       "B7852693495694145A8A0AFAAC73E60D": "Game Boy Advance/Fire Emblem - The Binding Blade/Fire Emblem - Fuuin no Tsurugi (J) [T+Eng2.1_Dark Twilkitri].zip",
       "88F766FA2A21260400C400E215464BCA": "Game Boy Advance/Fire Emblem - The Binding Blade/Fire Emblem - Fuuin no Tsurugi (J) [!] [FE6Localization_v1.1.2].zip"
+    },
+    {
+      "254FAFDA5E314CA26D4001810F750C64": "Game Boy Advance/Fire Emblem - Fuuin no Tsurugi/Fire Emblem - Fuuin no Tsurugi (Japan) (En) (Gringe) (v1.2.1).gba"
+    },
+    {
+      "254FAFDA5E314CA26D4001810F750C64": "Game Boy Advance/Fire Emblem - Fuuin no Tsurugi/Fire Emblem - The Binding Blade (Japan) [T-En by Dark Twilkitri Net Translation Division v2.1] [Add by Gringe v1.2.1] [n].gba"
     }
   ],
   "4881": [
@@ -15491,6 +15500,18 @@
   "5619": [
     {
       "06ED08799B2F163076FE9FC0CFE65A4C": "Game Boy Advance/Densetsu no Stafy/Densetsu no Stafy (J) [!].zip"
+    },
+    {
+      "43C29E64C16E26F3F0DAE33120C9430D": "Game Boy Advance/Densetsu no Stafy/Densetsu no Stafy (Origins) (Japan) (En) (Starfy Translation Team) (v1.1).gba"
+    },
+    {
+      "366F654175A8CD855AEB4605E0BCE5F5": "Game Boy Advance/Densetsu no Stafy/Densetsu no Stafy (Japan) (En) (Starfy Translation Team) (v1.1).gba"
+    },
+    {
+      "43C29E64C16E26F3F0DAE33120C9430D": "Game Boy Advance/Densetsu no Stafy/Legendary Starfy Origins, The (Japan) [T-En by Starfy Translation Team v1.1] [n].gba"
+    },
+    {
+      "366F654175A8CD855AEB4605E0BCE5F5": "Game Boy Advance/Densetsu no Stafy/Legendary Starfy, The (Japan) [T-En by Starfy Translation Team v1.1] [n].gba"
     }
   ],
   "5626": [
@@ -25069,6 +25090,42 @@
       "E6E925F30CD62E8BC0841935235D7703": "Game Boy Advance/Game Boy Advance Video Series/Pokemon - Volume 1 (U).zip",
       "ECB42C36F389B45E7B93D14673DBE506": "Game Boy Advance/Game Boy Advance Video Series/Rugrats - All Grown Up! - Volume 1 (U).zip",
       "F0F7BA8C3766252A6E8D1D4FCF4EB5DD": "Game Boy Advance/Game Boy Advance Video Series/Nicktoons Collection - Volume 1 (U).zip"
+    },
+    {
+      "9E026E4C444DDD4CDCD275F7162835F1": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Special Edition (USA, Europe).gba"
+    },
+    {
+      "09A08B8E39FA938D4DD121642F3A0CB1": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Codename - Kids Next Door - Volume 1 (USA, Europe).gba"
+    },
+    {
+      "9D88169F003267C96A4A42E8F4C377BD": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Volume 1 (USA, Europe).gba"
+    },
+    {
+      "E6E630C0E5EFE24D54242B55388FC4B2": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Yu-Gi-Oh! - Yugi vs. Joey (USA, Europe).gba"
+    },
+    {
+      "B38AA51C2C27BF689E3D3DA520D77339": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Teenage Mutant Ninja Turtles - Things Change (USA, Europe).gba"
+    },
+    {
+      "80236C93C72DC4EE4BD0E3C22FFAC303": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Cartoon Network Collection - Volume 2 (USA, Europe).gba"
+    },
+    {
+      "340F5CE39C1D2EA31A7B61148B376F70": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Disney Channel Collection - Volume 1 (USA).gba"
+    },
+    {
+      "E6BDA86BEDEC314B4A2096AFDA57367F": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Dragon Ball GT - Volume 1 (USA).gba"
+    },
+    {
+      "224F20711583402F8575795B3CCEA869": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Strawberry Shortcake - Volume 1 (USA).gba"
+    },
+    {
+      "60FA719B84F02367ADDC3D0DAD085AA8": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Super Robot Monkey Team - Hyper Force Go! - Volume 1 (USA).gba"
+    },
+    {
+      "36DFCAB0D39BAE344F1E9ECDA2A226B7": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - Sonic X - Volume 1 (USA).gba"
+    },
+    {
+      "4A6CF80D29A6E4AB9B4204E6783657E0": "Game Boy Advance/Game Boy Advance Video Series/Game Boy Advance Video - The Proud Family - Volume 1 (USA).gba"
     }
   ],
   "11853": [
@@ -31935,6 +31992,9 @@
   "16209": [
     {
       "D5B7C99707098401F12F6E4DFAC87C9F": "Game Boy Advance/~Homebrew~ Celeste Classic/Celeste Classic (v1.0) (homebrew).zip"
+    },
+    {
+      "9BCD687293600451ABDD0F181B2427E8": "Game Boy Advance/~Homebrew~ Celeste Classic/Celeste Classic (World) (v1.2) (Aftermarket).gba"
     }
   ],
   "16210": [
@@ -42610,6 +42670,9 @@
   "24099": [
     {
       "5EEA818DF4DC59B2991D57B77844B884": "Game Boy Advance/Pokemon Ruby Version [Subset - Professor Oak Challenge]/Pokemon - Ruby Version [Subset - Professor Oak Challenge].zip"
+    },
+    {
+      "C62C3386C3C49DCDE7A678DCE2B2D0E8": "Game Boy Advance/Pokémon Ruby Version [Subset - Professor Oak Challenge]/Pokemon - Ruby Version (Subset - Professor Oak Challenge) (Rev 1).gba"
     }
   ],
   "24117": [
@@ -46074,6 +46137,9 @@
   "29758": [
     {
       "00043F875EE3B22454ADA16C393BAB57": "Game Boy Advance/~Hack~ Pokemon Recharged Yellow/Pokemon Recharged Yellow [Hack].zip"
+    },
+    {
+      "3D26111C90FC3041ABE5B1AC4C8257B3": "Game Boy Advance/~Hack~ Pokémon Recharged Yellow/Pokemon - Recharged Yellow (v1.9.0) (Jaizu) (Hack).gba"
     }
   ],
   "29764": [
@@ -48916,6 +48982,12 @@
   "3618": [
     {
       "A9C93A07964AA816A8E226AE0C735A41": "Game Boy Advance/Crash Bandicoot Purple - Ripto's Rampage/Crash Bandicoot Purple Ripto's Rampage.gba"
+    },
+    {
+      "D62A474CC5635BB4B9E8604EAE677444": "Game Boy Advance/Crash Bandicoot Purple - Ripto's Rampage/Crash Bandicoot Fusion (Europe) (Ru).gba"
+    },
+    {
+      "24EF180602E0658BBE38FABC5D09894C": "Game Boy Advance/Crash Bandicoot Purple - Ripto's Rampage/Crash Bandicoot Purple - Ripto's Rampage (USA) (Rev 1).gba"
     }
   ],
   "6839": [
@@ -49481,6 +49553,9 @@
   "6876": [
     {
       "F9D25044142E0492F09C5E60A8DA0509": "Game Boy Advance/Kao the Kangaroo/Kao the Kangaroo.gba"
+    },
+    {
+      "C6926D0BBBDBED3372E6FC01C81CD52B": "Game Boy Advance/Kao the Kangaroo/KAO the Kangaroo (USA) (En,Fr,De,Es,It,Nl).gba"
     }
   ],
   "5711": [
@@ -49806,6 +49881,9 @@
   "5344": [
     {
       "CE55F087D1ED4AB12A5BAD411DAE1113": "Game Boy Advance/Monopoly/Monopoly.gba"
+    },
+    {
+      "5A45AE003854F9AA9C91B8E12FCF3E8B": "Game Boy Advance/Monopoly/Monopoly (Europe) (En,Fr,De,Es).gba"
     }
   ],
   "2596": [
@@ -50336,6 +50414,9 @@
   "2346": [
     {
       "F146BAF10CF767D2313C4DA94A5845EB": "Game Boy Advance/Spirits & Spells/Spirits & Spells.gba"
+    },
+    {
+      "DCE828E687F05511C1AD70E936B5EF25": "Game Boy Advance/Spirits & Spells/Spirits & Spells (USA).gba"
     }
   ],
   "7539": [
@@ -50381,6 +50462,9 @@
   "4205": [
     {
       "44FAF5BA9C3025AD59F53E82C8243631": "Game Boy Advance/Spyro Orange - The Cortex Conspiracy/Spyro Orange The Cortex Conspiracy.gba"
+    },
+    {
+      "0CB99D064F970B580A8F0C1B87BD643B": "Game Boy Advance/Spyro Orange - The Cortex Conspiracy/Spyro Orange - The Cortex Conspiracy (USA) (Rev 1).gba"
     }
   ],
   "39626": [
@@ -50666,6 +50750,9 @@
   "9339": [
     {
       "8620AEB89F00DD3E3C2A500BA75CE2DE": "Game Boy Advance/The Scorpion King - Sword of Osiris/The Scorpion King Sword of Osiris.gba"
+    },
+    {
+      "BF8FAC941521947C92BA860D570927C4": "Game Boy Advance/The Scorpion King - Sword of Osiris/Scorpion King, The - Sword of Osiris (Europe) (En,Fr,De,Es,It).gba"
     }
   ],
   "8367": [
@@ -65132,6 +65219,422 @@
   "2092": [
     {
       "B43F914B1EDBCBAB0D8337AE08601AB7": "NES-Famicom/Wurm - Journey to the Center of the Earth/Wurm - Journey to the Center of the Earth! (USA).nes"
+    }
+  ],
+  "24913": [
+    {
+      "B80CC711BE05A40A2707FBF8027F120E": "Game Boy Advance/~Homebrew~ Celeste Advance/Celeste (World) (v1.1 Beta) (Aftermarket).gba"
+    }
+  ],
+  "27042": [
+    {
+      "11716B06DAD0F17160FA237A7ACE7130": "Game Boy Advance/Chobits - Atashi dake no Hito/Chobits for Game Boy Advance - Atashi Dake no Hito (Japan) (En) (v1.0) (Gopicolo).gba"
+    }
+  ],
+  "30462": [
+    {
+      "0B05BBE610ECF21530AADE82F4246FC0": "Game Boy Advance/~Homebrew~ Discrete Orange/Discrete Orange (World) (v1.0) (Aftermarket).gba"
+    }
+  ],
+  "22571": [
+    {
+      "113061A5EE4A0831C287AB258F7B2B19": "Game Boy Advance/~Hack~ Fire Emblem Wars/Advanced Wars 2 - Fire Emblem Wars (Hack).gba"
+    }
+  ],
+  "753": [
+    {
+      "B0108E96C8394E017587C0B83EB502E2": "Game Boy Advance/Dragon Ball GT - Transformation/Dragon Ball GT - Transformation (USA) (Anti-Cheat) (manakoDE).gba"
+    }
+  ],
+  "33600": [
+    {
+      "BC92054BF11D9AC87257741EA466A291": "Game Boy Advance/~Hack~ Fire Emblem - A Star Wars Story/FE8 - A Star Wars Story (v1.0) (Augenis) (Hack).gba"
+    }
+  ],
+  "29689": [
+    {
+      "E1FFC6BF135B30DC07CF3FFA7193F4F2": "Game Boy Advance/~Hack~ Fire Emblem - Sacred Echoes/FE8 - Fire Emblem - Sacred Echoes (En) (v1.1.2) (HyperGammaSpaces) (Hack).gba"
+    }
+  ],
+  "30883": [
+    {
+      "DE1CAC0525EB163F0860586F15658D15": "Game Boy Advance/~Hack~ Andaron Saga [Subset - Secrets Hunt]/Fire Emblem - Andaron Saga (Subset - Secrets Hunt).gba"
+    }
+  ],
+  "30881": [
+    {
+      "E31C36F4243E3DA477A2594FF73F2E4D": "Game Boy Advance/~Hack~ Andaron Saga - Randomizer/Fire Emblem - Andaron Saga - Randomizer (Hack).gba"
+    }
+  ],
+  "26735": [
+    {
+      "6F6536584BCBF4C2D887086ED3606595": "Game Boy Advance/~Hack~ Andaron Saga/Fire Emblem - Andaron Saga (v20250228) (Hack).gba"
+    }
+  ],
+  "31454": [
+    {
+      "630CADE51D51C65F3646154DDCC007DC": "Game Boy Advance/Fire Emblem - Fuuin no Tsurugi [Subset - Trial Map Characters]/Fire Emblem - The Binding Blade (Subset - Trial Map Characters).gba"
+    }
+  ],
+  "15463": [
+    {
+      "AD77704E57F00D568F0CE1809936AB62": "Game Boy Advance/Fullmetal Alchemist - Omoide no Sonata/Fullmetal Alchemist - Sonata of Memories (Japan) [T-En by Iredc v1.0] [n].gba"
+    }
+  ],
+  "26633": [
+    {
+      "D004C8F14ACEB1F861F7277CA3DF5CC3": "Game Boy Advance/~Hack~ Fire Emblem - Storge/Fire Emblem - Storge (Hack).gba"
+    }
+  ],
+  "28158": [
+    {
+      "0EAFFE3960F85CBDA916D30662F36D5E": "Game Boy Advance/~Homebrew~ GBA Microjam '23/GBA Microjam '23 (World) (Aftermarket).gba"
+    }
+  ],
+  "32931": [
+    {
+      "5C8332940EBA2D9CCF36A1ED4B0800DC": "Game Boy Advance/~Hack~ Fire Emblem - Project Ember [Subset - Reverse Recruitment]/Fire Emblem - Project Ember (Brunhilda) (v1.85) (Subset - Reverse Recruitment).gba"
+    }
+  ],
+  "30907": [
+    {
+      "6D2A68E6C7511A55B0E47EBB8D880DDA": "Game Boy Advance/~Homebrew~ Knight Owls/Knight Owls (World) (Aftermarket).gba"
+    }
+  ],
+  "22464": [
+    {
+      "861A0C1D7C5C7FA3DCAAF4A400743461": "Game Boy Advance/~Hack~ Fire Emblem - Project Ember/Fire Emblem - Project Ember (Brunhilda) (v1.85) (Hack).gba"
+    }
+  ],
+  "13941": [
+    {
+      "B8F3AF7574032F9E480F401EFD7B9A5C": "Game Boy Advance/Magi Nation/Magi Nation (Japan) (En) (Aplier) (v1.02).gba"
+    }
+  ],
+  "567": [
+    {
+      "F4FFF1F4668E73F3C10AA4FD45702164": "Game Boy Advance/Mega Man Battle Network 4.5 - Real Operation/Mega Man Battle Network 4.5 - Real Operation (Japan) [T-En by The Rockman EXE Zone v1.1] [NA] [n].gba"
+    }
+  ],
+  "37048": [
+    {
+      "D3515716F640151E607EAF7B38AC8A33": "Game Boy Advance/~Hack~ The Szechuan Sword - A PostModern Strategy Game/Fire Emblem - The Szechuan Sword - A PostModern Strategy Game (v2023) (Kalastar) (Hack).gba"
+    }
+  ],
+  "30059": [
+    {
+      "5056B22C06C4603EDA874530E6EBBF11": "Game Boy Advance/Mega Man Zero 2 [Subset - Bonus]/Mega Man Zero 2 (Subset - Bonus).gba"
+    }
+  ],
+  "30129": [
+    {
+      "8AF23A6ED5CDB68F63CD042FA80D1348": "Game Boy Advance/Mega Man Battle Network 3 - White Version [Subset - Omega S-Ranks]/Megaman - Battle Network 3 - White Version (Subset - Omega S-Ranks).gba"
+    }
+  ],
+  "31768": [
+    {
+      "0C61660B2F37D9EA241DB0E3DFB7DE15": "Game Boy Advance/Mega Man Zero 3 [Subset - Bonus]/Megaman Zero 3 (Subset - Bonus).gba"
+    }
+  ],
+  "29784": [
+    {
+      "F3B067321F7C8AB61C7AEF24A498AFCF": "Game Boy Advance/Mega Man Battle Network 3 - White Version [Subset - Powerless]/Megaman - Battle Network 3 - White Version (Subset - Powerless).gba"
+    }
+  ],
+  "32800": [
+    {
+      "B2AE4210BE66D2D44A7DFCEB43922140": "Game Boy Advance/Mega Man Zero 4 [Subset - Bonus]/Mega Man Zero 4 (Subset - Bonus).gba"
+    }
+  ],
+  "18601": [
+    {
+      "24F59551C49FC42B68A197500ED52801": "Game Boy Advance/The Morning Adventure/Morning Adventure, The (Spain) (Promo) [T-En by Prof. 9 & Vague Rant v1.01].gba"
+    }
+  ],
+  "27750": [
+    {
+      "3C1061B284C5550F0AD27421716C7A62": "Game Boy Advance/Mr. Driller A/Mr. Driller A - Fushigi na Pacteria (Japan) [T-En by Keep Smiling International v1.0] [i].gba"
+    }
+  ],
+  "30988": [
+    {
+      "F01DB3072A398E16091C4A0CC7ED3411": "Game Boy Advance/Mother 3 [Subset - Melody Master]/Mother 3 (Subset - Melody Master).gba"
+    }
+  ],
+  "33038": [
+    {
+      "A6D7A4DCDB9751B6092CF81DE5301AEF": "Game Boy Advance/~Hack~ GRAVITY - Sylux's Crusade/Metroid - GRAVITY - Sylux's Crusade (Hack).gba"
+    }
+  ],
+  "30894": [
+    {
+      "FE5F3A1995CA8BB26C68B5F74360D798": "Game Boy Advance/~Hack~ Pokémon Emerald Seaglass/Pokemon - Emerald Seaglass (Hack).gba"
+    }
+  ],
+  "33618": [
+    {
+      "47D9C4F0CAF302994998DE362006905C": "Game Boy Advance/~Hack~ Acko's Mach-Bike Race/Pokemon - Acko's Mach-Bike Race (ackolade) (v1.1) (Hack).gba"
+    }
+  ],
+  "33566": [
+    {
+      "6A99E07B9BAF09D68D24BACC49293C4C": "Game Boy Advance/~Hack~ Pokémon - Cave Escape/Pokemon - Cave Escape (Hack).gba"
+    }
+  ],
+  "30709": [
+    {
+      "DAB9C501B5F278FB1EC48A2B53615754": "Game Boy Advance/~Hack~ Pokémon Battle Ultimate/Pokemon - Battle Ultimate (Hack).gba"
+    }
+  ],
+  "30137": [
+    {
+      "D433C84E2A0D267CD2E30BB15FDBFCCE": "Game Boy Advance/~Hack~ Pokémon Emerald Rogue V2/Pokemon - Emerald Rogue V2 (v2.0) (Hack).gba"
+    }
+  ],
+  "32921": [
+    {
+      "C544BD31B7B7F81622ED0C516D788F6D": "Game Boy Advance/~Hack~ Pokémon Emerald Rogue V2 [Subset - Bonus]/Pokemon - Emerald Rogue V2 (Subset - Bonus).gba"
+    }
+  ],
+  "33006": [
+    {
+      "223AC5717907037EF91778C354935902": "Game Boy Advance/Pokémon LeafGreen Version [Subset - Professor Oak Challenge]/Pokemon - LeafGreen Version (Subset - Professor Oak Challenge) (Rev 1).gba"
+    }
+  ],
+  "33583": [
+    {
+      "D2709A71366331D363F79F9E93624ABE": "Game Boy Advance/~Hack~ Freezai's Mountain/Pokemon - Freezai's Mountain (Hack).gba"
+    }
+  ],
+  "33063": [
+    {
+      "C1A19EFC331C0489912E70178BDA1004": "Game Boy Advance/~Hack~ Pokémon Odyssey/Pokemon - Odyssey (v4.1.1) (Yggdrasil Project) (Hack).gba"
+    }
+  ],
+  "28319": [
+    {
+      "7F6CC86DE572A068AE03B63C926716CA": "Game Boy Advance/~Hack~ Pokémon - National History Museum/Pokemon - National History Museum (Hack).gba"
+    }
+  ],
+  "33582": [
+    {
+      "DAE21F7A64BD9A36720632DF56BBB72E": "Game Boy Advance/~Hack~ PokeEscape/Pokemon - PokeEscape (SmallAnt, Atsign) (v2023-10-06) (Hack).gba"
+    }
+  ],
+  "33574": [
+    {
+      "FDA6DA784E212EEE9D6DC7C1314B7509": "Game Boy Advance/~Hack~ Pokémon - Maxie's Island/Pokemon - Maxie's Island (Hack).gba"
+    }
+  ],
+  "32844": [
+    {
+      "F258589489CB284A1115AE26DB5F8111": "Game Boy Advance/~Hack~ Pokémon Recharged Emerald/Pokemon - Recharged Emerald (v2.2.6) (Jaizu) (Hack).gba"
+    }
+  ],
+  "30146": [
+    {
+      "63AF39F8ACA4B554DE5AB19A9BE82B85": "Game Boy Advance/~Hack~ Pokémon - Pit of 100 Trials/Pokemon - Pit of 100 Trials (Hack).gba"
+    }
+  ],
+  "5552": [
+    {
+      "D1E174606AC4404499087626E8B60A7D": "Game Boy Advance/~Hack~ Pokémon Sweet Version/Pokemon - Sweet Version (Hack).gba"
+    }
+  ],
+  "28320": [
+    {
+      "B63B62B3AA0C8940EF61F16402739A8C": "Game Boy Advance/~Hack~ Pokescape - A Pokémon Escape Room/Pokemon - Pokescape - A Pokémon Escape Room (Hack).gba"
+    }
+  ],
+  "33398": [
+    {
+      "8E186BA96A5589890CFFDF18A27B1209": "Game Boy Advance/~Hack~ Super Mariomon/Pokemon - Super Mariomon (v1.4.2) (Hack).gba"
+    }
+  ],
+  "18985": [
+    {
+      "63940C626D3B31A3DA42E7531F8B43DE": "Game Boy Advance/~Hack~ Pokémon Sword and Shield Ultimate Plus/Pokemon - Sword and Shield Ultimate Plus (PCL.G) (v1.2.1.2) (Hack).gba"
+    }
+  ],
+  "33742": [
+    {
+      "65080CC9AE25FC558C6FB0A1EB0A3B2B": "Game Boy Advance/~Homebrew~ Portal Advance/Portal Advance (World) (v20161112) (Ashley Samuelson) (Aftermarket).gba"
+    }
+  ],
+  "21440": [
+    {
+      "33C513111814B0AC9C1375BB20DDB0B9": "Game Boy Advance/~Prototype~ Sea Boy/Sea Boy (USA) (2022-10-24) (Proto).gba"
+    }
+  ],
+  "31892": [
+    {
+      "F7AF51CECD3E170CC373FBA01753053C": "Game Boy Advance/~Hack~ Pokémon Scorched Silver/Pokemon - Scorched Silver (v1.3) (Sloo) (Hack).gba"
+    }
+  ],
+  "9205": [
+    {
+      "5CFD19F0FDD9912BC0E1163235D9951C": "Game Boy Advance/Shin Megami Tensei/Shin Megami Tensei (Japan) (En) (v1.3B).gba"
+    }
+  ],
+  "25856": [
+    {
+      "E7EC28748911CF3895F930D59D6D0120": "Game Boy Advance/~Hack~ Pokémon - Too Many Types/Pokemon - Too Many Types (v1.6) (Kobazco) (Hack).gba"
+    }
+  ],
+  "13398": [
+    {
+      "9E252895E3E3AAA905D775429EA92F5D": "Game Boy Advance/Tales of the World - Narikiri Dungeon 2/Tales of the World - Narikiri Dungeon 2 (Japan) [T-En by Kajitani-Eizan v2.30] [i].gba"
+    }
+  ],
+  "30940": [
+    {
+      "5DB9D07FC98706D0E2F89E11708DCFA7": "Game Boy Advance/~Homebrew~ Thinking With Boxes/Thinking With Boxes (World) (Aftermarket).gba"
+    }
+  ],
+  "34877": [
+    {
+      "6B83016BBF8EAF6FC9846CAB02A5F838": "Game Boy Advance/~Hack~ Pokémon Uncanny Version/Pokemon - Uncanny Version (v1.0) (RetroNC) (Hack).gba"
+    }
+  ],
+  "27584": [
+    {
+      "0AB3B3FFA752D2E151DA824C541A0EEB": "Game Boy Advance/~Homebrew~ Goodboy Galaxy/Starbi Daytrip Cassettedisk (World) (Album) (Aftermarket).gba"
+    },
+    {
+      "BB9368A99E87251D9323A54841045914": "Game Boy Advance/~Homebrew~ Goodboy Galaxy/Goodboy Galaxy (World) (v1.3) (Aftermarket).gba"
+    }
+  ],
+  "25058": [
+    {
+      "421529C38DE1E6D57DFCD25EF74AE204": "Game Boy Advance/~Hack~ Wario Land 4 - Burning Nightmares/Wario Land 4 - Burning Nightmares (Hack).gba"
+    }
+  ],
+  "8209": [
+    {
+      "266DA549741DBC9B9C902C113B13B4B6": "Game Boy Advance/GT Advance - Championship Racing/Advance GTA (Japan) (En) (Rev 1).gba"
+    }
+  ],
+  "9331": [
+    {
+      "5174F0EFDB27136A8D2DF79E8B932219": "Game Boy Advance/~Homebrew~ Butano Fighter/Butano Fighter (World) (Aftermarket).gba"
+    }
+  ],
+  "34096": [
+    {
+      "C54284810931820A1B3E9E86B7AAC6F1": "Game Boy Advance/~Homebrew~ Celeste Classic 2 - Lani's Trek/Celeste Classic 2 (World) (v1.0) (Skaleee) (Aftermarket).gba"
+    }
+  ],
+  "7099": [
+    {
+      "634C9F8F862EF0C5D3C7702DB2FB252B": "Game Boy Advance/Cinnamon - Fuwafuwa Daisakusen/Cinnamon - Fuwafuwa Daisakusen (Japan).gba"
+    }
+  ],
+  "7100": [
+    {
+      "6C923128BBE3BAF6B242F58B8B1E4154": "Game Boy Advance/Cinnamon - Yume no Daibouken/Cinnamon - Yume no Daibouken (Japan).gba"
+    }
+  ],
+  "5776": [
+    {
+      "F8D9503C529E3608ED4D91FC7315DEB3": "Game Boy Advance/Daredevil/Daredevil (Europe) (En,Fr,Es,It).gba"
+    }
+  ],
+  "6187": [
+    {
+      "839F44AEC4456B2BE03A1BDEC90AE7F7": "Game Boy Advance/Dogz 2/Dogz 2 (Europe) (En,Fr,De,It).gba"
+    }
+  ],
+  "8315": [
+    {
+      "A57A5EA8C43957EE5974DD02AE305D1F": "Game Boy Advance/Dragon Quest Monsters - Caravan Heart/Dragon Quest Monsters - Caravan Heart (Japan) (En) (v1.0) (KaioShin).gba"
+    }
+  ],
+  "5709": [
+    {
+      "4E4A6A088E9506B3535ACDE4A9F9E17D": "Game Boy Advance/Disney's Extreme Skate Adventure/Extreme Skate Adventure (USA) (Rev 1).gba"
+    }
+  ],
+  "5521": [
+    {
+      "1E2ED077D1DB255C44CD6C653067750C": "Game Boy Advance/Genso Suikoden Card Stories/Gensou Suikoden - Card Stories (Japan) (En) (v1.0) (Pokeytax).gba"
+    },
+    {
+      "1E2ED077D1DB255C44CD6C653067750C": "Game Boy Advance/Genso Suikoden Card Stories/Suikoden Card Stories (Japan) [T-En by Pokeytax v1.00] [n].gba"
+    }
+  ],
+  "13634": [
+    {
+      "70DD13D5D0CB840ECDEE29EA78E5E013": "Game Boy Advance/Fullmetal Alchemist - Meisou no Rondo/Fullmetal Alchemist - Stray Rondo (Japan) [T-En by Mz v0.02] [n].gba"
+    }
+  ],
+  "33564": [
+    {
+      "E391EED848AE680BE93BBA1D691BD55B": "Game Boy Advance/~Homebrew~ Getting Around It with Pheasant Birdy/Getting Around It with Pheasant Birdy (World) (Aftermarket).gba"
+    }
+  ],
+  "10775": [
+    {
+      "C45CDE25DC1427DF5896AE5ED8959FA0": "Game Boy Advance/Hamepane - Tokyo Mew Mew/Hamepane - Tokyo Mew Mew (Japan).gba"
+    }
+  ],
+  "13464": [
+    {
+      "C3EF5DA0B49DA2E7A124D5D94F19DAF7": "Game Boy Advance/The Hobbit - The Prelude to the Lord of the Rings/Hobbit, The - The Prelude to the Lord of the Rings (Europe) (En,Fr,De,Es,It).gba"
+    }
+  ],
+  "9295": [
+    {
+      "FA70BAC809F1801F26472A023330E1DC": "Game Boy Advance/Hi Hi Puffy AmiYumi - Kaznapped!/Hi Hi Puffy AmiYumi - Kaznapped! (Europe) (En,De).gba"
+    }
+  ],
+  "24331": [
+    {
+      "C3D670914B052C6E7FAFC5649B725AFD": "Game Boy Advance/~Homebrew~ Mooncat's Trio/Mooncat's Trio (World) (Aftermarket).gba"
+    }
+  ],
+  "21892": [
+    {
+      "0FE6DAF45E3460CC865EE50029988F3A": "Game Boy Advance/Oriental Blue - Ao no Tengai/Oriental Blue - Ao no Tengai (Japan) [T-En by The Romhacking Aerie v1.0].gba"
+    }
+  ],
+  "14483": [
+    {
+      "A9AB32E8AA66ACF206FB19C3764F29CE": "Game Boy Advance/~Hack~ Pokémon - Orange Islands/Pokemon - Orange Islands (Hack).gba"
+    }
+  ],
+  "13635": [
+    {
+      "8BB88F20D166D7F6C3806C0C761FB54D": "Game Boy Advance/~Unlicensed~ Rockman & Crystal/Rockman & Crystal (USA) (Unl).gba"
+    }
+  ],
+  "6771": [
+    {
+      "9CFF0577973C0219738DA5995EDCF3AE": "Game Boy Advance/Scooby-Doo! Mystery Mayhem/Scooby-Doo! - Mystery Mayhem (Europe) (En,Fr,De).gba"
+    }
+  ],
+  "33567": [
+    {
+      "A82BD152BAF314B0D69A12A47C38E60F": "Game Boy Advance/Shantae Advance - Risky Revolution/Shantae Advance - Risky Revolution (World) (Limited Run Games).gba"
+    }
+  ],
+  "9051": [
+    {
+      "8E4687980914D70581C376F084ED8E06": "Game Boy Advance/Tweety & the Magic Gems/Tweety and the Magic Gems (Europe).gba"
+    }
+  ],
+  "6183": [
+    {
+      "37205E649905CC4F714FFBB0F3B41307": "Game Boy Advance/V-Rally 3/V-Rally 3 (Europe) (En,Fr,De,Es,It).gba"
+    }
+  ],
+  "37695": [
+    {
+      "8220C6B2243AA64A2BD30E09C1D0436D": "Game Boy Advance/~Homebrew~ With the Last Moonbeam/With the Last Moonbeam (World) (v1.0.1) (Aftermarket).gba"
+    }
+  ],
+  "7451": [
+    {
+      "00FC773FFF582DC53604A7229F64E82F": "Game Boy Advance/bit Generations - Dotstream/bit Generations - Dotstream (Japan) (En).gba"
     }
   ]
 }
