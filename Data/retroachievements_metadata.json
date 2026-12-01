@@ -19110,6 +19110,12 @@
       "image_icon": "https://media.retroachievements.org/Images/052428.png",
       "achievements": 34
     },
+    "7887": {
+      "id": 7887,
+      "title": "~Homebrew~ Snake",
+      "image_icon": "https://media.retroachievements.org/Images/026276.png",
+      "achievements": 10
+    },
     "7889": {
       "id": 7889,
       "title": "Jumpin' Kid: Jack to Mame no Ki Monogatari",
@@ -40763,6 +40769,12 @@
       "title": "~Homebrew~ Game Hero",
       "image_icon": "https://media.retroachievements.org/Images/058757.png",
       "achievements": 35
+    },
+    "19859": {
+      "id": 19859,
+      "title": "~Homebrew~ Birdie Bartender",
+      "image_icon": "https://media.retroachievements.org/Images/116194.png",
+      "achievements": 7
     },
     "19860": {
       "id": 19860,
@@ -72941,6 +72953,246 @@
       "title": "~Homebrew~ What Friends Are For",
       "image_icon": "https://media.retroachievements.org/Images/109577.png",
       "achievements": 10
+    },
+    "33578": {
+      "id": 33578,
+      "title": "~Homebrew~ 204863: A P.T. Silent Hills Demake",
+      "image_icon": "https://media.retroachievements.org/Images/111619.png",
+      "achievements": 11
+    },
+    "26471": {
+      "id": 26471,
+      "title": "~Z~ ~Homebrew~ Among Us",
+      "image_icon": "https://media.retroachievements.org/Images/114502.png",
+      "achievements": 0
+    },
+    "26474": {
+      "id": 26474,
+      "title": "~Homebrew~ Bear Boy",
+      "image_icon": "https://media.retroachievements.org/Images/107685.png",
+      "achievements": 6
+    },
+    "13578": {
+      "id": 13578,
+      "title": "~Homebrew~ Desert Bus",
+      "image_icon": "https://media.retroachievements.org/Images/104572.png",
+      "achievements": 6
+    },
+    "27322": {
+      "id": 27322,
+      "title": "~Homebrew~ Batty Zabella",
+      "image_icon": "https://media.retroachievements.org/Images/085609.png",
+      "achievements": 19
+    },
+    "28392": {
+      "id": 28392,
+      "title": "~Homebrew~ Dead by Daylight",
+      "image_icon": "https://media.retroachievements.org/Images/128974.png",
+      "achievements": 7
+    },
+    "28689": {
+      "id": 28689,
+      "title": "~Homebrew~ Fishin' for Average Caucasian Boyfriends",
+      "image_icon": "https://media.retroachievements.org/Images/090009.png",
+      "achievements": 7
+    },
+    "38047": {
+      "id": 38047,
+      "title": "~Homebrew~ GB Dash",
+      "image_icon": "https://media.retroachievements.org/Images/124678.png",
+      "achievements": 6
+    },
+    "32487": {
+      "id": 32487,
+      "title": "~Homebrew~ Frog Detective -1",
+      "image_icon": "https://media.retroachievements.org/Images/105651.png",
+      "achievements": 8
+    },
+    "34129": {
+      "id": 34129,
+      "title": "~Homebrew~ GSPS The Game",
+      "image_icon": "https://media.retroachievements.org/Images/114945.png",
+      "achievements": 8
+    },
+    "33616": {
+      "id": 33616,
+      "title": "~Hack~ Urinary Samus",
+      "image_icon": "https://media.retroachievements.org/Images/111999.png",
+      "achievements": 7
+    },
+    "31199": {
+      "id": 31199,
+      "title": "~Homebrew~ Niñoid",
+      "image_icon": "https://media.retroachievements.org/Images/103677.png",
+      "achievements": 6
+    },
+    "18987": {
+      "id": 18987,
+      "title": "~Homebrew~ ~Demo~ Persona 4",
+      "image_icon": "https://media.retroachievements.org/Images/120983.png",
+      "achievements": 6
+    },
+    "18660": {
+      "id": 18660,
+      "title": "~Hack~ Pokémon: Battle Factory",
+      "image_icon": "https://media.retroachievements.org/Images/154631.png",
+      "achievements": 17
+    },
+    "31314": {
+      "id": 31314,
+      "title": "~Homebrew~ ~Demo~ Persona 5 Pocket Edition",
+      "image_icon": "https://media.retroachievements.org/Images/103834.png",
+      "achievements": 6
+    },
+    "32009": {
+      "id": 32009,
+      "title": "~Hack~ Pokémon PureRGB",
+      "image_icon": "https://media.retroachievements.org/Images/126520.png",
+      "achievements": 77
+    },
+    "32928": {
+      "id": 32928,
+      "title": "~Hack~ Pokémon Professor Oak Challenge",
+      "image_icon": "https://media.retroachievements.org/Images/107582.png",
+      "achievements": 8
+    },
+    "12799": {
+      "id": 12799,
+      "title": "~Hack~ Pokémon Velvet: Special Hatenna Edition",
+      "image_icon": "https://media.retroachievements.org/Images/126552.png",
+      "achievements": 76
+    },
+    "27366": {
+      "id": 27366,
+      "title": "~Homebrew~ Renegade Rush",
+      "image_icon": "https://media.retroachievements.org/Images/105829.png",
+      "achievements": 10
+    },
+    "18444": {
+      "id": 18444,
+      "title": "~Hack~ Pokémon Yellow Legacy",
+      "image_icon": "https://media.retroachievements.org/Images/110929.png",
+      "achievements": 53
+    },
+    "24702": {
+      "id": 24702,
+      "title": "~Hack~ Pokémon Yellow: Cramorant Edition",
+      "image_icon": "https://media.retroachievements.org/Images/126551.png",
+      "achievements": 106
+    },
+    "30164": {
+      "id": 30164,
+      "title": "~Homebrew~ ~Demo~ Senshijidaino Kyoryu: DINOPREHIS!",
+      "image_icon": "https://media.retroachievements.org/Images/099562.png",
+      "achievements": 6
+    },
+    "22048": {
+      "id": 22048,
+      "title": "~Homebrew~ Space Landing",
+      "image_icon": "https://media.retroachievements.org/Images/092748.png",
+      "achievements": 6
+    },
+    "34028": {
+      "id": 34028,
+      "title": "~Homebrew~ Squid Game Boy",
+      "image_icon": "https://media.retroachievements.org/Images/114454.png",
+      "achievements": 20
+    },
+    "21929": {
+      "id": 21929,
+      "title": "~Homebrew~ Wordyl",
+      "image_icon": "https://media.retroachievements.org/Images/158212.png",
+      "achievements": 8
+    },
+    "34313": {
+      "id": 34313,
+      "title": "~Homebrew~ Uma Musume Delish Derby",
+      "image_icon": "https://media.retroachievements.org/Images/115591.png",
+      "achievements": 11
+    },
+    "22572": {
+      "id": 22572,
+      "title": "~Homebrew~ Traumatarium",
+      "image_icon": "https://media.retroachievements.org/Images/071755.png",
+      "achievements": 10
+    },
+    "30159": {
+      "id": 30159,
+      "title": "Yakuman [Subset - Yakumaster]",
+      "image_icon": "https://media.retroachievements.org/Images/099477.png",
+      "achievements": 12
+    },
+    "18826": {
+      "id": 18826,
+      "title": "~Homebrew~ An Autumn With You",
+      "image_icon": "https://media.retroachievements.org/Images/105203.png",
+      "achievements": 13
+    },
+    "31198": {
+      "id": 31198,
+      "title": "~Homebrew~ Gorf the Ghost Saves Halloween",
+      "image_icon": "https://media.retroachievements.org/Images/103736.png",
+      "achievements": 17
+    },
+    "12300": {
+      "id": 12300,
+      "title": "~Homebrew~ Adulting!",
+      "image_icon": "https://media.retroachievements.org/Images/116092.png",
+      "achievements": 19
+    },
+    "25391": {
+      "id": 25391,
+      "title": "~Homebrew~ Bug Bites!",
+      "image_icon": "https://media.retroachievements.org/Images/114690.png",
+      "achievements": 7
+    },
+    "30849": {
+      "id": 30849,
+      "title": "~Homebrew~ Dog's Muck Island",
+      "image_icon": "https://media.retroachievements.org/Images/121559.png",
+      "achievements": 7
+    },
+    "5365": {
+      "id": 5365,
+      "title": "Game Boy Camera",
+      "image_icon": "https://media.retroachievements.org/Images/105167.png",
+      "achievements": 30
+    },
+    "32840": {
+      "id": 32840,
+      "title": "~Homebrew~ Gunship",
+      "image_icon": "https://media.retroachievements.org/Images/107407.png",
+      "achievements": 15
+    },
+    "27387": {
+      "id": 27387,
+      "title": "~Homebrew~ Magipanels",
+      "image_icon": "https://media.retroachievements.org/Images/085892.png",
+      "achievements": 32
+    },
+    "22395": {
+      "id": 22395,
+      "title": "~Homebrew~ Phobos Dere .GB",
+      "image_icon": "https://media.retroachievements.org/Images/088010.png",
+      "achievements": 24
+    },
+    "12837": {
+      "id": 12837,
+      "title": "~Homebrew~ Retroid",
+      "image_icon": "https://media.retroachievements.org/Images/102416.png",
+      "achievements": 26
+    },
+    "7633": {
+      "id": 7633,
+      "title": "Super Bikkuriman: Densetsu no Sekiban",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "37082": {
+      "id": 37082,
+      "title": "~Homebrew~ Vampire Night Shift",
+      "image_icon": "https://media.retroachievements.org/Images/124392.png",
+      "achievements": 8
     }
   },
   "recognized_hashes": [

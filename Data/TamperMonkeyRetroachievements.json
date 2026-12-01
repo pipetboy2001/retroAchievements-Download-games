@@ -2464,6 +2464,9 @@
     {
       "770A917F18E0AA1F3BB027D0783F548B": "Game Boy/Yu-Gi-Oh! Duel Monsters/Yu-Gi-Oh! Duel Monsters (J) [S].zip",
       "DEA982111CC284F28EC4C161E921BBCF": "Game Boy/Yu-Gi-Oh! Duel Monsters/Yu-Gi-Oh! Duel Monsters (Japan) (SGB Enhanced) [T-Eng v1.0].zip"
+    },
+    {
+      "0C21CF8DF56D55F0696036ED7508946B": "Game Boy/Yu-Gi-Oh! Duel Monsters/Yu-Gi-Oh! Duel Monsters (En) (Early Days Collection).gb"
     }
   ],
   "597": [
@@ -18467,6 +18470,9 @@
   "7887": [
     {
       "B37D04B34AC49169788149E3A9018748": "Game Boy/~Homebrew~ Snake/Snake v1.0.zip"
+    },
+    {
+      "70BC400B0939236CD147C264D38CBA66": "Game Boy/~Homebrew~ Snake/Snake (World) (Aftermarket).gb"
     }
   ],
   "7889": [
@@ -38292,6 +38298,9 @@
   "19859": [
     {
       "66DB9A375EDDBDB8439D8C361B836A45": "Game Boy/~Homebrew~ Birdie Bartender/Birdie Bartender (World) (Aftermarket) (Unl).zip"
+    },
+    {
+      "D7CD156EF19534EC9353FA016B391395": "Game Boy/~Homebrew~ Birdie Bartender/Birdie Bartender (World) (Aftermarket).gb"
     }
   ],
   "19860": [
@@ -56122,6 +56131,9 @@
   "8220": [
     {
       "DE95D425F6A2836960F4EE2A9AA2F6F7": "Game Boy/Little Master - Raikuban no Densetsu/Little Master Raikuban no Densetsu.gb"
+    },
+    {
+      "6EE73D60E4D5A2984EDEA054082B15BF": "Game Boy/Little Master - Raikuban no Densetsu/Little Master - Raikuban no Densetsu (Japan) (En) (Zatoss) (v1.0).gb"
     }
   ],
   "2496": [
@@ -56552,6 +56564,9 @@
   "13124": [
     {
       "8A0430CF49ABDA1FC055C16D2BBEA387": "Game Boy/Pac-Attack/Pac-Attack.gb"
+    },
+    {
+      "E2E76C7E50D4463F9E628DF2933BB79A": "Game Boy/Pac-Attack/Pac-Panic (Europe) (SGB Enhanced).gb"
     }
   ],
   "39260": [
@@ -57732,6 +57747,9 @@
   "5466": [
     {
       "2BE59D4C20728300C84A71FCFCB565F9": "Game Boy/Wizardry Gaiden 3 - Scripture of the Dark/Wizardry Gaiden 3 Scripture of the Dark.gb"
+    },
+    {
+      "E1F712B4D9D4496E679C736C15895772": "Game Boy/Wizardry Gaiden 3 - Scripture of the Dark/Wizardry Gaiden 3 - Yami no Seiten (Japan) (En) (v1.03) (Tangyi Chang).gb"
     }
   ],
   "5605": [
@@ -65897,6 +65915,215 @@
   "33108": [
     {
       "71844AE14B67FBE97B0AB5655E5A87B0": "Game Boy Color/~Homebrew~ What Friends Are For/What Friends Are For (World) (v2.0) (GB Compatible) (Aftermarket).gbc"
+    }
+  ],
+  "33578": [
+    {
+      "28D77A7797B018BE49C31F139912ABA8": "Game Boy/~Homebrew~ 204863 - A P.T. Silent Hills Demake/204863 - A P.T. Silent Hills Demake (World) (GB Studio) (Jonshaw01) (Aftermarket).gb"
+    }
+  ],
+  "26471": [
+    {
+      "D3BFDE5D973230BA15078E4F5CA78AD5": "Game Boy/~Z~ ~Homebrew~ Among Us/Among Us (World) (GBComp2021) (Aftermarket).gb"
+    }
+  ],
+  "26474": [
+    {
+      "4FC125BE51E95FC976B32D55800697BB": "Game Boy/~Homebrew~ Bear Boy/Bear Boy (World) (jchristof) (Aftermarket).gb"
+    }
+  ],
+  "13578": [
+    {
+      "44FC58F70F6A69C02B348F121CAFB28C": "Game Boy/~Homebrew~ Desert Bus/Desert Bus (World) (Aftermarket).gb"
+    }
+  ],
+  "27322": [
+    {
+      "9D6F75CF29A17ED7D46874D068819596": "Game Boy/~Homebrew~ Batty Zabella/Batty Zabella (World) (Digital) (Aftermarket).gb"
+    }
+  ],
+  "28392": [
+    {
+      "38BE0B6E675F1F5780C71163190C5C6C": "Game Boy/~Homebrew~ Dead by Daylight/Dead by Daylight (World) (Aftermarket).gb"
+    }
+  ],
+  "28689": [
+    {
+      "E9403147DA4E45805A37B840269AB79D": "Game Boy/~Homebrew~ Fishin' for Average Caucasian Boyfriends/Fishin' for Average Caucasian Boyfriends (World) (Aftermarket).gb"
+    }
+  ],
+  "38047": [
+    {
+      "7D38F43DF5CD5613FA1256DE1D351D33": "Game Boy/~Homebrew~ GB Dash/GB Dash (World) (v1.0) (Aftermarket) (TiTi).gb"
+    }
+  ],
+  "32487": [
+    {
+      "A079653CBEE238C70CA3A35601822B82": "Game Boy/~Homebrew~ Frog Detective -1/Frog Detective Minus 1 (World) (Aftermarket).gb"
+    }
+  ],
+  "34129": [
+    {
+      "01CF4C043F69A9924F2A689E3FA60157": "Game Boy/~Homebrew~ GSPS The Game/GSPS - The Game (Poland) (En) (v1.0) (zachariasz455) (Aftermarket).gb"
+    }
+  ],
+  "33616": [
+    {
+      "4F5A6019EF3B9CCFF1AF75CF35169D3F": "Game Boy/~Hack~ Urinary Samus/Metroid 2 - Urinary Samus (MarioFan2468) (v1.1) (Hack).gb"
+    }
+  ],
+  "31199": [
+    {
+      "57B46220D280A9FB225ABACC9E1A592F": "Game Boy/~Homebrew~ Niñoid/Ninoid (World) (Aftermarket).gb"
+    }
+  ],
+  "18987": [
+    {
+      "F6332C87AB33177B3B8650A9D9500851": "Game Boy/~Homebrew~ ~Demo~ Persona 4/Persona 4 (World) (Aftermarket).gb"
+    }
+  ],
+  "18660": [
+    {
+      "7F971BEEE4AA677F9117800F206CF440": "Game Boy/~Hack~ Pokémon - Battle Factory/Pokemon - Battle Factory (Hack).gb"
+    }
+  ],
+  "31314": [
+    {
+      "583FF1D2F95C6237FC0929DAD27F5E2D": "Game Boy/~Homebrew~ ~Demo~ Persona 5 Pocket Edition/Persona 5 Pocket Edition (World) (Aftermarket).gb"
+    }
+  ],
+  "32009": [
+    {
+      "3D78BA61D68F59BD23727FC2C402FA7B": "Game Boy/~Hack~ Pokémon PureRGB/Pokemon - PureRGB - PureBlue (v2.6.4) (Vortiene) (Hack).gb"
+    },
+    {
+      "3ABFDB86BDE17C9CC50D1B1B295DE8E7": "Game Boy/~Hack~ Pokémon PureRGB/Pokemon - PureRGB - PureRed (v2.6.4) (Vortiene) (Hack).gb"
+    },
+    {
+      "FB81050AF0248B3F451944EB52FB9A14": "Game Boy/~Hack~ Pokémon PureRGB/Pokemon - PureRGB - PureGreen (v2.6.4) (Vortiene) (Hack).gb"
+    }
+  ],
+  "32928": [
+    {
+      "AC0B46CD9CCB9DDA088A0E4E2DE96A16": "Game Boy/~Hack~ Pokémon Professor Oak Challenge/Pokemon - Professor Oak Challenge (Blue Version) (Hack).gb"
+    },
+    {
+      "36A3105487967946D62570F917A5EEAB": "Game Boy/~Hack~ Pokémon Professor Oak Challenge/Pokemon - Professor Oak Challenge (Red Version) (Hack).gb"
+    }
+  ],
+  "12799": [
+    {
+      "1790B5B1DDD2F3BEAE480A465910D333": "Game Boy/~Hack~ Pokémon Velvet - Special Hatenna Edition/Pokemon - Yellow - Velvet Special Hatenna Edition (v1.2) (PeanutellaXO) (Hack).gb"
+    }
+  ],
+  "27366": [
+    {
+      "EF677114B4075B5669EBA8BCCE996B69": "Game Boy/~Homebrew~ Renegade Rush/Renegade Rush (World) (v20210930) (Aftermarket).gb"
+    }
+  ],
+  "18444": [
+    {
+      "1891782030C2583075CE593167EC46C3": "Game Boy/~Hack~ Pokémon Yellow Legacy/Pokemon - Yellow Legacy (Hack).gb"
+    }
+  ],
+  "24702": [
+    {
+      "4311E7667D4EDAFBA75FF0397856B25D": "Game Boy/~Hack~ Pokémon Yellow - Cramorant Edition/Pokemon - Yellow - Cramorant Edition (v1.5) (Cram-o-dev) (Hack).gb"
+    }
+  ],
+  "30164": [
+    {
+      "6762619D05C36252B1DDFB67230F52F0": "Game Boy/~Homebrew~ ~Demo~ Senshijidaino Kyoryu - DINOPREHIS!/Senshijidaino Kyoryu - DINOPREHIS! (World) (Aftermarket).gb"
+    }
+  ],
+  "22048": [
+    {
+      "08E447A6164CEFD3E56212CD36E11E6F": "Game Boy/~Homebrew~ Space Landing/Space Landing (World) (Steam) (Maurizio) (Aftermarket).gb"
+    }
+  ],
+  "34028": [
+    {
+      "45E9109C358D91C9094D5CE36DD85FC0": "Game Boy/~Homebrew~ Squid Game Boy/Squid Game Boy (World) (v1.1) (Aftermarket) (64 Bits Animation).gb"
+    }
+  ],
+  "21929": [
+    {
+      "702BEE919D1C9A67069213D6D286AF51": "Game Boy/~Homebrew~ Wordyl/Wordyl (World) (Aftermarket).gb"
+    }
+  ],
+  "34313": [
+    {
+      "A6D142742D41B624217123BD020F8391": "Game Boy/~Homebrew~ Uma Musume Delish Derby/Uma Musume Delish Derby (World) (shiki) (Aftermarket).gb"
+    }
+  ],
+  "22572": [
+    {
+      "0AEA35682C6853EC1F36F69A999AE2CB": "Game Boy/~Homebrew~ Traumatarium/Traumatarium (World) (2021-12-09) (Aftermarket).gb"
+    }
+  ],
+  "30159": [
+    {
+      "99FAA610157C2771A0CE43DBC6E134D6": "Game Boy/Yakuman [Subset - Yakumaster]/Yakuman (Subset - Yakumaster) (En) (Marvo) (v1.2).gb"
+    }
+  ],
+  "18826": [
+    {
+      "C3A774C513A2AB5A2B134E0210B6CAF1": "Game Boy/~Homebrew~ An Autumn With You/Autumn With You, An (World) (GB Compatible) (Aftermarket).gb"
+    }
+  ],
+  "31198": [
+    {
+      "1B9515262A8A57EF1366BED635C604E4": "Game Boy/~Homebrew~ Gorf the Ghost Saves Halloween/Gorf the Ghost Saves Halloween (World) (GB Compatible) (Aftermarket).gb"
+    }
+  ],
+  "12300": [
+    {
+      "95A0F644D8778B1C934AC5AE8791D80F": "Game Boy/~Homebrew~ Adulting!/Adulting! (World) (v2.0) (Aftermarket).gb"
+    }
+  ],
+  "25391": [
+    {
+      "46D234CDF252280777412A5DB98E05D5": "Game Boy/~Homebrew~ Bug Bites!/Bug Bites! (World) (Aftermarket).gb"
+    }
+  ],
+  "30849": [
+    {
+      "9155B2DA7A68A39742ED1C80F1B007A8": "Game Boy/~Homebrew~ Dog's Muck Island/Dog's Muck Island (World) (Aftermarket).gb"
+    }
+  ],
+  "5365": [
+    {
+      "42D2F65E2549BE9D1D126A6828B5D1C1": "Game Boy/Game Boy Camera/Game Boy Camera (USA, Europe) (SGB Enhanced).gb"
+    }
+  ],
+  "32840": [
+    {
+      "6A7CB6E2DF241E843569C539B724BB5D": "Game Boy/~Homebrew~ Gunship/Gunship (World) (Aftermarket).gb"
+    }
+  ],
+  "27387": [
+    {
+      "75E4CED55FE6DC29561C54E613848B23": "Game Boy/~Homebrew~ Magipanels/Magipanels (World) (Aftermarket).gb"
+    }
+  ],
+  "22395": [
+    {
+      "A1D55314D4D98E93EAF8DE42E1AC5BC8": "Game Boy/~Homebrew~ Phobos Dere .GB/Phobos Dere .GB (World) (Aftermarket).gb"
+    }
+  ],
+  "12837": [
+    {
+      "EB2C8695B903C45611C9FAA43CA1B2AB": "Game Boy/~Homebrew~ Retroid/Retroid (World) (Aftermarket).gb"
+    }
+  ],
+  "7633": [
+    {
+      "8A57CE73B10F55BB392D461F9A1CA5D6": "Game Boy/Super Bikkuriman - Densetsu no Sekiban/Super Bikkuriman - The Legendary Tablet (Japan) [T-En by Eien Ni Hen & PentarouZero v1.0] [n].gb"
+    }
+  ],
+  "37082": [
+    {
+      "8F86DB5CA5019627325F722761DB3015": "Game Boy/~Homebrew~ Vampire Night Shift/Vampire Night Shift (World) (Aftermarket) (Unl).gb"
     }
   ]
 }
