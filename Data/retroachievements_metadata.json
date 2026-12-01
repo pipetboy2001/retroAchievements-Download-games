@@ -73811,6 +73811,54 @@
       "title": "~Homebrew~ Another Day in Hell",
       "image_icon": "https://media.retroachievements.org/Images/092532.png",
       "achievements": 10
+    },
+    "33570": {
+      "id": 33570,
+      "title": "~Homebrew~ Double Symbol",
+      "image_icon": "https://media.retroachievements.org/Images/111481.png",
+      "achievements": 18
+    },
+    "22047": {
+      "id": 22047,
+      "title": "~Hack~ Mortal Kombat II: Arcade Edition",
+      "image_icon": "https://media.retroachievements.org/Images/109888.png",
+      "achievements": 40
+    },
+    "31958": {
+      "id": 31958,
+      "title": "~Hack~ GameTap, Cup Noodles, and Bitter Tears",
+      "image_icon": "https://media.retroachievements.org/Images/109605.png",
+      "achievements": 12
+    },
+    "16062": {
+      "id": 16062,
+      "title": "NBA Jam: Tournament Edition",
+      "image_icon": "https://media.retroachievements.org/Images/110104.png",
+      "achievements": 29
+    },
+    "16803": {
+      "id": 16803,
+      "title": "R.B.I. Baseball '95",
+      "image_icon": "https://media.retroachievements.org/Images/113403.png",
+      "achievements": 36
+    },
+    "10109": {
+      "id": 10109,
+      "title": "Stellar Assault",
+      "image_icon": "https://media.retroachievements.org/Images/109082.png",
+      "achievements": 28
+    },
+    "16807": {
+      "id": 16807,
+      "title": "Toughman Contest",
+      "image_icon": "https://media.retroachievements.org/Images/109743.png",
+      "achievements": 16
+    },
+    "16802": {
+      "id": 16802,
+      "title": "Primal Rage",
+      "image_icon": "https://media.retroachievements.org/Images/114007.png",
+      "achievements": 28
     }
   },
   "recognized_hashes": [
