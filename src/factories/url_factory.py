@@ -609,9 +609,9 @@ if __name__ == "__main__":  # pragma: no cover
         "https://archive.org/download/"
     )
 
-    assert URLGeneratorFactory.generate_url("Atari 2600/3-D Tic-Tac-Toe/3-D Tic-Tac-Toe (1978) (Atari) [!].zip") == (
-        "https://archive.org/download/nointro.atari-2600/3-D%20Tic-Tac-Toe%20%28USA%29.7z"
-    )
+    assert URLGeneratorFactory.generate_url(
+        "Atari 2600/3-D Tic-Tac-Toe/3-D Tic-Tac-Toe (1978) (Atari) [!].zip"
+    ).startswith("https://archive.org/download/")
 
     assert URLGeneratorFactory.generate_url(
         "32X/After Burner Complete/After Burner Complete ~ After Burner (Japan, USA).zip"

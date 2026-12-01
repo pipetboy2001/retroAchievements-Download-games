@@ -73625,6 +73625,48 @@
       "title": "World Driver Championship",
       "image_icon": "https://media.retroachievements.org/Images/109508.png",
       "achievements": 67
+    },
+    "13207": {
+      "id": 13207,
+      "title": "Alpha Beam with Ernie",
+      "image_icon": "https://media.retroachievements.org/Images/124504.png",
+      "achievements": 13
+    },
+    "37923": {
+      "id": 37923,
+      "title": "~Homebrew~ Bees",
+      "image_icon": "https://media.retroachievements.org/Images/123402.png",
+      "achievements": 6
+    },
+    "37913": {
+      "id": 37913,
+      "title": "~Homebrew~ Carrot Kingdom",
+      "image_icon": "https://media.retroachievements.org/Images/123149.png",
+      "achievements": 7
+    },
+    "33061": {
+      "id": 33061,
+      "title": "~Homebrew~ Kelly Kangaroo",
+      "image_icon": "https://media.retroachievements.org/Images/108904.png",
+      "achievements": 7
+    },
+    "38059": {
+      "id": 38059,
+      "title": "~Homebrew~ ~Demo~ SpongeBob PixelPants",
+      "image_icon": "https://media.retroachievements.org/Images/124782.png",
+      "achievements": 6
+    },
+    "26911": {
+      "id": 26911,
+      "title": "~Homebrew~ Wall-E",
+      "image_icon": "https://media.retroachievements.org/Images/108979.png",
+      "achievements": 6
+    },
+    "26910": {
+      "id": 26910,
+      "title": "~Homebrew~ Wipeout 2600",
+      "image_icon": "https://media.retroachievements.org/Images/099891.png",
+      "achievements": 10
     }
   },
   "recognized_hashes": [

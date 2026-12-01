@@ -66515,5 +66515,43 @@
     {
       "7C567A5BB1AD4CBE414FB6BBFF66E336": "Nintendo 64/World Driver Championship/World Driver Championship (USA).z64"
     }
+  ],
+  "13207": [
+    {
+      "A5D82E469A499A41CFB6E459EBA89AD0": "Atari 2600/Alpha Beam with Ernie/Alpha Beam with Ernie (USA) (Joystick Patch) (v2011.01.10).a26"
+    }
+  ],
+  "37923": [
+    {
+      "597AF15CC043C11F60F1E5CC6F091380": "Atari 2600/~Homebrew~ Bees/Bees (NTSC) (Aftermarket) (atari2600land).a26"
+    }
+  ],
+  "37913": [
+    {
+      "E60DDAF73EE51ECBA7DD22219FAEDE50": "Atari 2600/~Homebrew~ Carrot Kingdom/Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella).a26"
+    }
+  ],
+  "33061": [
+    {
+      "C411EC2FED53FA14C1FDE93A8A975345": "Atari 2600/~Homebrew~ Kelly Kangaroo/Kelly Kangaroo (USA) (v0.6) (Aftermarket).a26"
+    }
+  ],
+  "38059": [
+    {
+      "76B970B1497E9EC92EE9209895F4D682": "Atari 2600/~Homebrew~ ~Demo~ SpongeBob PixelPants/SpongeBob PixelPants (NTSC) (v2006) (Aftermarket) (Chris Read).a26"
+    }
+  ],
+  "26911": [
+    {
+      "8C304722F73B9C91D3B68DB6EAAD690D": "Atari 2600/~Homebrew~ Wall-E/Wall-E (USA) (v20130624) (Aftermarket).a26"
+    }
+  ],
+  "26910": [
+    {
+      "F3BB1153E493D740BF41D4E75131001B": "Atari 2600/~Homebrew~ Wipeout 2600/Wipeout 2600 (USA) (Faster Missiles) (Aftermarket).a26"
+    },
+    {
+      "7088177126D7257472986B65690CE88A": "Atari 2600/~Homebrew~ Wipeout 2600/Wipeout 2600 (USA) (Aftermarket).a26"
+    }
   ]
 }
