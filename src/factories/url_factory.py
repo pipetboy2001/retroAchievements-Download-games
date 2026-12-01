@@ -821,4 +821,8 @@ if __name__ == "__main__":  # pragma: no cover
         "Adventure (AD&D - Cloudy Mountain) (1982) (Mattel).zip"
     ).startswith("https://archive.org/download/")
 
+    assert URLGeneratorFactory.generate_url("Vectrex/Armor Attack/Armor..Attack (World).zip").startswith(
+        "https://archive.org/download/"
+    )
+
     print("url_factory smoke check: OK")

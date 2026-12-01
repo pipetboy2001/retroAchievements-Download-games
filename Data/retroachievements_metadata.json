@@ -74429,6 +74429,12 @@
       "title": "Las Vegas Blackjack and Poker",
       "image_icon": "https://media.retroachievements.org/Images/101269.png",
       "achievements": 33
+    },
+    "25173": {
+      "id": 25173,
+      "title": "~Homebrew~ Galaxy Wars: Space Launcher",
+      "image_icon": "https://media.retroachievements.org/Images/092271.png",
+      "achievements": 17
     }
   },
   "recognized_hashes": [
