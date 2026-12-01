@@ -619,7 +619,7 @@ if __name__ == "__main__":  # pragma: no cover
     )
 
     assert URLGeneratorFactory.generate_url("Atari 2600/3-D Tic-Tac-Toe/3-D Tic-Tac-Toe (1978) (Atari) [!].zip") == (
-        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/3-D%20Tic-Tac-Toe.a26"
+        "https://archive.org/download/nointro.atari-2600/3-D%20Tic-Tac-Toe%20%28USA%29.7z"
     )
 
     assert URLGeneratorFactory.generate_url(

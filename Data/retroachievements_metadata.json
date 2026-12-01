@@ -70031,6 +70031,1614 @@
       "title": "Zoom 909",
       "image_icon": "https://media.retroachievements.org/Images/103424.png",
       "achievements": 12
+    },
+    "36396": {
+      "id": 36396,
+      "title": "Alien's Return",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "38144": {
+      "id": 38144,
+      "title": "Bachelor Party",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16934": {
+      "id": 16934,
+      "title": "Backgammon",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "32881": {
+      "id": 32881,
+      "title": "Basketball",
+      "image_icon": "https://media.retroachievements.org/Images/107332.png",
+      "achievements": 16
+    },
+    "16935": {
+      "id": 16935,
+      "title": "Berenstain Bears",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36397": {
+      "id": 36397,
+      "title": "Birthday Mania",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13328": {
+      "id": 13328,
+      "title": "Blackjack",
+      "image_icon": "https://media.retroachievements.org/Images/107365.png",
+      "achievements": 0
+    },
+    "13342": {
+      "id": 13342,
+      "title": "Blueprint",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "27942": {
+      "id": 27942,
+      "title": "Bobby Is Going Home",
+      "image_icon": "https://media.retroachievements.org/Images/096057.png",
+      "achievements": 0
+    },
+    "36691": {
+      "id": 36691,
+      "title": "~Prototype~ Boggle",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "27943": {
+      "id": 27943,
+      "title": "Boing!",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "26374": {
+      "id": 26374,
+      "title": "~Prototype~ Bouncin' Baby Bunnies",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34408": {
+      "id": 34408,
+      "title": "Brain Games",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13830": {
+      "id": 13830,
+      "title": "Breakout",
+      "image_icon": "https://media.retroachievements.org/Images/025725.png",
+      "achievements": 40
+    },
+    "29668": {
+      "id": 29668,
+      "title": "Bridge",
+      "image_icon": "https://media.retroachievements.org/Images/111637.png",
+      "achievements": 0
+    },
+    "16938": {
+      "id": 16938,
+      "title": "Buck Rogers: Planet of Zoom",
+      "image_icon": "https://media.retroachievements.org/Images/070486.png",
+      "achievements": 0
+    },
+    "27601": {
+      "id": 27601,
+      "title": "Bugs",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13003": {
+      "id": 13003,
+      "title": "~Prototype~ Bugs Bunny",
+      "image_icon": "https://media.retroachievements.org/Images/129073.png",
+      "achievements": 9
+    },
+    "16939": {
+      "id": 16939,
+      "title": "Bump 'n' Jump",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13021": {
+      "id": 13021,
+      "title": "BurgerTime",
+      "image_icon": "https://media.retroachievements.org/Images/079369.png",
+      "achievements": 0
+    },
+    "16940": {
+      "id": 16940,
+      "title": "Burning Desire",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36692": {
+      "id": 36692,
+      "title": "~Prototype~ Cabbage Patch Kids: Adventures in the Park",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34110": {
+      "id": 34110,
+      "title": "California Games",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16207": {
+      "id": 16207,
+      "title": "Cakewalk",
+      "image_icon": "https://media.retroachievements.org/Images/101208.png",
+      "achievements": 0
+    },
+    "25881": {
+      "id": 25881,
+      "title": "Canyon Bomber",
+      "image_icon": "https://media.retroachievements.org/Images/116276.png",
+      "achievements": 0
+    },
+    "16639": {
+      "id": 16639,
+      "title": "Cat Trax",
+      "image_icon": "https://media.retroachievements.org/Images/123207.png",
+      "achievements": 10
+    },
+    "32882": {
+      "id": 32882,
+      "title": "Casino",
+      "image_icon": "https://media.retroachievements.org/Images/115255.png",
+      "achievements": 11
+    },
+    "27944": {
+      "id": 27944,
+      "title": "Challenge",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33731": {
+      "id": 33731,
+      "title": "Championship Soccer",
+      "image_icon": "https://media.retroachievements.org/Images/150579.png",
+      "achievements": 11
+    },
+    "13329": {
+      "id": 13329,
+      "title": "Chase the Chuckwagon",
+      "image_icon": "https://media.retroachievements.org/Images/070918.png",
+      "achievements": 0
+    },
+    "13330": {
+      "id": 13330,
+      "title": "Checkers",
+      "image_icon": "https://media.retroachievements.org/Images/111497.png",
+      "achievements": 9
+    },
+    "16785": {
+      "id": 16785,
+      "title": "China Syndrome",
+      "image_icon": "https://media.retroachievements.org/Images/070487.png",
+      "achievements": 0
+    },
+    "40518": {
+      "id": 40518,
+      "title": "Chuck Norris Superkicks",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34409": {
+      "id": 34409,
+      "title": "Codebreaker",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "49852": {
+      "id": 49852,
+      "title": "Coco Nuts",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "35099": {
+      "id": 35099,
+      "title": "~Prototype~ Combat Two",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13150": {
+      "id": 13150,
+      "title": "Condor Attack",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "27602": {
+      "id": 27602,
+      "title": "Cosmic Swarm",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36693": {
+      "id": 36693,
+      "title": "~Prototype~ Crack'ed",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13015": {
+      "id": 13015,
+      "title": "Crazy Climber",
+      "image_icon": "https://media.retroachievements.org/Images/079305.png",
+      "achievements": 0
+    },
+    "34161": {
+      "id": 34161,
+      "title": "Cross Force",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36175": {
+      "id": 36175,
+      "title": "Crypts of Chaos",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "27945": {
+      "id": 27945,
+      "title": "Dancing Plate",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13011": {
+      "id": 13011,
+      "title": "Dark Cavern",
+      "image_icon": "https://media.retroachievements.org/Images/071454.png",
+      "achievements": 0
+    },
+    "11783": {
+      "id": 11783,
+      "title": "Dark Chambers",
+      "image_icon": "https://media.retroachievements.org/Images/079292.png",
+      "achievements": 0
+    },
+    "27603": {
+      "id": 27603,
+      "title": "Death Trap",
+      "image_icon": "https://media.retroachievements.org/Images/087850.png",
+      "achievements": 0
+    },
+    "27604": {
+      "id": 27604,
+      "title": "Demolition Herby",
+      "image_icon": "https://media.retroachievements.org/Images/086759.png",
+      "achievements": 0
+    },
+    "13034": {
+      "id": 13034,
+      "title": "Defender",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36277": {
+      "id": 36277,
+      "title": "Demons to Diamonds",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36694": {
+      "id": 36694,
+      "title": "~Prototype~ Depth Charge",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "27605": {
+      "id": 27605,
+      "title": "Dice Puzzle",
+      "image_icon": "https://media.retroachievements.org/Images/094994.png",
+      "achievements": 0
+    },
+    "13004": {
+      "id": 13004,
+      "title": "Dodge 'Em",
+      "image_icon": "https://media.retroachievements.org/Images/079271.png",
+      "achievements": 0
+    },
+    "13331": {
+      "id": 13331,
+      "title": "Double Dragon",
+      "image_icon": "https://media.retroachievements.org/Images/086760.png",
+      "achievements": 10
+    },
+    "28207": {
+      "id": 28207,
+      "title": "Dragonfire",
+      "image_icon": "https://media.retroachievements.org/Images/101133.png",
+      "achievements": 12
+    },
+    "35100": {
+      "id": 35100,
+      "title": "~Prototype~ Dukes of Hazzard",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13063": {
+      "id": 13063,
+      "title": "Eggomania",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "3958": {
+      "id": 3958,
+      "title": "~Prototype~ Elevator Action",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36695": {
+      "id": 36695,
+      "title": "~Prototype~ Elf Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36696": {
+      "id": 36696,
+      "title": "~Prototype~ Elk Attack",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "15734": {
+      "id": 15734,
+      "title": "Encounter at L-5",
+      "image_icon": "https://media.retroachievements.org/Images/071709.png",
+      "achievements": 0
+    },
+    "14388": {
+      "id": 14388,
+      "title": "Entombed",
+      "image_icon": "https://media.retroachievements.org/Images/129396.png",
+      "achievements": 0
+    },
+    "36697": {
+      "id": 36697,
+      "title": "~Prototype~ The Entity",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13316": {
+      "id": 13316,
+      "title": "Escape from the Mindmaster",
+      "image_icon": "https://media.retroachievements.org/Images/048159.png",
+      "achievements": 0
+    },
+    "34074": {
+      "id": 34074,
+      "title": "Exocet",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13104": {
+      "id": 13104,
+      "title": "Fantastic Voyage",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34113": {
+      "id": 34113,
+      "title": "Fathom",
+      "image_icon": "https://media.retroachievements.org/Images/124837.png",
+      "achievements": 0
+    },
+    "36278": {
+      "id": 36278,
+      "title": "Fatal Run",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "37200": {
+      "id": 37200,
+      "title": "Final Approach",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18718": {
+      "id": 18718,
+      "title": "Fire Fighter",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "30986": {
+      "id": 30986,
+      "title": "Fire Fly",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34159": {
+      "id": 34159,
+      "title": "Fireball",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33177": {
+      "id": 33177,
+      "title": "Flag Capture",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36279": {
+      "id": 36279,
+      "title": "Flash Gordon",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "32883": {
+      "id": 32883,
+      "title": "Football",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36698": {
+      "id": 36698,
+      "title": "~Prototype~ Frog Pond",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "17422": {
+      "id": 17422,
+      "title": "Frogger II: Threeedeep!",
+      "image_icon": "https://media.retroachievements.org/Images/070489.png",
+      "achievements": 0
+    },
+    "34157": {
+      "id": 34157,
+      "title": "Front Line",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "26113": {
+      "id": 26113,
+      "title": "Gauntlet",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16353": {
+      "id": 16353,
+      "title": "Ghost Manor",
+      "image_icon": "https://media.retroachievements.org/Images/118193.png",
+      "achievements": 11
+    },
+    "16368": {
+      "id": 16368,
+      "title": "Ghostbusters II",
+      "image_icon": "https://media.retroachievements.org/Images/086762.png",
+      "achievements": 0
+    },
+    "26114": {
+      "id": 26114,
+      "title": "Glacier Patrol",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33730": {
+      "id": 33730,
+      "title": "Golf",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34336": {
+      "id": 34336,
+      "title": "~Prototype~ Good Luck, Charlie Brown",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13029": {
+      "id": 13029,
+      "title": "Gopher",
+      "image_icon": "https://media.retroachievements.org/Images/103639.png",
+      "achievements": 0
+    },
+    "33178": {
+      "id": 33178,
+      "title": "Gorf",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13007": {
+      "id": 13007,
+      "title": "Grand Prix",
+      "image_icon": "https://media.retroachievements.org/Images/107131.png",
+      "achievements": 0
+    },
+    "18494": {
+      "id": 18494,
+      "title": "Gravitar",
+      "image_icon": "https://media.retroachievements.org/Images/099758.png",
+      "achievements": 0
+    },
+    "13096": {
+      "id": 13096,
+      "title": "Gremlins",
+      "image_icon": "https://media.retroachievements.org/Images/041157.png",
+      "achievements": 0
+    },
+    "34165": {
+      "id": 34165,
+      "title": "Gyruss",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "35097": {
+      "id": 35097,
+      "title": "~Prototype~ Hard-Head",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36699": {
+      "id": 36699,
+      "title": "~Prototype~ Harem",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33179": {
+      "id": 33179,
+      "title": "Home Run",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "32884": {
+      "id": 32884,
+      "title": "A Game of Concentration",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36213": {
+      "id": 36213,
+      "title": "Ikari Warriors",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13314": {
+      "id": 13314,
+      "title": "Indy 500",
+      "image_icon": "https://media.retroachievements.org/Images/111909.png",
+      "achievements": 18
+    },
+    "33732": {
+      "id": 33732,
+      "title": "International Soccer",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36700": {
+      "id": 36700,
+      "title": "~Prototype~ Ixion",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "17322": {
+      "id": 17322,
+      "title": "Jawbreaker",
+      "image_icon": "https://media.retroachievements.org/Images/140804.png",
+      "achievements": 12
+    },
+    "33180": {
+      "id": 33180,
+      "title": "Journey Escape",
+      "image_icon": "https://media.retroachievements.org/Images/116126.png",
+      "achievements": 18
+    },
+    "13071": {
+      "id": 13071,
+      "title": "~Prototype~ Kabobber",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36701": {
+      "id": 36701,
+      "title": "~Prototype~ Kamikaze Saucers",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36765": {
+      "id": 36765,
+      "title": "Killer Satellites",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "25623": {
+      "id": 25623,
+      "title": "King Kong",
+      "image_icon": "https://media.retroachievements.org/Images/129793.png",
+      "achievements": 9
+    },
+    "13060": {
+      "id": 13060,
+      "title": "Krull",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36702": {
+      "id": 36702,
+      "title": "~Prototype~ Lasercade",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13020": {
+      "id": 13020,
+      "title": "Lock 'n' Chase",
+      "image_icon": "https://media.retroachievements.org/Images/071455.png",
+      "achievements": 0
+    },
+    "36703": {
+      "id": 36703,
+      "title": "~Prototype~ Looping",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36711": {
+      "id": 36711,
+      "title": "~Prototype~ The Lord of the Rings: Journey to Rivendell",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36305": {
+      "id": 36305,
+      "title": "M.A.S.H",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34164": {
+      "id": 34164,
+      "title": "Marauder",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "25182": {
+      "id": 25182,
+      "title": "Master Builder",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "25343": {
+      "id": 25343,
+      "title": "Masters of the Universe: The Power of He-Man!",
+      "image_icon": "https://media.retroachievements.org/Images/128333.png",
+      "achievements": 12
+    },
+    "26029": {
+      "id": 26029,
+      "title": "Mega Force",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36704": {
+      "id": 36704,
+      "title": "~Prototype~ Meltdown",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13030": {
+      "id": 13030,
+      "title": "Millipede",
+      "image_icon": "https://media.retroachievements.org/Images/103154.png",
+      "achievements": 12
+    },
+    "18502": {
+      "id": 18502,
+      "title": "Miner 2049er",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34114": {
+      "id": 34114,
+      "title": "Mines of Minos",
+      "image_icon": "https://media.retroachievements.org/Images/171235.png",
+      "achievements": 0
+    },
+    "32885": {
+      "id": 32885,
+      "title": "Miniature Golf | Arcade Golf",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13341": {
+      "id": 13341,
+      "title": "Montezuma's Revenge",
+      "image_icon": "https://media.retroachievements.org/Images/110812.png",
+      "achievements": 21
+    },
+    "11686": {
+      "id": 11686,
+      "title": "Moon Patrol",
+      "image_icon": "https://media.retroachievements.org/Images/116195.png",
+      "achievements": 16
+    },
+    "13212": {
+      "id": 13212,
+      "title": "Moonsweeper",
+      "image_icon": "https://media.retroachievements.org/Images/106413.png",
+      "achievements": 18
+    },
+    "27379": {
+      "id": 27379,
+      "title": "Motocross",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36283": {
+      "id": 36283,
+      "title": "Mountain King",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "11791": {
+      "id": 11791,
+      "title": "Mr. Do!'s Castle",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34077": {
+      "id": 34077,
+      "title": "Mr. Postman",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "30131": {
+      "id": 30131,
+      "title": "Mr. Run and Jump",
+      "image_icon": "https://media.retroachievements.org/Images/099237.png",
+      "achievements": 13
+    },
+    "36474": {
+      "id": 36474,
+      "title": "My Golf",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "38090": {
+      "id": 38090,
+      "title": "Criminal Pursuit",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "35101": {
+      "id": 35101,
+      "title": "Name This Game",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13143": {
+      "id": 13143,
+      "title": "Night Driver",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34075": {
+      "id": 34075,
+      "title": "Nightmare",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34160": {
+      "id": 34160,
+      "title": "No Escape!",
+      "image_icon": "https://media.retroachievements.org/Images/124833.png",
+      "achievements": 0
+    },
+    "13139": {
+      "id": 13139,
+      "title": "The Official Frogger",
+      "image_icon": "https://media.retroachievements.org/Images/147019.png",
+      "achievements": 18
+    },
+    "13066": {
+      "id": 13066,
+      "title": "Off the Wall",
+      "image_icon": "https://media.retroachievements.org/Images/114497.png",
+      "achievements": 6
+    },
+    "34115": {
+      "id": 34115,
+      "title": "Omega Race",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34076": {
+      "id": 34076,
+      "title": "Open Sesame",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "27004": {
+      "id": 27004,
+      "title": "Oscar's Trash Race",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "25284": {
+      "id": 25284,
+      "title": "Othello",
+      "image_icon": "https://media.retroachievements.org/Images/078835.png",
+      "achievements": 0
+    },
+    "14259": {
+      "id": 14259,
+      "title": "Outlaw",
+      "image_icon": "https://media.retroachievements.org/Images/116224.png",
+      "achievements": 0
+    },
+    "36766": {
+      "id": 36766,
+      "title": "Party Mix",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36705": {
+      "id": 36705,
+      "title": "~Prototype~ Peek-A-Boo",
+      "image_icon": "https://media.retroachievements.org/Images/129725.png",
+      "achievements": 0
+    },
+    "36280": {
+      "id": 36280,
+      "title": "Pengo",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13219": {
+      "id": 13219,
+      "title": "Phaser Patrol",
+      "image_icon": "https://media.retroachievements.org/Images/073425.png",
+      "achievements": 0
+    },
+    "13144": {
+      "id": 13144,
+      "title": "Pick n Pile",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13135": {
+      "id": 13135,
+      "title": "Picnic",
+      "image_icon": "https://media.retroachievements.org/Images/086755.png",
+      "achievements": 0
+    },
+    "13160": {
+      "id": 13160,
+      "title": "Piece o' Cake",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "11785": {
+      "id": 11785,
+      "title": "~Prototype~ Pizza Chef",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13145": {
+      "id": 13145,
+      "title": "Planet Patrol",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36706": {
+      "id": 36706,
+      "title": "~Prototype~ Planet of the Apes",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "28208": {
+      "id": 28208,
+      "title": "Polaris",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36707": {
+      "id": 36707,
+      "title": "~Prototype~ Pompeii",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13073": {
+      "id": 13073,
+      "title": "Pooyan",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33737": {
+      "id": 33737,
+      "title": "Porky's",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36723": {
+      "id": 36723,
+      "title": "~Prototype~ Power Lords",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16260": {
+      "id": 16260,
+      "title": "Private Eye",
+      "image_icon": "https://media.retroachievements.org/Images/034231.png",
+      "achievements": 0
+    },
+    "34000": {
+      "id": 34000,
+      "title": "~Prototype~ Pursuit of the Pink Panther",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "17326": {
+      "id": 17326,
+      "title": "Q*bert's Qubes",
+      "image_icon": "https://media.retroachievements.org/Images/070687.png",
+      "achievements": 0
+    },
+    "36281": {
+      "id": 36281,
+      "title": "Quadrun",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13155": {
+      "id": 13155,
+      "title": "Rabbit Transit",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36724": {
+      "id": 36724,
+      "title": "~Prototype~ Racer",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36480": {
+      "id": 36480,
+      "title": "Racquetball",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36473": {
+      "id": 36473,
+      "title": "Radar",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16261": {
+      "id": 16261,
+      "title": "Radar Lock",
+      "image_icon": "https://media.retroachievements.org/Images/034237.png",
+      "achievements": 0
+    },
+    "34158": {
+      "id": 34158,
+      "title": "Ram It",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13031": {
+      "id": 13031,
+      "title": "Rampage!",
+      "image_icon": "https://media.retroachievements.org/Images/078033.png",
+      "achievements": 0
+    },
+    "31773": {
+      "id": 31773,
+      "title": "Raumpatrouille",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "17240": {
+      "id": 17240,
+      "title": "Reactor",
+      "image_icon": "https://media.retroachievements.org/Images/040351.png",
+      "achievements": 0
+    },
+    "16263": {
+      "id": 16263,
+      "title": "RealSports Baseball",
+      "image_icon": "https://media.retroachievements.org/Images/071179.png",
+      "achievements": 0
+    },
+    "33998": {
+      "id": 33998,
+      "title": "~Prototype~ RealSports Basketball",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33734": {
+      "id": 33734,
+      "title": "RealSports Football",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33733": {
+      "id": 33733,
+      "title": "RealSports Boxing",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34431": {
+      "id": 34431,
+      "title": "RealSports Tennis",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "41188": {
+      "id": 41188,
+      "title": "Red Sea Crossing",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13408": {
+      "id": 13408,
+      "title": "Revenge of the Beefsteak Tomatoes",
+      "image_icon": "https://media.retroachievements.org/Images/070493.png",
+      "achievements": 0
+    },
+    "33181": {
+      "id": 33181,
+      "title": "Riddle of the Sphinx",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34162": {
+      "id": 34162,
+      "title": "Rescue Terra I",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "28209": {
+      "id": 28209,
+      "title": "River Patrol",
+      "image_icon": "https://media.retroachievements.org/Images/171407.png",
+      "achievements": 0
+    },
+    "12901": {
+      "id": 12901,
+      "title": "River Raid II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "28159": {
+      "id": 28159,
+      "title": "~Prototype~ Rocky and Bullwinkle",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34071": {
+      "id": 34071,
+      "title": "Room of Doom",
+      "image_icon": "https://media.retroachievements.org/Images/171425.png",
+      "achievements": 0
+    },
+    "36708": {
+      "id": 36708,
+      "title": "~Prototype~ Rubik's Cube 3-D",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36709": {
+      "id": 36709,
+      "title": "~Prototype~ Rush Hour",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36710": {
+      "id": 36710,
+      "title": "~Prototype~ S.A.C. Alert",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "11717": {
+      "id": 11717,
+      "title": "~Prototype~ Saboteur",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18769": {
+      "id": 18769,
+      "title": "~Prototype~ Save Mary",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13157": {
+      "id": 13157,
+      "title": "~Prototype~ Save the Whales",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22893": {
+      "id": 22893,
+      "title": "Sea Battle",
+      "image_icon": "https://media.retroachievements.org/Images/118170.png",
+      "achievements": 0
+    },
+    "34073": {
+      "id": 34073,
+      "title": "Sea Hunt",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34072": {
+      "id": 34072,
+      "title": "Sea Monster",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36712": {
+      "id": 36712,
+      "title": "~Prototype~ Secret Agent",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16264": {
+      "id": 16264,
+      "title": "Secret Quest",
+      "image_icon": "https://media.retroachievements.org/Images/099797.png",
+      "achievements": 0
+    },
+    "12848": {
+      "id": 12848,
+      "title": "Shootin' Gallery",
+      "image_icon": "https://media.retroachievements.org/Images/077941.png",
+      "achievements": 0
+    },
+    "36713": {
+      "id": 36713,
+      "title": "~Prototype~ Shooting Arcade",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13033": {
+      "id": 13033,
+      "title": "~Prototype~ Sinistar",
+      "image_icon": "https://media.retroachievements.org/Images/119414.png",
+      "achievements": 9
+    },
+    "26028": {
+      "id": 26028,
+      "title": "Sky Diver",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16349": {
+      "id": 16349,
+      "title": "Sky Jinks",
+      "image_icon": "https://media.retroachievements.org/Images/109947.png",
+      "achievements": 0
+    },
+    "36714": {
+      "id": 36714,
+      "title": "~Prototype~ Sky Patrol",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13333": {
+      "id": 13333,
+      "title": "Slot Machine",
+      "image_icon": "https://media.retroachievements.org/Images/022322.png",
+      "achievements": 10
+    },
+    "13146": {
+      "id": 13146,
+      "title": "Slot Racers",
+      "image_icon": "https://media.retroachievements.org/Images/108822.png",
+      "achievements": 0
+    },
+    "27243": {
+      "id": 27243,
+      "title": "Smurfs Save the Day",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "28842": {
+      "id": 28842,
+      "title": "Snail Against Squirrel",
+      "image_icon": "https://media.retroachievements.org/Images/128025.png",
+      "achievements": 0
+    },
+    "13215": {
+      "id": 13215,
+      "title": "Solar Fox",
+      "image_icon": "https://media.retroachievements.org/Images/087279.png",
+      "achievements": 11
+    },
+    "11716": {
+      "id": 11716,
+      "title": "Solaris",
+      "image_icon": "https://media.retroachievements.org/Images/025621.png",
+      "achievements": 0
+    },
+    "23903": {
+      "id": 23903,
+      "title": "~Prototype~ Sonar",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18507": {
+      "id": 18507,
+      "title": "Sorcerer's Apprentice",
+      "image_icon": "https://media.retroachievements.org/Images/106720.png",
+      "achievements": 12
+    },
+    "34116": {
+      "id": 34116,
+      "title": "Space Cavern",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13156": {
+      "id": 13156,
+      "title": "Space Jockey",
+      "image_icon": "https://media.retroachievements.org/Images/079851.png",
+      "achievements": 0
+    },
+    "13216": {
+      "id": 13216,
+      "title": "Space Shuttle - Journey into Space",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "32886": {
+      "id": 32886,
+      "title": "Space War | Space Combat",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36282": {
+      "id": 36282,
+      "title": "Spacechase",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13683": {
+      "id": 13683,
+      "title": "Sprint Master",
+      "image_icon": "https://media.retroachievements.org/Images/021627.png",
+      "achievements": 32
+    },
+    "36176": {
+      "id": 36176,
+      "title": "Sssnake",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "30136": {
+      "id": 30136,
+      "title": "Star Fox",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33182": {
+      "id": 33182,
+      "title": "Star Raiders",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "14063": {
+      "id": 14063,
+      "title": "Star Ship: Outer Space",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13019": {
+      "id": 13019,
+      "title": "Star Strike",
+      "image_icon": "https://media.retroachievements.org/Images/118174.png",
+      "achievements": 0
+    },
+    "32289": {
+      "id": 32289,
+      "title": "Star Trek: Strategic Operations Simulator",
+      "image_icon": "https://media.retroachievements.org/Images/108446.png",
+      "achievements": 15
+    },
+    "33183": {
+      "id": 33183,
+      "title": "Star Voyager",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13337": {
+      "id": 13337,
+      "title": "Star Wars: Death Star Battle",
+      "image_icon": "https://media.retroachievements.org/Images/152849.png",
+      "achievements": 0
+    },
+    "15771": {
+      "id": 15771,
+      "title": "~Prototype~ Star Wars: Return of the Jedi: Ewok Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/152850.png",
+      "achievements": 0
+    },
+    "13074": {
+      "id": 13074,
+      "title": "Star Wars: The Arcade Game",
+      "image_icon": "https://media.retroachievements.org/Images/126414.png",
+      "achievements": 0
+    },
+    "30168": {
+      "id": 30168,
+      "title": "StarMaster",
+      "image_icon": "https://media.retroachievements.org/Images/100513.png",
+      "achievements": 0
+    },
+    "14310": {
+      "id": 14310,
+      "title": "Stargate | Defender II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34406": {
+      "id": 34406,
+      "title": "Stellar Track",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13148": {
+      "id": 13148,
+      "title": "Strategy X",
+      "image_icon": "https://media.retroachievements.org/Images/073941.png",
+      "achievements": 0
+    },
+    "14064": {
+      "id": 14064,
+      "title": "Street Racer: Speed Way II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36715": {
+      "id": 36715,
+      "title": "~Prototype~ Stunt Cycle",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34163": {
+      "id": 34163,
+      "title": "Submarine Commander",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36914": {
+      "id": 36914,
+      "title": "Subterranea",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36764": {
+      "id": 36764,
+      "title": "Suicide Mission",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34111": {
+      "id": 34111,
+      "title": "Summer Games",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33736": {
+      "id": 33736,
+      "title": "Super Challenge Baseball",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34156": {
+      "id": 34156,
+      "title": "Super Challenge Football",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33735": {
+      "id": 33735,
+      "title": "Super Football",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13086": {
+      "id": 13086,
+      "title": "Surround",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36767": {
+      "id": 36767,
+      "title": "Survival Island",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36716": {
+      "id": 36716,
+      "title": "Survival Run",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36717": {
+      "id": 36717,
+      "title": "Sweat! The Decathlon Game",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "28127": {
+      "id": 28127,
+      "title": "Sword of Saros",
+      "image_icon": "https://media.retroachievements.org/Images/087354.png",
+      "achievements": 0
+    },
+    "13103": {
+      "id": 13103,
+      "title": "Tac Scan",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "38658": {
+      "id": 38658,
+      "title": "Tapeworm",
+      "image_icon": "https://media.retroachievements.org/Images/131028.png",
+      "achievements": 23
+    },
+    "38712": {
+      "id": 38712,
+      "title": "Tax Avoiders",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36722": {
+      "id": 36722,
+      "title": "~Prototype~ The Texas Chainsaw Massacre",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "32814": {
+      "id": 32814,
+      "title": "Thunderground",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36411": {
+      "id": 36411,
+      "title": "~Prototype~ Thwocker",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13318": {
+      "id": 13318,
+      "title": "Tooth Protectors",
+      "image_icon": "https://media.retroachievements.org/Images/116157.png",
+      "achievements": 13
+    },
+    "13153": {
+      "id": 13153,
+      "title": "Treasure Below",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33184": {
+      "id": 33184,
+      "title": "Trick Shot",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36719": {
+      "id": 36719,
+      "title": "~Prototype~ Turbo",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34117": {
+      "id": 34117,
+      "title": "Tutankham",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13158": {
+      "id": 13158,
+      "title": "Universal Chaos",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34118": {
+      "id": 34118,
+      "title": "Up 'n Down",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13217": {
+      "id": 13217,
+      "title": "Vanguard",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13335": {
+      "id": 13335,
+      "title": "Venture",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34407": {
+      "id": 34407,
+      "title": "Video Checkers",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13334": {
+      "id": 13334,
+      "title": "Video Chess",
+      "image_icon": "https://media.retroachievements.org/Images/135594.png",
+      "achievements": 0
+    },
+    "14065": {
+      "id": 14065,
+      "title": "Video Olympics",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13035": {
+      "id": 13035,
+      "title": "Wabbit",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "11696": {
+      "id": 11696,
+      "title": "Warlords",
+      "image_icon": "https://media.retroachievements.org/Images/077714.png",
+      "achievements": 0
+    },
+    "36720": {
+      "id": 36720,
+      "title": "~Prototype~ Wings",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "34112": {
+      "id": 34112,
+      "title": "Winter Games",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36721": {
+      "id": 36721,
+      "title": "~Prototype~ Wizard",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13137": {
+      "id": 13137,
+      "title": "Wizard of Wor",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13026": {
+      "id": 13026,
+      "title": "Worm War I",
+      "image_icon": "https://media.retroachievements.org/Images/093425.png",
+      "achievements": 0
+    },
+    "13149": {
+      "id": 13149,
+      "title": "Xenophobe",
+      "image_icon": "https://media.retroachievements.org/Images/080028.png",
+      "achievements": 0
+    },
+    "13136": {
+      "id": 13136,
+      "title": "Z-Tack",
+      "image_icon": "https://media.retroachievements.org/Images/039105.png",
+      "achievements": 0
+    },
+    "13013": {
+      "id": 13013,
+      "title": "Zaxxon",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "40036": {
+      "id": 40036,
+      "title": "Zoo Fun",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
     }
   },
   "recognized_hashes": [
