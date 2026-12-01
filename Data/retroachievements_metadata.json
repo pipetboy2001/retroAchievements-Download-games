@@ -69815,6 +69815,66 @@
       "title": "~Prototype~ Aquaventure",
       "image_icon": "https://media.retroachievements.org/Images/000001.png",
       "achievements": 0
+    },
+    "10576": {
+      "id": 10576,
+      "title": "Blackthorne",
+      "image_icon": "https://media.retroachievements.org/Images/115510.png",
+      "achievements": 68
+    },
+    "14305": {
+      "id": 14305,
+      "title": "Metal Head",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16604": {
+      "id": 16604,
+      "title": "Motocross Championship",
+      "image_icon": "https://media.retroachievements.org/Images/078334.png",
+      "achievements": 72
+    },
+    "16795": {
+      "id": 16795,
+      "title": "DarXide",
+      "image_icon": "https://media.retroachievements.org/Images/110421.png",
+      "achievements": 21
+    },
+    "16805": {
+      "id": 16805,
+      "title": "Star Trek: Starfleet Academy - Starship Bridge Simulator",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "15652": {
+      "id": 15652,
+      "title": "BC Racers",
+      "image_icon": "https://media.retroachievements.org/Images/122214.png",
+      "achievements": 40
+    },
+    "16798": {
+      "id": 16798,
+      "title": "Golf Magazine: 36 Great Holes Starring Fred Couples",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16797": {
+      "id": 16797,
+      "title": "FIFA 96",
+      "image_icon": "https://media.retroachievements.org/Images/081270.png",
+      "achievements": 0
+    },
+    "15991": {
+      "id": 15991,
+      "title": "Zaxxon's Motherbase 2000",
+      "image_icon": "https://media.retroachievements.org/Images/128356.png",
+      "achievements": 29
+    },
+    "14830": {
+      "id": 14830,
+      "title": "WWF Raw",
+      "image_icon": "https://media.retroachievements.org/Images/083316.png",
+      "achievements": 0
     }
   },
   "recognized_hashes": [

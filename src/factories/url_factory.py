@@ -405,6 +405,15 @@ class Atari2600URLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/atari2600_source_override.json"
 
 
+class Sega32XURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/sega32x_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "32X"
+    OVERRIDE_FILE = "Data/sega32x_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -441,6 +450,7 @@ class URLGeneratorFactory:
         GameGearURLGenerator(),
         PCEngineURLGenerator(),
         Atari2600URLGenerator(),
+        Sega32XURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -560,6 +570,12 @@ if __name__ == "__main__":  # pragma: no cover
 
     assert URLGeneratorFactory.generate_url("Atari 2600/3-D Tic-Tac-Toe/3-D Tic-Tac-Toe (1978) (Atari) [!].zip") == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/3-D%20Tic-Tac-Toe.a26"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "32X/After Burner Complete/After Burner Complete ~ After Burner (Japan, USA).zip"
+    ) == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/After%20Burner%20Complete.32x"
     )
 
     print("url_factory smoke check: OK")
