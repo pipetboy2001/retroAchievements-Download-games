@@ -568,7 +568,7 @@ if __name__ == "__main__":  # pragma: no cover
     )
     # Sin match en el override (ej. revision distinta) sigue cayendo en v5 (roto, sin empeorar nada).
     assert "retroachievements_collection_v5" in URLGeneratorFactory.generate_url(
-        "Pokemon Mini/~Homebrew~ Frank the Fruit Fly/Frank the Fruit Fly v.1.6.2.zip"
+        "Pokemon Mini/Pokemon Party mini/Pokemon Party Mini (Japan).zip"
     )
 
     assert URLGeneratorFactory.generate_url(

@@ -153,7 +153,7 @@ def test_pokemon_mini_with_override_uses_replacement_source_and_torrent():
 
 
 def test_pokemon_mini_without_override_falls_back_to_dead_source():
-    rom_path = "Pokemon Mini/~Homebrew~ Frank the Fruit Fly/Frank the Fruit Fly v.1.6.2.zip"
+    rom_path = "Pokemon Mini/Pokemon Party mini/Pokemon Party Mini (Japan).zip"
     url = URLGeneratorFactory.generate_url(rom_path)
     assert url == PokemonMiniURLGenerator.BASE_URL + quote(rom_path, safe="/-_.")
     assert URLGeneratorFactory.generate_torrent_url(rom_path) is None

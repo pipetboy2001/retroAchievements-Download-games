@@ -73859,6 +73859,18 @@
       "title": "Primal Rage",
       "image_icon": "https://media.retroachievements.org/Images/114007.png",
       "achievements": 28
+    },
+    "37098": {
+      "id": 37098,
+      "title": "~Homebrew~ Mini Running Ant",
+      "image_icon": "https://media.retroachievements.org/Images/121286.png",
+      "achievements": 6
+    },
+    "28820": {
+      "id": 28820,
+      "title": "~Homebrew~ ~Demo~ Silver Falls: Monsters in North Island",
+      "image_icon": "https://media.retroachievements.org/Images/103570.png",
+      "achievements": 10
     }
   },
   "recognized_hashes": [
