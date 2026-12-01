@@ -74465,6 +74465,66 @@
       "title": "~Homebrew~ Max Pirate",
       "image_icon": "https://media.retroachievements.org/Images/101963.png",
       "achievements": 8
+    },
+    "32532": {
+      "id": 32532,
+      "title": "~Homebrew~ Cracky Mini",
+      "image_icon": "https://media.retroachievements.org/Images/105782.png",
+      "achievements": 16
+    },
+    "32952": {
+      "id": 32952,
+      "title": "~Homebrew~ Mazy Mini",
+      "image_icon": "https://media.retroachievements.org/Images/107968.png",
+      "achievements": 17
+    },
+    "15580": {
+      "id": 15580,
+      "title": "Final Fantasy",
+      "image_icon": "https://media.retroachievements.org/Images/113207.png",
+      "achievements": 42
+    },
+    "26483": {
+      "id": 26483,
+      "title": "~Homebrew~ Atop the Witch's Tower WS",
+      "image_icon": "https://media.retroachievements.org/Images/094114.png",
+      "achievements": 17
+    },
+    "16139": {
+      "id": 16139,
+      "title": "Digimon Adventure: Anode Tamer & Cathode Tamer",
+      "image_icon": "https://media.retroachievements.org/Images/102993.png",
+      "achievements": 13
+    },
+    "15581": {
+      "id": 15581,
+      "title": "Final Fantasy II",
+      "image_icon": "https://media.retroachievements.org/Images/089328.png",
+      "achievements": 49
+    },
+    "16143": {
+      "id": 16143,
+      "title": "Digimon Adventure 02: Tag Tamers",
+      "image_icon": "https://media.retroachievements.org/Images/105577.png",
+      "achievements": 55
+    },
+    "14874": {
+      "id": 14874,
+      "title": "Clock Tower",
+      "image_icon": "https://media.retroachievements.org/Images/123693.png",
+      "achievements": 47
+    },
+    "17551": {
+      "id": 17551,
+      "title": "Neon Genesis Evangelion: Shito Ikusei",
+      "image_icon": "https://media.retroachievements.org/Images/104746.png",
+      "achievements": 98
+    },
+    "16144": {
+      "id": 16144,
+      "title": "Digimon Tamers: Battle Spirit",
+      "image_icon": "https://media.retroachievements.org/Images/104591.png",
+      "achievements": 41
     }
   },
   "recognized_hashes": [

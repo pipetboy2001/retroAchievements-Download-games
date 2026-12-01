@@ -829,4 +829,9 @@ if __name__ == "__main__":  # pragma: no cover
         "https://archive.org/download/"
     )
 
+    assert URLGeneratorFactory.generate_url(
+        "WonderSwan/Cardinal Sins/"
+        "Cardinal Sins - Recycle Edition (World) (Ja) (v1.02) (WonderWitch) (Aftermarket) (Unl).zip"
+    ).startswith("https://archive.org/download/")
+
     print("url_factory smoke check: OK")
