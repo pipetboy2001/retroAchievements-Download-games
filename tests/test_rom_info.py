@@ -6,7 +6,7 @@ api/index.py -- incluye los alias de consola vistos en datos reales
 
 import pytest
 
-from src.core.rom_info import analyze_rom_info, extract_game_name, get_console_from_rom_path
+from src.core.rom_info import analyze_rom_info, classify_game, extract_game_name, get_console_from_rom_path
 
 
 @pytest.mark.parametrize(
@@ -92,3 +92,36 @@ def test_analyze_rom_info_plain_rom_is_priority_4():
 
 def test_extract_game_name_empty_path():
     assert extract_game_name("") == ""
+
+
+@pytest.mark.parametrize(
+    "rom_path, expected_game_type",
+    [
+        ("Genesis-Mega Drive/Sonic the Hedgehog/Sonic (U).zip", "oficial"),
+        ("Genesis-Mega Drive/~Hack~ Sonic Megamix/Sonic Mega Mix.zip", "hack"),
+        ("Sega CD/~Homebrew~ Mighty Mighty Missile!/Mighty Mighty Missile (Unl).zip", "homebrew"),
+        ("Atari 2600/~Unlicensed~ Foo/Foo.zip", "sin_licencia"),
+        ("Atari 2600/~Prototype~ Foo/Foo.zip", "prototipo"),
+        ("Atari 2600/~Demo~ Foo/Foo.zip", "demo"),
+        # Arcade no tiene carpeta de juego (rom_path plano) -> oficial por defecto.
+        ("arcade/pacman.zip", "oficial"),
+    ],
+)
+def test_classify_game_type(rom_path, expected_game_type):
+    assert classify_game(rom_path)["game_type"] == expected_game_type
+
+
+def test_classify_game_type_combined_tags_prioritizes_homebrew_over_demo():
+    # Caso real del dataset: "~Homebrew~ ~Demo~ Foo" -- homebrew es mas
+    # "definitorio" que demo (ver comentario en rom_info.py).
+    assert classify_game("Atari 2600/~Homebrew~ ~Demo~ Foo/Foo.zip")["game_type"] == "homebrew"
+
+
+def test_classify_game_subset():
+    info = classify_game("SNES-Super Famicom/Foo [Subset - Bonus]/Foo.sfc")
+    assert info["set_type"] == "subset"
+
+
+def test_classify_game_principal_by_default():
+    info = classify_game("SNES-Super Famicom/Super Mario World/Super Mario World (U).sfc")
+    assert info == {"game_type": "oficial", "set_type": "principal"}
