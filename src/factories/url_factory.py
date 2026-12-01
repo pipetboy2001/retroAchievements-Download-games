@@ -110,14 +110,14 @@ class SNESURLGenerator(_OverrideBackedURLGenerator):
         return "SNES-Super Famicom" in rom_path
 
 
-class NESURLGenerator(URLGenerator):
-    """Generador de URLs para NES/Famicom."""
+class NESURLGenerator(_OverrideBackedURLGenerator):
+    """Generador de URLs para NES/Famicom. BASE_URL esta access-restricted-item
+    -- rota para todos. Fuente: ver Data/nes_source_override.json (item
+    'retroachievements-roms', carpetas 'nes'/'famicom' -- tienen los mismos
+    juegos duplicados entre si, matcheados y deduplicados por hash)."""
 
     BASE_URL = "https://archive.org/download/retroachievements_collection_NES-Famicom/"
-
-    def generate_url(self, rom_path: str) -> str:
-        rel = _normalize_slashes(rom_path)
-        return self.BASE_URL + _encode_rel_path(rel)
+    OVERRIDE_FILE = "Data/nes_source_override.json"
 
     def can_handle(self, rom_path: str) -> bool:
         return "NES-Famicom" in rom_path
@@ -604,6 +604,13 @@ if __name__ == "__main__":  # pragma: no cover
 
     assert URLGeneratorFactory.generate_url("MSX/Aleste/Aleste (1988) (Compile) (J).zip") == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/Aleste.rom"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "NES-Famicom/Championship Rally | Exciting Rally/Championship Rally  Exciting Rally.nes"
+    ) == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
+        "Championship%20Rally%20%20Exciting%20Rally.nes"
     )
 
     print("url_factory smoke check: OK")

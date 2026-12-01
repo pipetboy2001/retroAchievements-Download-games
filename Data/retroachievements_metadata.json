@@ -69977,6 +69977,36 @@
       "title": "Yie Ar Kung-Fu II: The Emperor Yie-Gah",
       "image_icon": "https://media.retroachievements.org/Images/077134.png",
       "achievements": 0
+    },
+    "1615": {
+      "id": 1615,
+      "title": "The Chessmaster",
+      "image_icon": "https://media.retroachievements.org/Images/071751.png",
+      "achievements": 29
+    },
+    "2250": {
+      "id": 2250,
+      "title": "~Unlicensed~ ~Prototype~ Hard Drivin'",
+      "image_icon": "https://media.retroachievements.org/Images/112607.png",
+      "achievements": 15
+    },
+    "9728": {
+      "id": 9728,
+      "title": "~Prototype~ Block Out",
+      "image_icon": "https://media.retroachievements.org/Images/129886.png",
+      "achievements": 0
+    },
+    "4608": {
+      "id": 4608,
+      "title": "Championship Rally | Exciting Rally",
+      "image_icon": "https://media.retroachievements.org/Images/013258.png",
+      "achievements": 0
+    },
+    "8760": {
+      "id": 8760,
+      "title": "International Cricket",
+      "image_icon": "https://media.retroachievements.org/Images/013291.png",
+      "achievements": 0
     }
   },
   "recognized_hashes": [
