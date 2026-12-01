@@ -74405,6 +74405,12 @@
       "title": "Tournament Cyberball",
       "image_icon": "https://media.retroachievements.org/Images/092153.png",
       "achievements": 12
+    },
+    "19874": {
+      "id": 19874,
+      "title": "~Homebrew~ Soviet Union 2010",
+      "image_icon": "https://media.retroachievements.org/Images/121140.png",
+      "achievements": 15
     }
   },
   "recognized_hashes": [

@@ -812,4 +812,8 @@ if __name__ == "__main__":  # pragma: no cover
         "https://archive.org/download/"
     )
 
+    assert URLGeneratorFactory.generate_url(
+        "Virtual Boy/Galactic Pinball/Galactic Pinball (Japan, USA).zip"
+    ).startswith("https://archive.org/download/")
+
     print("url_factory smoke check: OK")
