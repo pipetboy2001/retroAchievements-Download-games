@@ -1,12 +1,16 @@
 """
-Resincroniza la fuente de descarga de una consola contra un item nuevo de
-archive.org (cuando el item viejo murio). Genera Data/<label>_source_override.json
-y Data/<label>_missing_sources.txt.
+Resincroniza la fuente de descarga de una consola contra uno o varios items
+nuevos de archive.org (cuando el item viejo murio, o para sumar cobertura
+desde otra fuente sin perder lo que ya estaba confirmado). Genera
+Data/<label>_source_override.json y Data/<label>_missing_sources.txt.
 
 Uso:
     python scripts/sync_source.py --console SNES --item retroachievementscompatibleromsSNES
     python scripts/sync_source.py --console "TurboGrafx-16,PC Engine" \
         --item nec-pc-engine-roms-for-retroachievements --label pcengine --header-modulus 131072
+    # Varios items candidatos en una corrida -- se prueban todos y se
+    # mezclan los matches, nunca se pisa lo que un item anterior ya encontro:
+    python scripts/sync_source.py --console "Game Boy" --item retroachievements-roms otro-item-candidato
 """
 
 import argparse
@@ -31,7 +35,13 @@ def main():
         ),
     )
     parser.add_argument(
-        "--item", required=True, help="Identificador del item de archive.org (ej: retroachievementscompatibleromsSNES)"
+        "--item",
+        required=True,
+        nargs="+",
+        help=(
+            "Uno o varios identificadores de item de archive.org (ej: retroachievementscompatibleromsSNES). "
+            "Con varios, se prueban todos y se mezclan los matches en el mismo override."
+        ),
     )
     parser.add_argument(
         "--label",

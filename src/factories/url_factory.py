@@ -13,9 +13,10 @@ _source_override_cache: Dict[str, dict] = {}
 
 def _load_source_override(path: str) -> dict:
     """Carga (y cachea en memoria) un Data/<consola>_source_override.json
-    generado por scripts/sync_source.py -- mapea rom_path -> nombre de archivo en
-    la colección de reemplazo. Si no existe todavía, devuelve {} (la
-    consola sigue usando su BASE_URL de siempre, sin romper nada)."""
+    generado por scripts/sync_source.py -- mapea rom_path -> {"url": ...,
+    "torrent": ...}, ya resuelto (de uno o varios items candidatos, ver
+    SourceResync). Si no existe todavía, devuelve {} (la consola sigue
+    usando su BASE_URL de siempre, sin romper nada)."""
     if path not in _source_override_cache:
         try:
             with open(path, encoding="utf-8") as f:
@@ -58,37 +59,55 @@ def _strip_first_segment_if_matches(path: str, segment: str) -> str:
     return norm
 
 
-class SNESURLGenerator(URLGenerator):
-    """Generador de URLs para SNES/Super Famicom.
+class _OverrideBackedURLGenerator(URLGenerator):
+    """Base para generadores cuyo reemplazo vive en un
+    Data/<consola>_source_override.json: {rom_path: {"url": ..., "torrent":
+    ...}}, generado por sync_source.py/SourceResync (o a mano siguiendo el
+    mismo formato) matcheando por hash real contra RA. El valor ya es la
+    URL final resuelta -- no importa si salio de un zip suelto, un .7z, un
+    zip anidado, o de que item -- por eso una consola puede acumular
+    entradas de varias fuentes distintas en el mismo archivo sin que este
+    generador necesite saber de cual vino cada una. Lo que no tiene
+    entrada en el override sigue cayendo en BASE_URL.
 
-    La colección vieja de archive.org (BASE_URL) murió. Hay una de
-    reemplazo, pero con nombres/estructura distintos -- scripts/sync_source.py
-    genera Data/snes_source_override.json (rom_path -> nombre de archivo
-    en la colección nueva) matcheando por hash real, no por nombre. Lo que
-    todavía no tiene match sigue cayendo en el BASE_URL viejo (roto, pero
-    es justo lo que queda listado en Data/snes_missing_sources.txt)."""
+    Subclases definen BASE_URL y OVERRIDE_FILE; `can_handle` por defecto
+    compara el primer segmento del rom_path contra CONSOLE_ROOT, pero se
+    puede pisar para logica distinta (ver SNESURLGenerator, SegaURLGenerator)."""
 
-    BASE_URL = "https://archive.org/download/retroachievements_collection_SNES-Super_Famicom/"
-    BASE_URL_REPLACEMENT = "https://archive.org/download/retroachievementscompatibleromsSNES/"
-    OVERRIDE_FILE = "Data/snes_source_override.json"
+    BASE_URL = ""
+    OVERRIDE_FILE = ""
+    CONSOLE_ROOT = ""
 
     def generate_url(self, rom_path: str) -> str:
         rel = _normalize_slashes(rom_path)
-        override = _load_source_override(self.OVERRIDE_FILE)
-        filename = override.get(rel)
-        if filename:
-            return self.BASE_URL_REPLACEMENT + _encode_rel_path(filename)
-        return self.BASE_URL + _encode_rel_path(rel)
+        entry = _load_source_override(self.OVERRIDE_FILE).get(rel)
+        return entry["url"] if entry else self.BASE_URL + _encode_rel_path(rel)
+
+    def can_handle(self, rom_path: str) -> bool:
+        return _normalize_slashes(rom_path).split("/", 1)[0] == self.CONSOLE_ROOT
+
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        rel = _normalize_slashes(rom_path)
+        entry = _load_source_override(self.OVERRIDE_FILE).get(rel)
+        return entry.get("torrent") if entry else None
+
+
+class SNESURLGenerator(_OverrideBackedURLGenerator):
+    """Generador de URLs para SNES/Super Famicom.
+
+    La colección vieja de archive.org (BASE_URL) murió. Hay una de
+    reemplazo, pero con nombres/estructura distintos --
+    Data/snes_source_override.json (generado por sync_source.py,
+    matcheando por hash real, no por nombre) mapea rom_path -> URL ya
+    resuelta en esa colección nueva. Lo que todavía no tiene match sigue
+    cayendo en el BASE_URL viejo (roto, pero es justo lo que queda
+    listado en Data/snes_missing_sources.txt)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_SNES-Super_Famicom/"
+    OVERRIDE_FILE = "Data/snes_source_override.json"
 
     def can_handle(self, rom_path: str) -> bool:
         return "SNES-Super Famicom" in rom_path
-
-    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
-        # El item viejo (BASE_URL) no tiene torrent -- solo el de reemplazo.
-        rel = _normalize_slashes(rom_path)
-        if rel not in _load_source_override(self.OVERRIDE_FILE):
-            return None
-        return _item_torrent_url("retroachievementscompatibleromsSNES")
 
 
 class NESURLGenerator(URLGenerator):
@@ -160,41 +179,22 @@ class PS2URLGenerator(URLGenerator):
         return _item_torrent_url(item)
 
 
-class SegaURLGenerator(URLGenerator):
+class SegaURLGenerator(_OverrideBackedURLGenerator):
     """Generador de URLs para consolas Sega (Genesis, Mega Drive, Sega CD).
 
     BASE_URL (v5) esta access-restricted-item -- rota para todos. Hay un
     item publico con romhacks de Sonic ('all-sonic-rom-hack-megadrive-
     genesis-myrient.-7z', un .7z con las roms sueltas adentro, sin
-    comprimir en zip); Data/genesis_source_override.json (generado a
-    mano, matcheando por hash real contra RA) mapea rom_path -> nombre de
-    archivo dentro del .7z. archive.org expone cada archivo interno via
-    /download/<item>/<outer>.7z/<interno> igual que con un .zip
-    (confirmado: responde 200 al contenido real, hash verificado contra
-    RA). Lo que no tiene match sigue cayendo en BASE_URL."""
+    comprimir en zip) cuyos matches viven en
+    Data/genesis_source_override.json (generado por sync_source.py,
+    matcheando por hash real contra RA). Lo que no tiene match sigue
+    cayendo en BASE_URL."""
 
     BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
-    ITEM = "all-sonic-rom-hack-megadrive-genesis-myrient.-7z"
-    OUTER_7Z = "All Sonic ROM HACK (Megadrive - Genesis) - Myrient.7z"
     OVERRIDE_FILE = "Data/genesis_source_override.json"
-
-    def generate_url(self, rom_path: str) -> str:
-        rel = _normalize_slashes(rom_path)
-        filename = _load_source_override(self.OVERRIDE_FILE).get(rel)
-        if filename:
-            return (
-                f"https://archive.org/download/{self.ITEM}/{quote(self.OUTER_7Z, safe='')}/{quote(filename, safe='')}"
-            )
-        return self.BASE_URL + _encode_rel_path(rel)
 
     def can_handle(self, rom_path: str) -> bool:
         return any(console in rom_path for console in ["Genesis-Mega Drive", "Sega CD"])
-
-    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
-        rel = _normalize_slashes(rom_path)
-        if rel not in _load_source_override(self.OVERRIDE_FILE):
-            return None
-        return _item_torrent_url(self.ITEM)
 
 
 class ArcadeURLGenerator(URLGenerator):
@@ -324,137 +324,56 @@ class DSiOctober2025URLGenerator(URLGenerator):
         return _item_torrent_url(self.ITEM)
 
 
-class _RetroachievementsRomsReplacementGenerator(URLGenerator):
-    """Base para consolas cuyo reemplazo vive en el item compartido
-    'retroachievements-roms' (un unico zip 'RetroAchievements ROMs.zip'
-    con las roms de varias consolas sueltas adentro, una carpeta por
-    consola, sin subcarpeta por juego). No esta access-restricted y
-    expone cada archivo interno via /download/<item>/<outer>.zip/<interno>
-    igual que los demas reemplazos de un nivel. Las subclases solo
-    definen CONSOLE_ROOT (primer segmento del rom_path) y OVERRIDE_FILE
-    (Data/<consola>_source_override.json, generado a mano matcheando por
-    hash real contra RA -- ver docs/adding-a-game-source.md)."""
+class GameBoyAdvanceURLGenerator(_OverrideBackedURLGenerator):
+    """Fuente: ver Data/gba_source_override.json (item 'retroachievements-roms',
+    no restringido -- 851/851 verificados contra RA)."""
 
     BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
-    ITEM = "retroachievements-roms"
-    OUTER_ZIP = "RetroAchievements ROMs.zip"
-    CONSOLE_ROOT = ""
-    OVERRIDE_FILE = ""
-
-    def generate_url(self, rom_path: str) -> str:
-        rel = _normalize_slashes(rom_path)
-        filename = _load_source_override(self.OVERRIDE_FILE).get(rel)
-        if filename:
-            return (
-                f"https://archive.org/download/{self.ITEM}/{quote(self.OUTER_ZIP, safe='')}/{quote(filename, safe='')}"
-            )
-        return self.BASE_URL + _encode_rel_path(rel)
-
-    def can_handle(self, rom_path: str) -> bool:
-        return _normalize_slashes(rom_path).split("/", 1)[0] == self.CONSOLE_ROOT
-
-    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
-        rel = _normalize_slashes(rom_path)
-        if rel not in _load_source_override(self.OVERRIDE_FILE):
-            return None
-        return _item_torrent_url(self.ITEM)
-
-
-class GameBoyAdvanceURLGenerator(_RetroachievementsRomsReplacementGenerator):
     CONSOLE_ROOT = "Game Boy Advance"
     OVERRIDE_FILE = "Data/gba_source_override.json"
 
 
-class GameBoyColorURLGenerator(_RetroachievementsRomsReplacementGenerator):
+class GameBoyColorURLGenerator(_OverrideBackedURLGenerator):
+    """Fuente: ver Data/gbc_source_override.json (mismo item que GBA, 933/935 verificados)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
     CONSOLE_ROOT = "Game Boy Color"
     OVERRIDE_FILE = "Data/gbc_source_override.json"
 
 
-class GameBoyURLGenerator(_RetroachievementsRomsReplacementGenerator):
+class GameBoyURLGenerator(_OverrideBackedURLGenerator):
+    """Fuente: ver Data/gb_source_override.json (mismo item que GBA/GBC, 948/1769
+    verificados -- el resto son probablemente hacks/traducciones que RA no
+    reconoce, no hay fuente unica que cubra todo Game Boy todavia)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
     CONSOLE_ROOT = "Game Boy"
     OVERRIDE_FILE = "Data/gb_source_override.json"
 
 
-class N64URLGenerator(URLGenerator):
-    """Generador de URLs para Nintendo 64.
-
-    No tenia generador propio -- todo N64 cae en BASE_URL (v5), access-
-    restricted-item, rota para todos. Hay un item publico de romhacks de
-    Super Mario 64 ('sm64-ra', un zip 'SM64 RA.zip' con un .zip por hack
-    adentro, y el .z64 real un nivel mas adentro de ese). archive.org solo
-    extrae un nivel de zip anidado (confirmado: zip-dentro-de-zip-dentro-
-    de-zip da 404) -- por eso aca el "archivo de reemplazo" es el zip
-    intermedio (un nivel adentro de SM64 RA.zip), no el .z64 suelto; mismo
-    formato que el resto del dataset espera (rom_path termina en .zip).
-    Data/nintendo_64_source_override.json (generado a mano, matcheando
-    por hash real contra RA) mapea rom_path -> nombre de ese zip
-    intermedio. Un puñado de variantes (ej. los 5 personajes de 'Super
-    Melee Adventure 64') comparten un unico zip intermedio con los 5 .z64
-    adentro -- el usuario elige el correcto a mano, igual que si
-    descargara el romset completo. Lo que no tiene match sigue cayendo en
-    BASE_URL."""
+class N64URLGenerator(_OverrideBackedURLGenerator):
+    """Generador de URLs para Nintendo 64. No tenia generador propio --
+    todo N64 caia en BASE_URL (v5), access-restricted-item, rota para
+    todos. Fuente: ver Data/nintendo_64_source_override.json (romhacks de
+    Super Mario 64, item 'sm64-ra'). Un puñado de variantes (ej. los 5
+    personajes de 'Super Melee Adventure 64') comparten un unico zip
+    intermedio con los 5 .z64 adentro -- el usuario elige el correcto a
+    mano, igual que si descargara el romset completo."""
 
     BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
-    ITEM = "sm64-ra"
-    OUTER_ZIP = "SM64 RA.zip"
+    CONSOLE_ROOT = "Nintendo 64"
     OVERRIDE_FILE = "Data/nintendo_64_source_override.json"
 
-    def generate_url(self, rom_path: str) -> str:
-        rel = _normalize_slashes(rom_path)
-        filename = _load_source_override(self.OVERRIDE_FILE).get(rel)
-        if filename:
-            return (
-                f"https://archive.org/download/{self.ITEM}/{quote(self.OUTER_ZIP, safe='')}/{quote(filename, safe='')}"
-            )
-        return self.BASE_URL + _encode_rel_path(rel)
 
-    def can_handle(self, rom_path: str) -> bool:
-        return _normalize_slashes(rom_path).split("/", 1)[0] == "Nintendo 64"
-
-    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
-        rel = _normalize_slashes(rom_path)
-        if rel not in _load_source_override(self.OVERRIDE_FILE):
-            return None
-        return _item_torrent_url(self.ITEM)
-
-
-class PokemonMiniURLGenerator(URLGenerator):
-    """Generador de URLs para Pokemon Mini.
-
-    La coleccion compartida v5 (BASE_URL, la misma que DefaultURLGenerator)
-    esta access-restricted-item en archive.org -- bloqueada para todos.
-    Item de reemplazo: 'Retroachievements-collection-nintendo-pokemon-
-    mini_202502', un unico zip con las roms sueltas adentro (sin
-    subcarpeta). Data/pokemon_mini_source_override.json (generado a mano,
-    matcheando por hash real contra RA) mapea rom_path -> nombre de
-    archivo dentro del zip; archive.org expone cada archivo interno via
-    /download/<item>/<outer>.zip/<interno> (confirmado: responde 200 al
-    contenido real, hash verificado contra RA). Lo que no tiene match
-    sigue cayendo en BASE_URL (igual de roto que antes, sin empeorar
-    nada)."""
+class PokemonMiniURLGenerator(_OverrideBackedURLGenerator):
+    """La coleccion compartida v5 esta access-restricted-item en
+    archive.org -- bloqueada para todos. Fuente: ver
+    Data/pokemon_mini_source_override.json (item
+    'Retroachievements-collection-nintendo-pokemon-mini_202502')."""
 
     BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
-    ITEM = "Retroachievements-collection-nintendo-pokemon-mini_202502"
-    OUTER_ZIP = "Nintendo - Pokemon Mini.zip"
+    CONSOLE_ROOT = "Pokemon Mini"
     OVERRIDE_FILE = "Data/pokemon_mini_source_override.json"
-
-    def generate_url(self, rom_path: str) -> str:
-        rel = _normalize_slashes(rom_path)
-        filename = _load_source_override(self.OVERRIDE_FILE).get(rel)
-        if filename:
-            return (
-                f"https://archive.org/download/{self.ITEM}/{quote(self.OUTER_ZIP, safe='')}/{quote(filename, safe='')}"
-            )
-        return self.BASE_URL + _encode_rel_path(rel)
-
-    def can_handle(self, rom_path: str) -> bool:
-        return _normalize_slashes(rom_path).split("/", 1)[0] == "Pokemon Mini"
-
-    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
-        rel = _normalize_slashes(rom_path)
-        if rel not in _load_source_override(self.OVERRIDE_FILE):
-            return None
-        return _item_torrent_url(self.ITEM)
 
 
 class DefaultURLGenerator(URLGenerator):

@@ -39,11 +39,11 @@ def test_snes_without_override_falls_back_to_dead_source():
 def test_snes_with_override_uses_replacement_source():
     with open(SNESURLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
         override = json.load(f)
-    rom_path, filename = next(iter(override.items()))
+    rom_path, entry = next(iter(override.items()))
 
     url = URLGeneratorFactory.generate_url(rom_path)
 
-    assert url == SNESURLGenerator.BASE_URL_REPLACEMENT + quote(filename, safe="/-_.")
+    assert url == entry["url"]
 
 
 def test_nes():
@@ -104,15 +104,10 @@ def test_sega_cd():
 def test_sega_with_override_uses_replacement_source_and_torrent():
     with open(SegaURLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
         override = json.load(f)
-    rom_path, filename = next(iter(override.items()))
-    gen = SegaURLGenerator()
-    expected = f"https://archive.org/download/{gen.ITEM}/{quote(gen.OUTER_7Z, safe='')}/{quote(filename, safe='')}"
+    rom_path, entry = next(iter(override.items()))
 
-    assert URLGeneratorFactory.generate_url(rom_path) == expected
-    assert (
-        URLGeneratorFactory.generate_torrent_url(rom_path)
-        == f"https://archive.org/download/{gen.ITEM}/{gen.ITEM}_archive.torrent"
-    )
+    assert URLGeneratorFactory.generate_url(rom_path) == entry["url"]
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) == entry["torrent"]
 
 
 def test_sega_without_override_has_no_torrent():
@@ -123,16 +118,11 @@ def test_sega_without_override_has_no_torrent():
 def test_n64_with_override_uses_replacement_source_and_torrent():
     with open(N64URLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
         override = json.load(f)
-    rom_path, filename = next(iter(override.items()))
-    gen = N64URLGenerator()
-    expected = f"https://archive.org/download/{gen.ITEM}/{quote(gen.OUTER_ZIP, safe='')}/{quote(filename, safe='')}"
+    rom_path, entry = next(iter(override.items()))
 
-    assert gen.can_handle(rom_path)
-    assert URLGeneratorFactory.generate_url(rom_path) == expected
-    assert (
-        URLGeneratorFactory.generate_torrent_url(rom_path)
-        == f"https://archive.org/download/{gen.ITEM}/{gen.ITEM}_archive.torrent"
-    )
+    assert N64URLGenerator().can_handle(rom_path)
+    assert URLGeneratorFactory.generate_url(rom_path) == entry["url"]
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) == entry["torrent"]
 
 
 def test_n64_without_override_falls_back_to_dead_source():
@@ -145,16 +135,11 @@ def test_n64_without_override_falls_back_to_dead_source():
 def test_pokemon_mini_with_override_uses_replacement_source_and_torrent():
     with open(PokemonMiniURLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
         override = json.load(f)
-    rom_path, filename = next(iter(override.items()))
-    gen = PokemonMiniURLGenerator()
-    expected = f"https://archive.org/download/{gen.ITEM}/{quote(gen.OUTER_ZIP, safe='')}/{quote(filename, safe='')}"
+    rom_path, entry = next(iter(override.items()))
 
-    assert gen.can_handle(rom_path)
-    assert URLGeneratorFactory.generate_url(rom_path) == expected
-    assert (
-        URLGeneratorFactory.generate_torrent_url(rom_path)
-        == f"https://archive.org/download/{gen.ITEM}/{gen.ITEM}_archive.torrent"
-    )
+    assert PokemonMiniURLGenerator().can_handle(rom_path)
+    assert URLGeneratorFactory.generate_url(rom_path) == entry["url"]
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) == entry["torrent"]
 
 
 def test_pokemon_mini_without_override_falls_back_to_dead_source():

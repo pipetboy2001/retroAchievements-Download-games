@@ -60,9 +60,10 @@ Don't write by hand above 2-3 entries — a small script that builds the dict an
 
 ## Step 4: URLGenerator (`src/factories/url_factory.py`)
 
-If the new root folder doesn't match any existing `can_handle()`, it falls through to `DefaultURLGenerator` (the old `retroachievements_collection_v5` collection) and the link will be broken. Add a new generator **before** `DefaultURLGenerator` in `URLGeneratorFactory._generators`. Two patterns depending on the source:
+If the new root folder doesn't match any existing `can_handle()`, it falls through to `DefaultURLGenerator` (the old `retroachievements_collection_v5` collection) and the link will be broken. Add a new generator **before** `DefaultURLGenerator` in `URLGeneratorFactory._generators`. Three patterns depending on the source:
 
-- **Item with loose files, same name as the `rom_path`** (e.g. `WiiURLGenerator`): `can_handle` checks the root folder, `generate_url` builds `BASE_URL + filename`.
+- **Replacing a dead/restricted source for a console that already has hashes in the dataset** (the common case — `v5`, SNES's old collection, etc. are `access-restricted-item`): don't hand-build URLs. Run `python scripts/sync_source.py --console "<Console>" --item <item1> [item2 ...]` (`SourceResync`) — it downloads each candidate, hashes it RA-style, and matches against hashes already in `Data/TamperMonkeyRetroachievements.json`, writing `Data/<label>_source_override.json` as `{rom_path: {"url": ..., "torrent": ...}}`. You can pass **several items in one run** (or run it again later with a different item) — it merges with whatever's already in the override file, it never drops a match a prior source already confirmed. Then add a generator subclassing `_OverrideBackedURLGenerator` with just `BASE_URL` (the old fallback) and `OVERRIDE_FILE`; `can_handle` defaults to comparing the root folder against `CONSOLE_ROOT`, override it for anything fancier (see `SNESURLGenerator`, `SegaURLGenerator`). No `generate_url`/`generate_torrent_url` to write — the base class resolves both straight from the override entry, regardless of which item or archive structure (flat file, nested zip, `.7z`) produced it.
+- **Item with loose files, same name as the `rom_path`, brand-new console with nothing in the dataset yet** (e.g. `WiiURLGenerator`): `can_handle` checks the root folder, `generate_url` builds `BASE_URL + filename`.
 - **A handful of specific games / item with an odd structure (nested zip, etc.)** (e.g. `DSiOctober2025URLGenerator`): a `rom_path -> real name` dict with exact matching. Doesn't contaminate existing generators or require new parsing logic.
 
 Add an `assert` to the smoke check (`if __name__ == "__main__":` at the end of the file) with at least one case from the new source, and run:
@@ -75,7 +76,9 @@ python -m src.core.rom_info
 
 ### Torrent mirror (optional)
 
-archive.org auto-generates a `<item>_archive.torrent` for most items, but several of the existing collections (`v5`, NES, PSP, PS1, Arcade) are `access-restricted-item` — blocked for everyone, logged in or not, torrent included. Check before assuming the new item has one:
+Using `sync_source.py`/`_OverrideBackedURLGenerator` (first pattern above)? Nothing to do — `SourceResync` already stores the item's torrent URL alongside each match in the override file.
+
+Writing a generator by hand (the other two patterns)? archive.org auto-generates a `<item>_archive.torrent` for most items, but several of the existing collections (`v5`, NES, PSP, PS1, Arcade) are `access-restricted-item` — blocked for everyone, logged in or not, torrent included. Check before assuming the new item has one:
 
 ```bash
 curl -s "https://archive.org/metadata/<item>" | python -c "
