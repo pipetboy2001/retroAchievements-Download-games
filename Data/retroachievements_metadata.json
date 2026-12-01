@@ -74165,6 +74165,60 @@
       "title": "~Homebrew~ Mazy Mini",
       "image_icon": "https://media.retroachievements.org/Images/107283.png",
       "achievements": 14
+    },
+    "35649": {
+      "id": 35649,
+      "title": "Comic-Sans",
+      "image_icon": "https://media.retroachievements.org/Images/145190.png",
+      "achievements": 6
+    },
+    "34167": {
+      "id": 34167,
+      "title": "Formula 1",
+      "image_icon": "https://media.retroachievements.org/Images/115105.png",
+      "achievements": 6
+    },
+    "34384": {
+      "id": 34384,
+      "title": "Pixel vs Zombies",
+      "image_icon": "https://media.retroachievements.org/Images/121450.png",
+      "achievements": 7
+    },
+    "33048": {
+      "id": 33048,
+      "title": "Untangle",
+      "image_icon": "https://media.retroachievements.org/Images/108676.png",
+      "achievements": 17
+    },
+    "24476": {
+      "id": 24476,
+      "title": "Break-It",
+      "image_icon": "https://media.retroachievements.org/Images/102851.png",
+      "achievements": 8
+    },
+    "22550": {
+      "id": 22550,
+      "title": "Fuzzy World Cup",
+      "image_icon": "https://media.retroachievements.org/Images/100250.png",
+      "achievements": 10
+    },
+    "21393": {
+      "id": 21393,
+      "title": "Ninja vs Knights",
+      "image_icon": "https://media.retroachievements.org/Images/100206.png",
+      "achievements": 10
+    },
+    "27644": {
+      "id": 27644,
+      "title": "Racer",
+      "image_icon": "https://media.retroachievements.org/Images/120971.png",
+      "achievements": 7
+    },
+    "21391": {
+      "id": 21391,
+      "title": "Strikeforce",
+      "image_icon": "https://media.retroachievements.org/Images/116559.png",
+      "achievements": 6
     }
   },
   "recognized_hashes": [
