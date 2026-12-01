@@ -441,6 +441,15 @@ class AmstradCPCURLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/amstradcpc_source_override.json"
 
 
+class MasterSystemURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/mastersystem_source_override.json
+    (item 'retroachievements-roms', carpeta 'sms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Master System"
+    OVERRIDE_FILE = "Data/mastersystem_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -481,6 +490,7 @@ class URLGeneratorFactory:
         NeoGeoPocketURLGenerator(),
         MSXURLGenerator(),
         AmstradCPCURLGenerator(),
+        MasterSystemURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -625,6 +635,10 @@ if __name__ == "__main__":  # pragma: no cover
 
     assert URLGeneratorFactory.generate_url("Amstrad CPC/Ikari Warriors/Ikari Warriors (UK) (1986) [a3].zip") == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/Ikari%20Warriors.dsk"
+    )
+
+    assert URLGeneratorFactory.generate_url("Master System/20 em 1/20-em-1 (B) [!].zip") == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/20%20em%201.sms"
     )
 
     print("url_factory smoke check: OK")
