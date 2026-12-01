@@ -1023,7 +1023,7 @@
     "261": {
       "id": 261,
       "title": "Speedy Gonzales: Los Gatos Bandidos",
-      "image_icon": "https://media.retroachievements.org/Images/046740.png",
+      "image_icon": "https://media.retroachievements.org/Images/173665.png",
       "achievements": 101
     },
     "262": {
@@ -13776,6 +13776,12 @@
       "image_icon": "https://media.retroachievements.org/Images/072132.png",
       "achievements": 27
     },
+    "4653": {
+      "id": 4653,
+      "title": "~Homebrew~ SplatooD",
+      "image_icon": "https://media.retroachievements.org/Images/122699.png",
+      "achievements": 16
+    },
     "4655": {
       "id": 4655,
       "title": "Dragon Quest V: Hand of the Heavenly Bride",
@@ -17445,7 +17451,7 @@
     "6545": {
       "id": 6545,
       "title": "Speedy Gonzales: Aztec Adventure",
-      "image_icon": "https://media.retroachievements.org/Images/048813.png",
+      "image_icon": "https://media.retroachievements.org/Images/173666.png",
       "achievements": 27
     },
     "6551": {
@@ -21239,6 +21245,12 @@
       "title": "Boulder Dash EX",
       "image_icon": "https://media.retroachievements.org/Images/073373.png",
       "achievements": 54
+    },
+    "9642": {
+      "id": 9642,
+      "title": "~Homebrew~ Super Tilt Bro.",
+      "image_icon": "https://media.retroachievements.org/Images/093955.png",
+      "achievements": 17
     },
     "9645": {
       "id": 9645,
@@ -49458,6 +49470,12 @@
       "image_icon": "https://media.retroachievements.org/Images/095938.png",
       "achievements": 36
     },
+    "29741": {
+      "id": 29741,
+      "title": "~Homebrew~ Famidash",
+      "image_icon": "https://media.retroachievements.org/Images/096199.png",
+      "achievements": 28
+    },
     "29751": {
       "id": 29751,
       "title": "~Hack~ Yu-Gi-Oh! GX Forbidden Memories",
@@ -71639,6 +71657,534 @@
       "title": "Zoo Fun",
       "image_icon": "https://media.retroachievements.org/Images/000001.png",
       "achievements": 0
+    },
+    "25398": {
+      "id": 25398,
+      "title": "~Homebrew~ 5-STAR",
+      "image_icon": "https://media.retroachievements.org/Images/080980.png",
+      "achievements": 12
+    },
+    "10408": {
+      "id": 10408,
+      "title": "Advanced Dungeons & Dragons: Dragons of Flame",
+      "image_icon": "https://media.retroachievements.org/Images/014078.png",
+      "achievements": 0
+    },
+    "18372": {
+      "id": 18372,
+      "title": "~Homebrew~ The Adventures of Panzer",
+      "image_icon": "https://media.retroachievements.org/Images/098541.png",
+      "achievements": 11
+    },
+    "22519": {
+      "id": 22519,
+      "title": "~Homebrew~ Anguna: Scourge of the Goblin King",
+      "image_icon": "https://media.retroachievements.org/Images/099404.png",
+      "achievements": 32
+    },
+    "7445": {
+      "id": 7445,
+      "title": "Bikkuriman World: Gekitou Sei Senshi",
+      "image_icon": "https://media.retroachievements.org/Images/038393.png",
+      "achievements": 0
+    },
+    "5003": {
+      "id": 5003,
+      "title": "Batsu and Terii: Makyou no Tetsujin Race",
+      "image_icon": "https://media.retroachievements.org/Images/049215.png",
+      "achievements": 27
+    },
+    "34505": {
+      "id": 34505,
+      "title": "Castlevania II: Simon's Quest [Subset - Full Game Damageless]",
+      "image_icon": "https://media.retroachievements.org/Images/129320.png",
+      "achievements": 10
+    },
+    "5014": {
+      "id": 5014,
+      "title": "Chester Field - Ankoku Shin e no Chousen",
+      "image_icon": "https://media.retroachievements.org/Images/014161.png",
+      "achievements": 0
+    },
+    "30909": {
+      "id": 30909,
+      "title": "~Homebrew~ ~Demo~ ChronoKnight",
+      "image_icon": "https://media.retroachievements.org/Images/102055.png",
+      "achievements": 6
+    },
+    "9916": {
+      "id": 9916,
+      "title": "Honoo no Toukyuuji: Dodge Danpei",
+      "image_icon": "https://media.retroachievements.org/Images/068360.png",
+      "achievements": 0
+    },
+    "5587": {
+      "id": 5587,
+      "title": "Daisenryaku",
+      "image_icon": "https://media.retroachievements.org/Images/039110.png",
+      "achievements": 0
+    },
+    "9477": {
+      "id": 9477,
+      "title": "Honoo no Toukyuuji: Dodge Danpei 2",
+      "image_icon": "https://media.retroachievements.org/Images/068359.png",
+      "achievements": 0
+    },
+    "5516": {
+      "id": 5516,
+      "title": "Deep Dungeon 4",
+      "image_icon": "https://media.retroachievements.org/Images/038252.png",
+      "achievements": 0
+    },
+    "5396": {
+      "id": 5396,
+      "title": "Deep Dungeon III: Yuushi heno Tabi",
+      "image_icon": "https://media.retroachievements.org/Images/038019.png",
+      "achievements": 0
+    },
+    "5818": {
+      "id": 5818,
+      "title": "Devilman",
+      "image_icon": "https://media.retroachievements.org/Images/067404.png",
+      "achievements": 0
+    },
+    "6186": {
+      "id": 6186,
+      "title": "Destiny of an Emperor 2 | Tenchi o Kurau II: Shokatsu Koumei Den",
+      "image_icon": "https://media.retroachievements.org/Images/020021.png",
+      "achievements": 0
+    },
+    "28976": {
+      "id": 28976,
+      "title": "~Homebrew~ Donsol",
+      "image_icon": "https://media.retroachievements.org/Images/123615.png",
+      "achievements": 6
+    },
+    "6599": {
+      "id": 6599,
+      "title": "Dragon Buster II: Yami no Fuuin",
+      "image_icon": "https://media.retroachievements.org/Images/017759.png",
+      "achievements": 0
+    },
+    "8991": {
+      "id": 8991,
+      "title": "Double Moon Densetsu",
+      "image_icon": "https://media.retroachievements.org/Images/071237.png",
+      "achievements": 38
+    },
+    "22575": {
+      "id": 22575,
+      "title": "~Homebrew~ Dungeons & DoomKnights",
+      "image_icon": "https://media.retroachievements.org/Images/081146.png",
+      "achievements": 31
+    },
+    "35592": {
+      "id": 35592,
+      "title": "Final Fantasy [Subset - Low Level Game]",
+      "image_icon": "https://media.retroachievements.org/Images/119736.png",
+      "achievements": 17
+    },
+    "15166": {
+      "id": 15166,
+      "title": "~Unlicensed~ Final Fantasy X1: Dark Chapter",
+      "image_icon": "https://media.retroachievements.org/Images/102155.png",
+      "achievements": 20
+    },
+    "15173": {
+      "id": 15173,
+      "title": "~Unlicensed~ Final Fantasy X3: Final Chapter",
+      "image_icon": "https://media.retroachievements.org/Images/102157.png",
+      "achievements": 15
+    },
+    "34510": {
+      "id": 34510,
+      "title": "~Homebrew~ Five Nights at Freddy's: NES",
+      "image_icon": "https://media.retroachievements.org/Images/118589.png",
+      "achievements": 12
+    },
+    "8157": {
+      "id": 8157,
+      "title": "Itadaki Street: Watashi no Omise ni Yottette",
+      "image_icon": "https://media.retroachievements.org/Images/158066.png",
+      "achievements": 27
+    },
+    "20450": {
+      "id": 20450,
+      "title": "Fuzzical Fighter",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "4997": {
+      "id": 4997,
+      "title": "Getsu Fuuma Den",
+      "image_icon": "https://media.retroachievements.org/Images/049194.png",
+      "achievements": 0
+    },
+    "7923": {
+      "id": 7923,
+      "title": "Dai Kaijuu Deburas",
+      "image_icon": "https://media.retroachievements.org/Images/079295.png",
+      "achievements": 41
+    },
+    "6937": {
+      "id": 6937,
+      "title": "Heracles no Eikou II: Titan no Metsubou",
+      "image_icon": "https://media.retroachievements.org/Images/095901.png",
+      "achievements": 32
+    },
+    "28990": {
+      "id": 28990,
+      "title": "~Homebrew~ Graveyard Dude",
+      "image_icon": "https://media.retroachievements.org/Images/103669.png",
+      "achievements": 34
+    },
+    "32821": {
+      "id": 32821,
+      "title": "~Homebrew~ Gunhawk",
+      "image_icon": "https://media.retroachievements.org/Images/106580.png",
+      "achievements": 27
+    },
+    "13453": {
+      "id": 13453,
+      "title": "~Unlicensed~ Huang Di: Zhuo Lu Zhi Zhan",
+      "image_icon": "https://media.retroachievements.org/Images/077563.png",
+      "achievements": 0
+    },
+    "22513": {
+      "id": 22513,
+      "title": "King of Kings",
+      "image_icon": "https://media.retroachievements.org/Images/067954.png",
+      "achievements": 0
+    },
+    "35912": {
+      "id": 35912,
+      "title": "The Legend of Zelda [Subset - Low%]",
+      "image_icon": "https://media.retroachievements.org/Images/119846.png",
+      "achievements": 18
+    },
+    "5536": {
+      "id": 5536,
+      "title": "Mad City",
+      "image_icon": "https://media.retroachievements.org/Images/120365.png",
+      "achievements": 66
+    },
+    "6908": {
+      "id": 6908,
+      "title": "Mappy Kids",
+      "image_icon": "https://media.retroachievements.org/Images/037380.png",
+      "achievements": 28
+    },
+    "29081": {
+      "id": 29081,
+      "title": "~Homebrew~ Mischief Castle",
+      "image_icon": "https://media.retroachievements.org/Images/093509.png",
+      "achievements": 37
+    },
+    "7012": {
+      "id": 7012,
+      "title": "Mottomo Abunai Deka",
+      "image_icon": "https://media.retroachievements.org/Images/104635.png",
+      "achievements": 14
+    },
+    "29746": {
+      "id": 29746,
+      "title": "Nakayoshi to Issho",
+      "image_icon": "https://media.retroachievements.org/Images/101189.png",
+      "achievements": 0
+    },
+    "8105": {
+      "id": 8105,
+      "title": "Niji no Silk Road",
+      "image_icon": "https://media.retroachievements.org/Images/038365.png",
+      "achievements": 81
+    },
+    "26983": {
+      "id": 26983,
+      "title": "~Homebrew~ OVER OBJ",
+      "image_icon": "https://media.retroachievements.org/Images/084959.png",
+      "achievements": 27
+    },
+    "5567": {
+      "id": 5567,
+      "title": "Kujaku Ou",
+      "image_icon": "https://media.retroachievements.org/Images/038730.png",
+      "achievements": 0
+    },
+    "5593": {
+      "id": 5593,
+      "title": "~Homebrew~ Pinky Xmas",
+      "image_icon": "https://media.retroachievements.org/Images/105347.png",
+      "achievements": 15
+    },
+    "17423": {
+      "id": 17423,
+      "title": "~Homebrew~ ~Demo~ Pizza Portals",
+      "image_icon": "https://media.retroachievements.org/Images/121545.png",
+      "achievements": 7
+    },
+    "14229": {
+      "id": 14229,
+      "title": "~Unlicensed~ Koudai Guaishou: Baijin | Zhenzhu | Zuanshi Ban",
+      "image_icon": "https://media.retroachievements.org/Images/112331.png",
+      "achievements": 0
+    },
+    "20471": {
+      "id": 20471,
+      "title": "Samsara Naga",
+      "image_icon": "https://media.retroachievements.org/Images/084863.png",
+      "achievements": 0
+    },
+    "8158": {
+      "id": 8158,
+      "title": "Shadow Brain",
+      "image_icon": "https://media.retroachievements.org/Images/106711.png",
+      "achievements": 30
+    },
+    "5650": {
+      "id": 5650,
+      "title": "Kaijuu Monogatari",
+      "image_icon": "https://media.retroachievements.org/Images/039152.png",
+      "achievements": 0
+    },
+    "5097": {
+      "id": 5097,
+      "title": "Spelunker II: Yuushahe no Chousen",
+      "image_icon": "https://media.retroachievements.org/Images/121767.png",
+      "achievements": 50
+    },
+    "22891": {
+      "id": 22891,
+      "title": "Silva Saga",
+      "image_icon": "https://media.retroachievements.org/Images/128422.png",
+      "achievements": 44
+    },
+    "6344": {
+      "id": 6344,
+      "title": "Dai-2-ji Super Robot Taisen",
+      "image_icon": "https://media.retroachievements.org/Images/056489.png",
+      "achievements": 0
+    },
+    "34489": {
+      "id": 34489,
+      "title": "Tetris (Nintendo) [Subset - Master]",
+      "image_icon": "https://media.retroachievements.org/Images/116887.png",
+      "achievements": 17
+    },
+    "9236": {
+      "id": 9236,
+      "title": "~Unlicensed~ Chik Bik Ji Jin: Saam Gwok Ji | Warriors of Fate",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "7635": {
+      "id": 7635,
+      "title": "Ushio to Tora: Shinen no Daiyou",
+      "image_icon": "https://media.retroachievements.org/Images/038320.png",
+      "achievements": 0
+    },
+    "3712": {
+      "id": 3712,
+      "title": "Valis: The Fantasm Soldier",
+      "image_icon": "https://media.retroachievements.org/Images/112897.png",
+      "achievements": 0
+    },
+    "5230": {
+      "id": 5230,
+      "title": "Wily & Light no Rockboard: That's Paradise",
+      "image_icon": "https://media.retroachievements.org/Images/038916.png",
+      "achievements": 0
+    },
+    "7348": {
+      "id": 7348,
+      "title": "Wit's",
+      "image_icon": "https://media.retroachievements.org/Images/070995.png",
+      "achievements": 0
+    },
+    "5256": {
+      "id": 5256,
+      "title": "~Homebrew~ Yun",
+      "image_icon": "https://media.retroachievements.org/Images/114604.png",
+      "achievements": 30
+    },
+    "1521": {
+      "id": 1521,
+      "title": "Advanced Dungeons & Dragons: DragonStrike",
+      "image_icon": "https://media.retroachievements.org/Images/111882.png",
+      "achievements": 35
+    },
+    "17809": {
+      "id": 17809,
+      "title": "~Homebrew~ Alfonzo's Arctic Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/079198.png",
+      "achievements": 61
+    },
+    "14920": {
+      "id": 14920,
+      "title": "~Homebrew~ Beer Slinger",
+      "image_icon": "https://media.retroachievements.org/Images/113028.png",
+      "achievements": 16
+    },
+    "4562": {
+      "id": 4562,
+      "title": "~Unlicensed~ Big Nose Freaks Out",
+      "image_icon": "https://media.retroachievements.org/Images/013371.png",
+      "achievements": 36
+    },
+    "4561": {
+      "id": 4561,
+      "title": "~Unlicensed~ Bible Buffet",
+      "image_icon": "https://media.retroachievements.org/Images/105875.png",
+      "achievements": 28
+    },
+    "1578": {
+      "id": 1578,
+      "title": "Bill & Ted's Excellent Video Game Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/124171.png",
+      "achievements": 39
+    },
+    "1599": {
+      "id": 1599,
+      "title": "Burai Fighter",
+      "image_icon": "https://media.retroachievements.org/Images/011737.png",
+      "achievements": 51
+    },
+    "1610": {
+      "id": 1610,
+      "title": "Castle of Dragon",
+      "image_icon": "https://media.retroachievements.org/Images/011782.png",
+      "achievements": 17
+    },
+    "1635": {
+      "id": 1635,
+      "title": "Crash 'n' the Boys: Street Challenge",
+      "image_icon": "https://media.retroachievements.org/Images/043985.png",
+      "achievements": 25
+    },
+    "1643": {
+      "id": 1643,
+      "title": "Days of Thunder",
+      "image_icon": "https://media.retroachievements.org/Images/109168.png",
+      "achievements": 28
+    },
+    "17677": {
+      "id": 17677,
+      "title": "~Homebrew~ Eskimo Bob",
+      "image_icon": "https://media.retroachievements.org/Images/079200.png",
+      "achievements": 48
+    },
+    "1681": {
+      "id": 1681,
+      "title": "Faria: A World of Mystery and Danger",
+      "image_icon": "https://media.retroachievements.org/Images/118860.png",
+      "achievements": 30
+    },
+    "1684": {
+      "id": 1684,
+      "title": "Ferrari Grand Prix Challenge",
+      "image_icon": "https://media.retroachievements.org/Images/115901.png",
+      "achievements": 55
+    },
+    "1874": {
+      "id": 1874,
+      "title": "Fox's Peter Pan & the Pirates: The Revenge of Captain Hook",
+      "image_icon": "https://media.retroachievements.org/Images/012164.png",
+      "achievements": 15
+    },
+    "1704": {
+      "id": 1704,
+      "title": "Gauntlet II",
+      "image_icon": "https://media.retroachievements.org/Images/109886.png",
+      "achievements": 23
+    },
+    "1712": {
+      "id": 1712,
+      "title": "Goal!",
+      "image_icon": "https://media.retroachievements.org/Images/164809.png",
+      "achievements": 27
+    },
+    "1740": {
+      "id": 1740,
+      "title": "Hudson Hawk",
+      "image_icon": "https://media.retroachievements.org/Images/113159.png",
+      "achievements": 7
+    },
+    "12727": {
+      "id": 12727,
+      "title": "~Unlicensed~ Koko Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/107303.png",
+      "achievements": 21
+    },
+    "1856": {
+      "id": 1856,
+      "title": "Ninja Crusaders",
+      "image_icon": "https://media.retroachievements.org/Images/104945.png",
+      "achievements": 42
+    },
+    "13417": {
+      "id": 13417,
+      "title": "~Homebrew~ Nebs 'n Debs",
+      "image_icon": "https://media.retroachievements.org/Images/034879.png",
+      "achievements": 24
+    },
+    "1866": {
+      "id": 1866,
+      "title": "Othello",
+      "image_icon": "https://media.retroachievements.org/Images/100706.png",
+      "achievements": 10
+    },
+    "14767": {
+      "id": 14767,
+      "title": "~Unlicensed~ Koudai Yaoguai: Leaf Green I",
+      "image_icon": "https://media.retroachievements.org/Images/111640.png",
+      "achievements": 40
+    },
+    "4841": {
+      "id": 4841,
+      "title": "R.B.I. Baseball",
+      "image_icon": "https://media.retroachievements.org/Images/080513.png",
+      "achievements": 44
+    },
+    "1892": {
+      "id": 1892,
+      "title": "Qix",
+      "image_icon": "https://media.retroachievements.org/Images/012508.png",
+      "achievements": 19
+    },
+    "1935": {
+      "id": 1935,
+      "title": "Sesame Street: ABC",
+      "image_icon": "https://media.retroachievements.org/Images/012975.png",
+      "achievements": 13
+    },
+    "1934": {
+      "id": 1934,
+      "title": "Sesame Street: 123",
+      "image_icon": "https://media.retroachievements.org/Images/122037.png",
+      "achievements": 14
+    },
+    "1950": {
+      "id": 1950,
+      "title": "The Simpsons: Bartman Meets Radioactive Man",
+      "image_icon": "https://media.retroachievements.org/Images/159063.png",
+      "achievements": 39
+    },
+    "2010": {
+      "id": 2010,
+      "title": "Target: Renegade",
+      "image_icon": "https://media.retroachievements.org/Images/121632.png",
+      "achievements": 18
+    },
+    "2072": {
+      "id": 2072,
+      "title": "Where in Time is Carmen Sandiego?",
+      "image_icon": "https://media.retroachievements.org/Images/012567.png",
+      "achievements": 15
+    },
+    "2092": {
+      "id": 2092,
+      "title": "Wurm: Journey to the Center of the Earth",
+      "image_icon": "https://media.retroachievements.org/Images/105851.png",
+      "achievements": 27
     }
   },
   "recognized_hashes": [
@@ -82566,6 +83112,7 @@
     "345C16070C78C2D4E6B81CF950F87A83",
     "345C4184261B15DDF7F600C4EE32C695",
     "345DDEDCD63412B9373DABB67C11FC05",
+    "345DE14F3AC50F12BBE76DF7BE31FB93",
     "345E980A4F6E659F9E7F97831D08C486",
     "34608C34F96166DB1AD3095B7D3BBE75",
     "34626887281E3BE3E5F75E3CCB792C55",
@@ -105758,6 +106305,7 @@
     "A38A482F2331DB7B086C1D875F3CEE80",
     "A38BAB3C11F5FC4BF9D07847961BEF97",
     "A38BDDE0D59DF2E4ED96FB514C236954",
+    "A38C57463950F430EE4B89D849D69A22",
     "A38EC46F6C9D59697AD38BB3E4D5872D",
     "A38F61ECAA22BFA39B5BDBC9217E8E39",
     "A39472CA84ADD98BCA03FDC0065BF840",
@@ -114814,7 +115362,6 @@
     "CE5122B6A49516B3714BAD82EB3BBD68",
     "CE521679F971E17C3B4EE43799886F22",
     "CE52B9E78A945840833FE2D808D2C47D",
-    "CE5528207BE198FB8CCB7DC23C6FD3F1",
     "CE55F087D1ED4AB12A5BAD411DAE1113",
     "CE57EDC0645572AF5244E3E24B586133",
     "CE5B7A985B89F19B5D4770182ED830B3",

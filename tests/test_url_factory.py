@@ -46,8 +46,18 @@ def test_snes_with_override_uses_replacement_source():
     assert url == entry["url"]
 
 
-def test_nes():
-    rom_path = "NES-Famicom/Super Mario Bros/Super Mario Bros. - 25th Anniversary (J-VC).zip"
+def test_nes_with_override_uses_replacement_source_and_torrent():
+    with open(NESURLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
+        override = json.load(f)
+    rom_path, entry = next(iter(override.items()))
+
+    assert NESURLGenerator().can_handle(rom_path)
+    assert URLGeneratorFactory.generate_url(rom_path) == entry["url"]
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) == entry["torrent"]
+
+
+def test_nes_without_override_falls_back_to_dead_source():
+    rom_path = "NES-Famicom/~Nonexistent Test Game~/~Nonexistent Test Game~ (U).zip"
     assert NESURLGenerator().can_handle(rom_path)
     url = URLGeneratorFactory.generate_url(rom_path)
     assert url == NESURLGenerator.BASE_URL + quote(rom_path, safe="/-_.")
