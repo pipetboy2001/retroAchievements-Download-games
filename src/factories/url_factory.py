@@ -816,4 +816,9 @@ if __name__ == "__main__":  # pragma: no cover
         "Virtual Boy/Galactic Pinball/Galactic Pinball (Japan, USA).zip"
     ).startswith("https://archive.org/download/")
 
+    assert URLGeneratorFactory.generate_url(
+        "Intellivision/Advanced Dungeons & Dragons - Cloudy Mountain/"
+        "Adventure (AD&D - Cloudy Mountain) (1982) (Mattel).zip"
+    ).startswith("https://archive.org/download/")
+
     print("url_factory smoke check: OK")
