@@ -376,6 +376,16 @@ class PokemonMiniURLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/pokemon_mini_source_override.json"
 
 
+class GameGearURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio -- todo Game Gear caia en BASE_URL (v5),
+    access-restricted-item. Fuente: ver Data/gamegear_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Game Gear"
+    OVERRIDE_FILE = "Data/gamegear_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -409,6 +419,7 @@ class URLGeneratorFactory:
         GameBoyAdvanceURLGenerator(),
         GameBoyColorURLGenerator(),
         GameBoyURLGenerator(),
+        GameGearURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -515,6 +526,11 @@ if __name__ == "__main__":  # pragma: no cover
     ) == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
         "3%20Choume%20no%20Tama%20Tama%20and%20Friends%20-%203%20Choume%20Obake%20Panic%21%21.gb"
+    )
+
+    assert (
+        URLGeneratorFactory.generate_url("Game Gear/5 in One FunPak/5 in One FunPak.gg")
+        == "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/5%20in%20One%20FunPak.gg"
     )
 
     print("url_factory smoke check: OK")
