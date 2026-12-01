@@ -74147,6 +74147,24 @@
       "title": "The Legend of Zelda 2: Link no Bouken",
       "image_icon": "https://media.retroachievements.org/Images/126705.png",
       "achievements": 53
+    },
+    "29755": {
+      "id": 29755,
+      "title": "~Homebrew~ Cross Shuriken",
+      "image_icon": "https://media.retroachievements.org/Images/096162.png",
+      "achievements": 10
+    },
+    "29756": {
+      "id": 29756,
+      "title": "~Homebrew~ Cross Stinger",
+      "image_icon": "https://media.retroachievements.org/Images/096163.png",
+      "achievements": 12
+    },
+    "31767": {
+      "id": 31767,
+      "title": "~Homebrew~ Mazy Mini",
+      "image_icon": "https://media.retroachievements.org/Images/107283.png",
+      "achievements": 14
     }
   },
   "recognized_hashes": [
