@@ -792,4 +792,8 @@ if __name__ == "__main__":  # pragma: no cover
         "Apple Town Story - Little Computer People (Japan) [T-En by BlackPaladin v1.0] [n].fds"
     ).startswith("https://archive.org/download/")
 
+    assert URLGeneratorFactory.generate_url("Watara Supervision/Alien/Alien (USA, Europe).zip").startswith(
+        "https://archive.org/download/"
+    )
+
     print("url_factory smoke check: OK")
