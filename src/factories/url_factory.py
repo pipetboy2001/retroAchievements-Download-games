@@ -459,6 +459,134 @@ class SG1000URLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/sg1000_source_override.json"
 
 
+class ArduboyURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/arduboy_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Arduboy"
+    OVERRIDE_FILE = "Data/arduboy_source_override.json"
+
+
+class FamicomDiskSystemURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio ni ningun juego en el dataset todavia --
+    todos los de este PR son nuevos. Fuente: ver
+    Data/famicom_disk_system_source_override.json (item Myrient de 31
+    consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Famicom Disk System"
+    OVERRIDE_FILE = "Data/famicom_disk_system_source_override.json"
+
+
+class WataraSupervisionURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver
+    Data/watara_supervision_source_override.json (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Watara Supervision"
+    OVERRIDE_FILE = "Data/watara_supervision_source_override.json"
+
+
+class Wasm4URLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/wasm4_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "WASM-4"
+    OVERRIDE_FILE = "Data/wasm4_source_override.json"
+
+
+class UzeboxURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/uzebox_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Uzebox"
+    OVERRIDE_FILE = "Data/uzebox_source_override.json"
+
+
+class ColecoVisionURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/colecovision_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "ColecoVision"
+    OVERRIDE_FILE = "Data/colecovision_source_override.json"
+
+
+class Atari7800URLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/atari7800_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Atari 7800"
+    OVERRIDE_FILE = "Data/atari7800_source_override.json"
+
+
+class AtariLynxURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/atarilynx_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Atari Lynx"
+    OVERRIDE_FILE = "Data/atarilynx_source_override.json"
+
+
+class VirtualBoyURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/virtualboy_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Virtual Boy"
+    OVERRIDE_FILE = "Data/virtualboy_source_override.json"
+
+
+class IntellivisionURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/intellivision_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Intellivision"
+    OVERRIDE_FILE = "Data/intellivision_source_override.json"
+
+
+class VectrexURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/vectrex_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Vectrex"
+    OVERRIDE_FILE = "Data/vectrex_source_override.json"
+
+
+class MegaDuckURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/megaduck_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Mega Duck"
+    OVERRIDE_FILE = "Data/megaduck_source_override.json"
+
+
+class WonderSwanURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/wonderswan_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "WonderSwan"
+    OVERRIDE_FILE = "Data/wonderswan_source_override.json"
+
+
+class AtariJaguarURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/atarijaguar_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Atari Jaguar"
+    OVERRIDE_FILE = "Data/atarijaguar_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -501,6 +629,20 @@ class URLGeneratorFactory:
         AmstradCPCURLGenerator(),
         MasterSystemURLGenerator(),
         SG1000URLGenerator(),
+        ArduboyURLGenerator(),
+        FamicomDiskSystemURLGenerator(),
+        WataraSupervisionURLGenerator(),
+        Wasm4URLGenerator(),
+        UzeboxURLGenerator(),
+        ColecoVisionURLGenerator(),
+        Atari7800URLGenerator(),
+        AtariLynxURLGenerator(),
+        VirtualBoyURLGenerator(),
+        IntellivisionURLGenerator(),
+        VectrexURLGenerator(),
+        MegaDuckURLGenerator(),
+        WonderSwanURLGenerator(),
+        AtariJaguarURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -568,7 +710,7 @@ if __name__ == "__main__":  # pragma: no cover
     )
     # Sin match en el override (ej. revision distinta) sigue cayendo en v5 (roto, sin empeorar nada).
     assert "retroachievements_collection_v5" in URLGeneratorFactory.generate_url(
-        "Pokemon Mini/~Homebrew~ Frank the Fruit Fly/Frank the Fruit Fly v.1.6.2.zip"
+        "Pokemon Mini/Pokemon Party mini/Pokemon Party Mini (Japan).zip"
     )
 
     assert URLGeneratorFactory.generate_url(
@@ -640,5 +782,9 @@ if __name__ == "__main__":  # pragma: no cover
     assert URLGeneratorFactory.generate_url(
         "SG-1000/007 James Bond/007 James Bond (Japan) (Othello Multivision).zip"
     ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("Arduboy/1944 - Return to Midway/Nineteen44.zip").startswith(
+        "https://archive.org/download/"
+    )
 
     print("url_factory smoke check: OK")

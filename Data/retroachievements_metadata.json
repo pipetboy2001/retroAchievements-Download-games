@@ -73793,6 +73793,138 @@
       "title": "Psychic World",
       "image_icon": "https://media.retroachievements.org/Images/115984.png",
       "achievements": 29
+    },
+    "32107": {
+      "id": 32107,
+      "title": "The King of Fighters: Battle de Paradise",
+      "image_icon": "https://media.retroachievements.org/Images/121640.png",
+      "achievements": 41
+    },
+    "14271": {
+      "id": 14271,
+      "title": "The Last Blade: Beyond the Destiny",
+      "image_icon": "https://media.retroachievements.org/Images/105531.png",
+      "achievements": 98
+    },
+    "23731": {
+      "id": 23731,
+      "title": "~Homebrew~ Another Day in Hell",
+      "image_icon": "https://media.retroachievements.org/Images/092532.png",
+      "achievements": 10
+    },
+    "33570": {
+      "id": 33570,
+      "title": "~Homebrew~ Double Symbol",
+      "image_icon": "https://media.retroachievements.org/Images/111481.png",
+      "achievements": 18
+    },
+    "22047": {
+      "id": 22047,
+      "title": "~Hack~ Mortal Kombat II: Arcade Edition",
+      "image_icon": "https://media.retroachievements.org/Images/109888.png",
+      "achievements": 40
+    },
+    "31958": {
+      "id": 31958,
+      "title": "~Hack~ GameTap, Cup Noodles, and Bitter Tears",
+      "image_icon": "https://media.retroachievements.org/Images/109605.png",
+      "achievements": 12
+    },
+    "16062": {
+      "id": 16062,
+      "title": "NBA Jam: Tournament Edition",
+      "image_icon": "https://media.retroachievements.org/Images/110104.png",
+      "achievements": 29
+    },
+    "16803": {
+      "id": 16803,
+      "title": "R.B.I. Baseball '95",
+      "image_icon": "https://media.retroachievements.org/Images/113403.png",
+      "achievements": 36
+    },
+    "10109": {
+      "id": 10109,
+      "title": "Stellar Assault",
+      "image_icon": "https://media.retroachievements.org/Images/109082.png",
+      "achievements": 28
+    },
+    "16807": {
+      "id": 16807,
+      "title": "Toughman Contest",
+      "image_icon": "https://media.retroachievements.org/Images/109743.png",
+      "achievements": 16
+    },
+    "16802": {
+      "id": 16802,
+      "title": "Primal Rage",
+      "image_icon": "https://media.retroachievements.org/Images/114007.png",
+      "achievements": 28
+    },
+    "37098": {
+      "id": 37098,
+      "title": "~Homebrew~ Mini Running Ant",
+      "image_icon": "https://media.retroachievements.org/Images/121286.png",
+      "achievements": 6
+    },
+    "28820": {
+      "id": 28820,
+      "title": "~Homebrew~ ~Demo~ Silver Falls: Monsters in North Island",
+      "image_icon": "https://media.retroachievements.org/Images/103570.png",
+      "achievements": 10
+    },
+    "29892": {
+      "id": 29892,
+      "title": "2048",
+      "image_icon": "https://media.retroachievements.org/Images/120045.png",
+      "achievements": 13
+    },
+    "29902": {
+      "id": 29902,
+      "title": "ARDUBULLETs",
+      "image_icon": "https://media.retroachievements.org/Images/121658.png",
+      "achievements": 7
+    },
+    "29908": {
+      "id": 29908,
+      "title": "ARtillery",
+      "image_icon": "https://media.retroachievements.org/Images/121248.png",
+      "achievements": 8
+    },
+    "29898": {
+      "id": 29898,
+      "title": "Ardu Turf Masters",
+      "image_icon": "https://media.retroachievements.org/Images/108603.png",
+      "achievements": 22
+    },
+    "29900": {
+      "id": 29900,
+      "title": "Arduboy Says",
+      "image_icon": "https://media.retroachievements.org/Images/106159.png",
+      "achievements": 6
+    },
+    "29924": {
+      "id": 29924,
+      "title": "Blocks",
+      "image_icon": "https://media.retroachievements.org/Images/099362.png",
+      "achievements": 10
+    },
+    "33095": {
+      "id": 33095,
+      "title": "Knight Move",
+      "image_icon": "https://media.retroachievements.org/Images/109284.png",
+      "achievements": 7
+    },
+    "23777": {
+      "id": 23777,
+      "title": "Kemono Patrol",
+      "image_icon": "https://media.retroachievements.org/Images/108861.png",
+      "achievements": 6
+    },
+    "35173": {
+      "id": 35173,
+      "title": "Quarto!",
+      "image_icon": "https://media.retroachievements.org/Images/119354.png",
+      "achievements": 11
     }
   },
   "recognized_hashes": [
