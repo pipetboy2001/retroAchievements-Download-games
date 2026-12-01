@@ -70007,6 +70007,30 @@
       "title": "International Cricket",
       "image_icon": "https://media.retroachievements.org/Images/013291.png",
       "achievements": 0
+    },
+    "24544": {
+      "id": 24544,
+      "title": "Home Mahjong",
+      "image_icon": "https://media.retroachievements.org/Images/103427.png",
+      "achievements": 0
+    },
+    "24560": {
+      "id": 24560,
+      "title": "Serizawa Hachidan no Tsumeshogi",
+      "image_icon": "https://media.retroachievements.org/Images/103426.png",
+      "achievements": 0
+    },
+    "24561": {
+      "id": 24561,
+      "title": "Shinnyushain Tooru-kun",
+      "image_icon": "https://media.retroachievements.org/Images/092749.png",
+      "achievements": 0
+    },
+    "24568": {
+      "id": 24568,
+      "title": "Zoom 909",
+      "image_icon": "https://media.retroachievements.org/Images/103424.png",
+      "achievements": 12
     }
   },
   "recognized_hashes": [

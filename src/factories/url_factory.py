@@ -450,6 +450,15 @@ class MasterSystemURLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/mastersystem_source_override.json"
 
 
+class SG1000URLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/sg1000_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "SG-1000"
+    OVERRIDE_FILE = "Data/sg1000_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -491,6 +500,7 @@ class URLGeneratorFactory:
         MSXURLGenerator(),
         AmstradCPCURLGenerator(),
         MasterSystemURLGenerator(),
+        SG1000URLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -640,5 +650,9 @@ if __name__ == "__main__":  # pragma: no cover
     assert URLGeneratorFactory.generate_url("Master System/20 em 1/20-em-1 (B) [!].zip") == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/20%20em%201.sms"
     )
+
+    assert URLGeneratorFactory.generate_url(
+        "SG-1000/007 James Bond/007 James Bond (Japan) (Othello Multivision).zip"
+    ) == ("https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/007%20James%20Bond.sg")
 
     print("url_factory smoke check: OK")
