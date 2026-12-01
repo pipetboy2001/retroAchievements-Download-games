@@ -3727,6 +3727,9 @@
       "BB9C2F667CED16A2E605B385C041C744": "SNES-Super Famicom/Jurassic Park/Jurassic Park (U) (V1.0) [!].zip",
       "D4F063F065BD06935DC3F75732DF9450": "SNES-Super Famicom/Jurassic Park/Jurassic Park (G).zip",
       "FA583B9D1A2DCC270A8FC91259B89C96": "SNES-Super Famicom/Jurassic Park/Jurassic Park (E).zip"
+    },
+    {
+      "FF42B93F32C7921A88EF46FDF79A8445": "SNES-Super Famicom/Jurassic Park/Jurassic Park.sfc"
     }
   ],
   "972": [
@@ -11777,6 +11780,9 @@
   "3795": [
     {
       "4C61D9D28AE33222AF9AC2BC8656E224": "SNES-Super Famicom/Super Morph/Super Morph (E) [T+Fre_Generation IX].zip"
+    },
+    {
+      "5AFBBA346D499FA38552C500478DF101": "SNES-Super Famicom/Super Morph/Super Morph.sfc"
     }
   ],
   "3797": [
@@ -46250,6 +46256,9 @@
   "3808": [
     {
       "8FD2D0B42286B001E3EA5E779426CCCF": "SNES-Super Famicom/Super Off Road/Super Off Road (Europe).zip"
+    },
+    {
+      "0C1CC5369A31C988858A087598BAB9C3": "SNES-Super Famicom/Super Off Road/Super Off Road.sfc"
     }
   ],
   "27683": [
@@ -47572,6 +47581,9 @@
   "38393": [
     {
       "72B6BEBE0CD522EF10AF08C0513E786C": "GameCube/Turok - Evolution (USA).rvz"
+    },
+    {
+      "33BC8127561110B2776ABC832CA1BC62": "SNES-Super Famicom/Ultraman/Ultraman.sfc"
     }
   ],
   "38394": [
@@ -58931,6 +58943,2325 @@
   "26953": [
     {
       "61C6F43629F218F75E9E78FF2E59BF55": "Genesis-Mega Drive/~Z~ Sega Sports 1/~Z~ Sega Sports 1.bin"
+    }
+  ],
+  "23025": [
+    {
+      "0B14BD63104AB1E7C59E18B1E18B2002": "SNES-Super Famicom/Battle Cars/Battle Cars.smc"
+    },
+    {
+      "0B14BD63104AB1E7C59E18B1E18B2002": "SNES-Super Famicom/Battle Cars/Battle Cars.sfc"
+    }
+  ],
+  "871": [
+    {
+      "0EF71B727646941DFA63B8E4C259038F": "SNES-Super Famicom/Dennis the Menace/Dennis the Menace.sfc"
+    }
+  ],
+  "946": [
+    {
+      "C98C3F1B998DFBE2FA17FBC7E69834C9": "SNES-Super Famicom/Imperium | Kidou Soukou Dion/Imperium  Kidou Soukou Dion.smc"
+    },
+    {
+      "C98C3F1B998DFBE2FA17FBC7E69834C9": "SNES-Super Famicom/Imperium | Kidou Soukou Dion/Imperium  Kidou Soukou Dion.sfc"
+    }
+  ],
+  "3246": [
+    {
+      "FFF6243187F907E58DC16F6DBBAD5D3A": "SNES-Super Famicom/Micro Machines 2 - Turbo Tournament/Micro Machines 2 Turbo Tournament.smc"
+    },
+    {
+      "FFF6243187F907E58DC16F6DBBAD5D3A": "SNES-Super Famicom/Micro Machines 2 - Turbo Tournament/Micro Machines 2 Turbo Tournament.sfc"
+    }
+  ],
+  "3371": [
+    {
+      "1C00CCF183AD8A02C1A3223D649B4099": "SNES-Super Famicom/Pinball Dreams/Pinball Dreams.smc"
+    },
+    {
+      "1C00CCF183AD8A02C1A3223D649B4099": "SNES-Super Famicom/Pinball Dreams/Pinball Dreams.sfc"
+    }
+  ],
+  "1098": [
+    {
+      "5A57AFCC8B3BDEF1F56CC24C152EB9FC": "SNES-Super Famicom/Pinball Fantasies/Pinball Fantasies.smc"
+    },
+    {
+      "5A57AFCC8B3BDEF1F56CC24C152EB9FC": "SNES-Super Famicom/Pinball Fantasies/Pinball Fantasies.sfc"
+    }
+  ],
+  "1095": [
+    {
+      "6261DB3E834E245F99FB2072FC97FDE7": "SNES-Super Famicom/Phalanx - The Enforce Fighter A-144/Phalanx The Enforce Fighter A-144.smc"
+    },
+    {
+      "6261DB3E834E245F99FB2072FC97FDE7": "SNES-Super Famicom/Phalanx - The Enforce Fighter A-144/Phalanx The Enforce Fighter A-144.sfc"
+    }
+  ],
+  "1079": [
+    {
+      "B0344723A1A2AF7FF4FE9D46E57D2180": "SNES-Super Famicom/Operation Logic Bomb - The Ultimate Search & Destroy/Operation Logic Bomb The Ultimate Search & Destroy.smc"
+    },
+    {
+      "B0344723A1A2AF7FF4FE9D46E57D2180": "SNES-Super Famicom/Operation Logic Bomb - The Ultimate Search & Destroy/Operation Logic Bomb The Ultimate Search & Destroy.sfc"
+    }
+  ],
+  "1108": [
+    {
+      "D23B8D046B0F29BEA0F838AE7D31559A": "SNES-Super Famicom/Power Piggs of the Dark Ages/Power Piggs of the Dark Ages.sfc"
+    }
+  ],
+  "1413": [
+    {
+      "CF24FA170286D8589397CADA04EC71AD": "SNES-Super Famicom/Popful Mail/Popful Mail.smc"
+    }
+  ],
+  "5871": [
+    {
+      "EF37E657E2BB1FBFF7C1C09A184028B5": "SNES-Super Famicom/Return of Double Dragon/Return of Double Dragon.smc"
+    }
+  ],
+  "1169": [
+    {
+      "5EC5F824457EDDEDCB4A6200ACFC7137": "SNES-Super Famicom/Space Ace/Space Ace.sfc"
+    }
+  ],
+  "1141": [
+    {
+      "05D483000FB14DBEA39B63A575E976FD": "SNES-Super Famicom/Romance of the Three Kingdoms III - Dragon of Destiny/Romance of the Three Kingdoms III Dragon of Destiny.sfc"
+    },
+    {
+      "813B0041900F2BB13D21DC5B582FAC8B": "SNES-Super Famicom/Romance of the Three Kingdoms III - Dragon of Destiny/Romance of the Three Kingdoms III Dragon of Destiny.sfc"
+    }
+  ],
+  "3425": [
+    {
+      "E1483EBA6B9ED6DB51A0A013A98F021B": "SNES-Super Famicom/Romancing SaGa 3/Romancing SaGa 3.sfc"
+    }
+  ],
+  "3561": [
+    {
+      "06940EF9BB2ED5340A37951831323468": "SNES-Super Famicom/Spriggan Powered/Spriggan Powered.sfc"
+    }
+  ],
+  "1196": [
+    {
+      "128B316A74CAF17FDC216B3AB46D4A9A": "SNES-Super Famicom/Stunt Race FX/Stunt Race FX.smc"
+    },
+    {
+      "128B316A74CAF17FDC216B3AB46D4A9A": "SNES-Super Famicom/Stunt Race FX/Stunt Race FX.sfc"
+    }
+  ],
+  "1111": [
+    {
+      "47F27BC77E03BC1CCBFAED4DD9C668B9": "SNES-Super Famicom/Primal Rage/Primal Rage.sfc"
+    }
+  ],
+  "1233": [
+    {
+      "975074B66B9A993648142E2BCD8A02CF": "SNES-Super Famicom/Super Smash T.V./Super Smash T.V..sfc"
+    }
+  ],
+  "1227": [
+    {
+      "B9321C3F5CF67A9867F842028B2A6C59": "SNES-Super Famicom/Super Putty/Super Putty.smc"
+    },
+    {
+      "B9321C3F5CF67A9867F842028B2A6C59": "SNES-Super Famicom/Super Putty/Super Putty.sfc"
+    }
+  ],
+  "1229": [
+    {
+      "CFCD1FF3DA5309E5021EFAA58012058D": "SNES-Super Famicom/Super R-Type/Super R-Type.sfc"
+    }
+  ],
+  "401": [
+    {
+      "744B9D1A382ADFABF0515D6D0E5DFED7": "SNES-Super Famicom/Super Star Wars/Super Star Wars.sfc"
+    }
+  ],
+  "236": [
+    {
+      "21F3E98DF4780EE1C667B84E57D88675": "SNES-Super Famicom/Super Metroid/Super Metroid.sfc"
+    }
+  ],
+  "1244": [
+    {
+      "84285A12FDA6A466DF3490A3726724A1": "SNES-Super Famicom/Super Valis IV/Super Valis IV.sfc"
+    }
+  ],
+  "9727": [
+    {
+      "24D31806DD79E6E2BE36EF27B51C8858": "SNES-Super Famicom/Super Turrican/Super Turrican.sfc"
+    }
+  ],
+  "34497": [
+    {
+      "7ECAF3E2E021C8A836041C85886F4594": "SNES-Super Famicom/Super Mario All-Stars [Subset - Super Mariothon]/Super Mario All-Stars [Subset - Super Mariothon].sfc"
+    }
+  ],
+  "3049": [
+    {
+      "0AB3C798B9AD173EE0F88473E1E1AE0B": "SNES-Super Famicom/The Incredible Crash Dummies/The Incredible Crash Dummies.smc"
+    },
+    {
+      "0AB3C798B9AD173EE0F88473E1E1AE0B": "SNES-Super Famicom/The Incredible Crash Dummies/The Incredible Crash Dummies.sfc"
+    }
+  ],
+  "1242": [
+    {
+      "635243459310D48BF42E27E5F692E236": "SNES-Super Famicom/Super Turrican 2/Super Turrican 2.sfc"
+    }
+  ],
+  "1292": [
+    {
+      "E97CE9C40D286A71BDAE7C6B7447EED2": "SNES-Super Famicom/Ultraman - Towards the Future/Ultraman Towards the Future.sfc"
+    }
+  ],
+  "3942": [
+    {
+      "194296F2AE4E496FD5D513E54FA43207": "SNES-Super Famicom/Ultraseven/Ultraseven.smc"
+    }
+  ],
+  "1298": [
+    {
+      "09FE7B4B78290B624FCC54EA79CF6034": "SNES-Super Famicom/Urban Strike/Urban Strike.sfc"
+    }
+  ],
+  "1301": [
+    {
+      "C4A6EB75ED7C81D92D298CA0FE591921": "SNES-Super Famicom/Vortex/Vortex.smc"
+    },
+    {
+      "C4A6EB75ED7C81D92D298CA0FE591921": "SNES-Super Famicom/Vortex/Vortex.sfc"
+    }
+  ],
+  "23668": [
+    {
+      "6FA817FA8BB28D12151F4CAD181E904D": "SNES-Super Famicom/Vs. Collection/Vs. Collection.sfc"
+    }
+  ],
+  "3964": [
+    {
+      "4790B8E21522275C00B98EEC38335DB1": "SNES-Super Famicom/Waterworld/Waterworld.sfc"
+    }
+  ],
+  "1311": [
+    {
+      "71213DA150AE5E01641DC4035565C6F2": "SNES-Super Famicom/WeaponLord/WeaponLord.sfc"
+    }
+  ],
+  "1344": [
+    {
+      "0C8D8FD7E695499B86D39CC75E166671": "SNES-Super Famicom/X-Men - Mutant Apocalypse/X-Men Mutant Apocalypse.sfc"
+    }
+  ],
+  "11621": [
+    {
+      "7E7AEFA26B1707E01565D372D1BA06D1": "SNES-Super Famicom/~Z~ A Cheated ROM [SNES]/~Z~ A Cheated ROM [SNES].smc"
+    }
+  ],
+  "4007": [
+    {
+      "7C1B4A78DCA0A2CD3ACD23B419213601": "SNES-Super Famicom/Yu Yu Hakusho/Yu Yu Hakusho.smc"
+    }
+  ],
+  "1350": [
+    {
+      "0B7A524E5470ECA3ED29B75E427A7CF4": "SNES-Super Famicom/Zoop/Zoop.sfc"
+    }
+  ],
+  "23673": [
+    {
+      "A441CA7C8065711FF48417C094B888DB": "SNES-Super Famicom/Wheel of Fortune/Wheel of Fortune.smc"
+    },
+    {
+      "A441CA7C8065711FF48417C094B888DB": "SNES-Super Famicom/Wheel of Fortune/Wheel of Fortune.sfc"
+    }
+  ],
+  "362": [
+    {
+      "ACAAB9B12349F4AA3C6669878DC35EF4": "SNES-Super Famicom/ABC Monday Night Football/ABC Monday Night Football.sfc"
+    }
+  ],
+  "2631": [
+    {
+      "445B931E1D09A24CDD467720A641B8E7": "SNES-Super Famicom/Acrobat Mission/Acrobat Mission.sfc"
+    }
+  ],
+  "828": [
+    {
+      "E4E77B581700A6CD58E711EE02B1A61F": "SNES-Super Famicom/Aaahh!!! Real Monsters/Aaahh!!! Real Monsters.sfc"
+    }
+  ],
+  "363": [
+    {
+      "4623FC6ECF936F67C21E2D4BCADABF80": "SNES-Super Famicom/ACME Animation Factory/ACME Animation Factory.sfc"
+    }
+  ],
+  "1345": [
+    {
+      "4E974BB549016F59A807B7D11240FB37": "SNES-Super Famicom/Adventures of Yogi Bear/Adventures of Yogi Bear.sfc"
+    }
+  ],
+  "2629": [
+    {
+      "3C99D35A13B77AFDC007E9FF37AFED26": "SNES-Super Famicom/Accele Brid/Accele Brid.smc"
+    }
+  ],
+  "361": [
+    {
+      "BA031908E769425E737CE35700F818F5": "SNES-Super Famicom/A.S.P. - Air Strike Patrol/A.S.P. Air Strike Patrol.sfc"
+    }
+  ],
+  "377": [
+    {
+      "B8FA02456B70F529AFA265B2BA3D189F": "SNES-Super Famicom/Air Cavalry/Air Cavalry.sfc"
+    }
+  ],
+  "378": [
+    {
+      "48B9B7110373B958128B41DAEEBF45FB": "SNES-Super Famicom/Al Unser Jr.'s Road to the Top/Al Unser Jr.'s Road to the Top.sfc"
+    }
+  ],
+  "2625": [
+    {
+      "AE86C56153EFEDF65427467BA3C00461": "SNES-Super Famicom/3x3 Eyes - Juuma Houkan/3x3 Eyes Juuma Houkan.sfc"
+    }
+  ],
+  "384": [
+    {
+      "9EBDFA25AA896E5E3D3AEC1DD8D9DB07": "SNES-Super Famicom/Andre Agassi Tennis/Andre Agassi Tennis.sfc"
+    }
+  ],
+  "2651": [
+    {
+      "FB6227CD750C6FC4BEADE6DB8A55E3B8": "SNES-Super Famicom/Arabian Nights - Desert Spirit King/Arabian Nights Desert Spirit King.smc"
+    }
+  ],
+  "2644": [
+    {
+      "9D33C8299FC374F87A328626B706D1B1": "SNES-Super Famicom/Ancient Magic - Bazoo! Mahou Sekai/Ancient Magic Bazoo! Mahou Sekai.sfc"
+    }
+  ],
+  "389": [
+    {
+      "9F3043950A98A620CE522388E60BEA33": "SNES-Super Famicom/Archer Maclean's Super Dropzone/Archer MacLeans Super Dropzone.sfc"
+    }
+  ],
+  "410": [
+    {
+      "4691D08167F92779948F067D4B4A612F": "SNES-Super Famicom/B.O.B./B.O.B..sfc"
+    }
+  ],
+  "411": [
+    {
+      "B61EFD28676EA1F9CA650888753DF2DC": "SNES-Super Famicom/Ballz 3D/Ballz 3D.sfc"
+    }
+  ],
+  "375": [
+    {
+      "B51BBAA7644DD8B432A66D11352E9C68": "SNES-Super Famicom/Aerobiz/Aerobiz.sfc"
+    }
+  ],
+  "416": [
+    {
+      "74BBB1AA480A01F53E7B8764D0750E23": "SNES-Super Famicom/Bass Masters Classic/Bass Masters Classic.sfc"
+    }
+  ],
+  "2665": [
+    {
+      "0000684516676E1B97C614D10AF5A5DC": "SNES-Super Famicom/Ball Bullet Gun/Ball Bullet Gun.smc"
+    }
+  ],
+  "23024": [
+    {
+      "AFCBFAE9EADC31880B3216AC1519C7AF": "SNES-Super Famicom/Battle Blaze/Battle Blaze.sfc"
+    }
+  ],
+  "415": [
+    {
+      "7200B3E05B334201B33E174F487FF021": "SNES-Super Famicom/Bass Masters Classic - Pro Edition/Bass Masters Classic Pro Edition.sfc"
+    }
+  ],
+  "23023": [
+    {
+      "C153B93D685C7F9AFABCDE953B97B211": "SNES-Super Famicom/Barkley Shut Up and Jam!/Barkley Shut Up and Jam!  Barkley's Power Dunk.sfc"
+    }
+  ],
+  "417": [
+    {
+      "043CF610D2CF595329499A0FBB5CB459": "SNES-Super Famicom/Bassin's Black Bass/Bassin's Black Bass.sfc"
+    }
+  ],
+  "23029": [
+    {
+      "28EAB2C90F15F362F3840BC62E21ABCF": "SNES-Super Famicom/Battle Grand Prix/Battle Grand Prix.sfc"
+    }
+  ],
+  "426": [
+    {
+      "509AB1888290B42DDE397C02E4371576": "SNES-Super Famicom/Beauty and the Beast/Beauty and the Beast.sfc"
+    }
+  ],
+  "2938": [
+    {
+      "24879E6FB99D030FED75303234EBD958": "SNES-Super Famicom/Bill Laimbeer's Combat Basketball/Bill Laimbeer's Combat Basketball.sfc"
+    }
+  ],
+  "431": [
+    {
+      "DA63BB63008DFE25C3E387C25D217D36": "SNES-Super Famicom/Big Sky Trooper/Big Sky Trooper.sfc"
+    }
+  ],
+  "2710": [
+    {
+      "3E1AFA72971094777D9733289C9043B6": "SNES-Super Famicom/Best of the Best - Championship Karate/Best of the Best Championship Karate.sfc"
+    }
+  ],
+  "23040": [
+    {
+      "8EE34EA0392D7F637FE96D82E034270D": "SNES-Super Famicom/Bill Walsh College Football/Bill Walsh College Football.sfc"
+    }
+  ],
+  "437": [
+    {
+      "0FC1DD2C3AC2EC5BAED77B3A32590BA4": "SNES-Super Famicom/BlaZeon - The Bio-Cyborg Challenge/BlaZeon The Bio-Cyborg Challenge.sfc"
+    }
+  ],
+  "442": [
+    {
+      "26B891C2DE994ABD162A1DAF1077AB64": "SNES-Super Famicom/Boxing Legends of the Ring/Boxing Legends of the Ring.sfc"
+    }
+  ],
+  "445": [
+    {
+      "9B7F6ADC98D6B1A28C2560025AF484AF": "SNES-Super Famicom/Bram Stoker's Dracula/Bram Stoker's Dracula.sfc"
+    }
+  ],
+  "448": [
+    {
+      "269025C5EB1C97F7EFFC613762EE06CF": "SNES-Super Famicom/BreakThru!/BreakThru!.sfc"
+    }
+  ],
+  "23052": [
+    {
+      "0D280A8B8AB999CCF3DDC7296C021AB7": "SNES-Super Famicom/Brett Hull Hockey 95/Brett Hull Hockey 95.sfc"
+    }
+  ],
+  "16354": [
+    {
+      "41888F7CF544899C51D2EC5CCFDF95D7": "SNES-Super Famicom/Bronkie the Bronchiasaurus/Bronkie the Bronchiasaurus.sfc"
+    }
+  ],
+  "23048": [
+    {
+      "0C9D8FC9797328211B1E3A189E152168": "SNES-Super Famicom/Brunswick World Tournament of Champions/Brunswick World Tournament of Champions.sfc"
+    }
+  ],
+  "458": [
+    {
+      "8C78204DDBC95CABA8AA7AD0E81EB654": "SNES-Super Famicom/Bugs Bunny - Rabbit Rampage/Bugs Bunny Rabbit Rampage.sfc"
+    }
+  ],
+  "456": [
+    {
+      "CF5C2CA9AF502A0F12CF9504FB0E748A": "SNES-Super Famicom/Bubsy II/Bubsy II.sfc"
+    }
+  ],
+  "23060": [
+    {
+      "97EC6EF25F923FAD4CF4239573057D98": "SNES-Super Famicom/Capcom's MVP Football/Capcom's MVP Football.sfc"
+    }
+  ],
+  "23051": [
+    {
+      "FBC71D587C4926DD85077848B46F3048": "SNES-Super Famicom/Brett Hull Hockey/Brett Hull Hockey.sfc"
+    }
+  ],
+  "23061": [
+    {
+      "FDAE2214E02F47E0885DB8F2A271E128": "SNES-Super Famicom/Caravan Shooting Collection/Caravan Shooting Collection.sfc"
+    }
+  ],
+  "23057": [
+    {
+      "5FC687949FCE8125A54986D531D417BF": "SNES-Super Famicom/Cal Ripken Jr. Baseball/Cal Ripken Jr. Baseball.sfc"
+    }
+  ],
+  "845": [
+    {
+      "A3181E27CF6644EF8B67E4316255936C": "SNES-Super Famicom/Captain America and the Avengers/Captain America and the Avengers.sfc"
+    }
+  ],
+  "23058": [
+    {
+      "7F3AEAC5B1EA378AF790DC1379861A53": "SNES-Super Famicom/California Games II/California Games II.sfc"
+    }
+  ],
+  "848": [
+    {
+      "01D9FC846D4D979435AD71D062A5C658": "SNES-Super Famicom/Casper/Casper.sfc"
+    }
+  ],
+  "23065": [
+    {
+      "E268853CE1A8F8921FD3A3382668DAAD": "SNES-Super Famicom/Championship Soccer '94 | Sensible Soccer - European Champions/Championship Soccer '94  Sensible Soccer European Champions.sfc"
+    }
+  ],
+  "23062": [
+    {
+      "98EA675EC5FA346B6D1B2D80F7EDD429": "SNES-Super Famicom/Carrier Aces/Carrier Aces.sfc"
+    }
+  ],
+  "23063": [
+    {
+      "6C28BAC6C9D6D554782940F8D95B2391": "SNES-Super Famicom/Champions - World Class Soccer/Champions World Class Soccer.sfc"
+    }
+  ],
+  "23053": [
+    {
+      "100401F2BBF5C725FEB69BD3C19EA476": "SNES-Super Famicom/Brutal - Paws of Fury/Brutal Paws of Fury.sfc"
+    }
+  ],
+  "23059": [
+    {
+      "1C2AFDE14F4DD08CE2F4832BB5052E81": "SNES-Super Famicom/Cannondale Cup/Cannondale Cup.sfc"
+    }
+  ],
+  "23064": [
+    {
+      "40600EDCA42CE6B319A619E9F70DAF8E": "SNES-Super Famicom/Championship Pool/Championship Pool.sfc"
+    }
+  ],
+  "858": [
+    {
+      "40B89FA020786F323AB5A36DDE4686EB": "SNES-Super Famicom/Claymates/Claymates.sfc"
+    }
+  ],
+  "855": [
+    {
+      "E6F8389A1B055406D69812D4E901178B": "SNES-Super Famicom/Chester Cheetah - Wild Wild Quest/Chester Cheetah Wild Wild Quest.sfc"
+    }
+  ],
+  "859": [
+    {
+      "48001F4C765DA0965CEA9D9AB4D59A35": "SNES-Super Famicom/Cliffhanger/Cliffhanger.sfc"
+    }
+  ],
+  "3839": [
+    {
+      "17AD9DD1179D8C05BE1803FE70605A75": "SNES-Super Famicom/College Football USA 97 - The Road to New Orleans/College Football USA 97 The Road to New Orleans.sfc"
+    }
+  ],
+  "23071": [
+    {
+      "2D854D5E4CF1E6277C12A0DEF1CA49C3": "SNES-Super Famicom/College Slam/College Slam.sfc"
+    }
+  ],
+  "2729": [
+    {
+      "9C891382822403F241FA6A95AFB3C6B7": "SNES-Super Famicom/Chou Mahou Tairiku WOZZ/Chou Mahou Tairiku WOZZ.sfc"
+    }
+  ],
+  "2750": [
+    {
+      "FA15A9DB5350F2356D8A9F62501B4318": "SNES-Super Famicom/Cyber Knight II/Cyber Knight II.smc"
+    }
+  ],
+  "7645": [
+    {
+      "0BFEC6B10C50B44BA80B5420D24CC75F": "SNES-Super Famicom/Cyber Spin/Cyber Spin.sfc"
+    }
+  ],
+  "4530": [
+    {
+      "A6637CCB145E42BBCE94FBCE3A1BB5E7": "SNES-Super Famicom/Clay Fighter - Tournament Edition/Clay Fighter Tournament Edition.sfc"
+    }
+  ],
+  "873": [
+    {
+      "5837085DC684E7790D835B548C3E90B2": "SNES-Super Famicom/D-Force/D-Force.sfc"
+    }
+  ],
+  "2749": [
+    {
+      "4DB4F8EDB9E66AF471D1AF2E1D3DB1C2": "SNES-Super Famicom/Cyber Knight/Cyber Knight.smc"
+    }
+  ],
+  "23084": [
+    {
+      "8EFB09A5A3E58DA063572821F3FF9219": "SNES-Super Famicom/David Crane's Amazing Tennis/David Crane's Amazing Tennis.sfc"
+    }
+  ],
+  "2768": [
+    {
+      "381C7C7A339F647D193486E6FE7C84A7": "SNES-Super Famicom/Dark Law - Meaning of Death/Dark Law Meaning of Death.smc"
+    }
+  ],
+  "866": [
+    {
+      "669F9147AB96A16F07E93CA9F18EF779": "SNES-Super Famicom/Cutthroat Island/Cutthroat Island.sfc"
+    }
+  ],
+  "2607": [
+    {
+      "1095474903C14921A17EDB56A2D58870": "SNES-Super Famicom/Dark Half/Dark Half.sfc"
+    }
+  ],
+  "876": [
+    {
+      "A67235F2E7CDF0F7D8AAA15AA74B0353": "SNES-Super Famicom/Dirt Trax FX/Dirt Trax FX.sfc"
+    }
+  ],
+  "2910": [
+    {
+      "4CCA376F58DCA81AE9CC977844276E5B": "SNES-Super Famicom/Dirt Racer/Dirt Racer.sfc"
+    }
+  ],
+  "2754": [
+    {
+      "BD16589D0737460E26AF9EA2425410FC": "SNES-Super Famicom/Dai-3-Ji Super Robot Taisen/Dai-3-Ji Super Robot Taisen.sfc"
+    }
+  ],
+  "874": [
+    {
+      "103A6AC107C8B9E5251E7E7DAFF3A568": "SNES-Super Famicom/Dig and Spike Volleyball/Dig and Spike Volleyball.sfc"
+    }
+  ],
+  "3204": [
+    {
+      "EEF0F5D6606B40819A5623DF2CA4955A": "SNES-Super Famicom/Dino Dini's Soccer/Dino Dini's Soccer.sfc"
+    }
+  ],
+  "879": [
+    {
+      "49C1FBB62CD882128FBB13C9FE11AC4C": "SNES-Super Famicom/Doomsday Warrior/Doomsday Warrior.sfc"
+    }
+  ],
+  "872": [
+    {
+      "73D7D5B5088B67DE482CFCEA40640D40": "SNES-Super Famicom/Desert Strike - Return to the Gulf/Desert Strike Return to the Gulf.sfc"
+    }
+  ],
+  "880": [
+    {
+      "306FE638317AEE4843FDC8EDE55F1C6F": "SNES-Super Famicom/Double Dragon V - The Shadow Falls/Double Dragon V The Shadow Falls.sfc"
+    }
+  ],
+  "2811": [
+    {
+      "FCD74483C21F2C9659790246207A3912": "SNES-Super Famicom/Dragon Ball Z - Super Gokuden Totsugeki Hen/Dragon Ball Z Super Gokuden Totsugeki Hen.sfc"
+    }
+  ],
+  "883": [
+    {
+      "DBBF6EA2E52C988A1D519029AE4E731C": "SNES-Super Famicom/Drakkhen/Drakkhen.sfc"
+    }
+  ],
+  "884": [
+    {
+      "A33CD61E05671DF8529FBFA70DA007D1": "SNES-Super Famicom/Dream TV/Dream TV.sfc"
+    }
+  ],
+  "882": [
+    {
+      "872A1839A3A2AB9B0D2BCE272FEBA1B7": "SNES-Super Famicom/Dragon's Lair/Dragon's Lair.sfc"
+    }
+  ],
+  "14333": [
+    {
+      "3D1B171D7486438AF2D9EC3D98B155CD": "SNES-Super Famicom/Dungeon Master/Dungeon Master.sfc"
+    }
+  ],
+  "890": [
+    {
+      "93051005958B352DD3EBD2D0545DF15E": "SNES-Super Famicom/Eek! The Cat/Eek! The Cat.sfc"
+    }
+  ],
+  "2836": [
+    {
+      "6E6CF69DAEC7CFA9D6C207209762ED0D": "SNES-Super Famicom/Eien no Filena/Eien no Filena.sfc"
+    }
+  ],
+  "891": [
+    {
+      "4DB096B5D157E41B5D26ACB6E6CF8420": "SNES-Super Famicom/Elite Soccer/Elite Soccer.sfc"
+    }
+  ],
+  "23112": [
+    {
+      "2B4A58D50238A768FAB4AD0AB32DBEB7": "SNES-Super Famicom/ESPN Baseball Tonight/ESPN Baseball Tonight.sfc"
+    }
+  ],
+  "23111": [
+    {
+      "F888DE27AF3B9240BEF6CC61CC58AD5C": "SNES-Super Famicom/Emmitt Smith Football/Emmitt Smith Football.sfc"
+    }
+  ],
+  "2852": [
+    {
+      "FDD79A12745F3AC260E54C5E5FE98803": "SNES-Super Famicom/Extra Innings/Extra Innings.sfc"
+    }
+  ],
+  "23113": [
+    {
+      "76D7ADE004F309504B2229118C7CF93C": "SNES-Super Famicom/ESPN National Hockey Night/ESPN National Hockey Night.sfc"
+    }
+  ],
+  "23121": [
+    {
+      "FC0634FB4B58AD5FAE19D6096463E8BE": "SNES-Super Famicom/F1 ROC - Race of Champions/F1 ROC Race of Champions.sfc"
+    }
+  ],
+  "901": [
+    {
+      "F67294AFFB35C2CF8ACAB2E7CDD5CAA3": "SNES-Super Famicom/Faceball 2000/Faceball 2000.sfc"
+    }
+  ],
+  "17430": [
+    {
+      "346C07631B7F2A25B2EC0382ED6E893D": "SNES-Super Famicom/Family Dog/Family Dog.sfc"
+    }
+  ],
+  "2861": [
+    {
+      "8B3448CCE7440268D34FA7B4C46C5966": "SNES-Super Famicom/FIFA 96/FIFA 96.sfc"
+    }
+  ],
+  "2864": [
+    {
+      "CE7F04C5CABBE883AC73D90136202C57": "SNES-Super Famicom/Famicom Detective Club - Part II - Ushiro ni Tatsu Shoujo/Famicom Detective Club - Part II Ushiro ni Tatsu Shoujo.sfc"
+    }
+  ],
+  "23122": [
+    {
+      "000BA16A5A4C08992EC93D0309D8ED6C": "SNES-Super Famicom/F1-ROC II - Race of Champions/F1-ROC II Race of Champions.sfc"
+    }
+  ],
+  "2860": [
+    {
+      "557350B84FF00818FC87A962BBA3F6EC": "SNES-Super Famicom/F1 World Championship Edition/F1 World Championship Edition.sfc"
+    }
+  ],
+  "23114": [
+    {
+      "7D7CD870DB97CF154FD97CD7CEDF3FAE": "SNES-Super Famicom/ESPN Speedworld/ESPN Speedworld.sfc"
+    }
+  ],
+  "907": [
+    {
+      "AD986D7BCF92DE548441E03FC60B4EE7": "SNES-Super Famicom/FIFA International Soccer/FIFA International Soccer.sfc"
+    }
+  ],
+  "23115": [
+    {
+      "992FF77902DD3EAFA0F9AE0707AD31CC": "SNES-Super Famicom/ESPN Sunday Night NFL/ESPN Sunday Night NFL.sfc"
+    }
+  ],
+  "2857": [
+    {
+      "FDDB22FBC54D3CB56E26715E91E81358": "SNES-Super Famicom/Flying Hero - Bugyuru's Adventure/Flying Hero Bugyuru's Adventure.smc"
+    }
+  ],
+  "23132": [
+    {
+      "C16CD8A812807A036E02623E8A2351C9": "SNES-Super Famicom/Football Fury/Football Fury.sfc"
+    }
+  ],
+  "23133": [
+    {
+      "15F2659730163920BCF6290FD7CA6128": "SNES-Super Famicom/Foreman for Real/Foreman for Real.sfc"
+    }
+  ],
+  "2871": [
+    {
+      "CA3D4C3E4C3D4716B82B3B91AEFD16B0": "SNES-Super Famicom/FIFA 98 - Road to World Cup/FIFA 98 Road to World Cup.sfc"
+    }
+  ],
+  "920": [
+    {
+      "1708F6DAD3795C560B989972E725BC0E": "SNES-Super Famicom/Fun 'n Games/Fun 'n Games.sfc"
+    }
+  ],
+  "2916": [
+    {
+      "62D8C5570EE19F996B7656B7084DAD81": "SNES-Super Famicom/Galaxy Wars/Galaxy Wars.sfc"
+    }
+  ],
+  "19156": [
+    {
+      "0EFF399B3E236585C9D962E2AB8433CE": "SNES-Super Famicom/Frantic Flea/Frantic Flea.sfc"
+    }
+  ],
+  "921": [
+    {
+      "CDB89D0358E2008402BC3767BAD96120": "SNES-Super Famicom/Gemfire/Gemfire.sfc"
+    }
+  ],
+  "919": [
+    {
+      "FF9755523906F939ADB67777552B67C9": "SNES-Super Famicom/Full Throttle Racing/Full Throttle Racing.sfc"
+    }
+  ],
+  "925": [
+    {
+      "95088BAF98FE3E9E50730DCF48DB1B60": "SNES-Super Famicom/Goal!/Goal!.sfc"
+    }
+  ],
+  "20005": [
+    {
+      "757036FAF4F3403A88C7AC1191AD5E47": "SNES-Super Famicom/GP-1/GP-1.sfc"
+    }
+  ],
+  "931": [
+    {
+      "E64A9A001FC38A9FEF507734D2E1AAEF": "SNES-Super Famicom/Hal's Hole in One Golf/Hal's Hole in One Golf.sfc"
+    }
+  ],
+  "922": [
+    {
+      "DF368F8933DEC39C701908F10480EDDC": "SNES-Super Famicom/Genghis Khan II - Clan of the Grey Wolf/Genghis Khan II Clan of the Grey Wolf.sfc"
+    }
+  ],
+  "933": [
+    {
+      "C8EC889CC6BE02AAFE8CC15DBF3E84B3": "SNES-Super Famicom/Harley's Humongous Adventure/Harley's Humongous Adventure.sfc"
+    }
+  ],
+  "2972": [
+    {
+      "8A0E00D2AC4F6AE8CC4DD17F46620304": "SNES-Super Famicom/HammerLock Wrestling/HammerLock Wrestling.sfc"
+    }
+  ],
+  "18522": [
+    {
+      "CC944F5990BEFE42400C2AB52FC6E1C7": "SNES-Super Famicom/HardBall III/HardBall III.sfc"
+    }
+  ],
+  "23179": [
+    {
+      "3595C2E9736C100E263B699ADA348B68": "SNES-Super Famicom/Head-On Soccer | Fever Pitch Soccer/Head-On Soccer  Fever Pitch Soccer.sfc"
+    }
+  ],
+  "23180": [
+    {
+      "258281E69023DFD4F76221C991BF9278": "SNES-Super Famicom/Hebereke no Popoon/Hebereke no Popoon.sfc"
+    }
+  ],
+  "23181": [
+    {
+      "DD4524635BE8AB4E73D74179DA5B8416": "SNES-Super Famicom/Hebereke's Popoitto/Hebereke's Popoitto.sfc"
+    }
+  ],
+  "936": [
+    {
+      "7B4088151DF3FA7523010B385A757D49": "SNES-Super Famicom/Hit the Ice - VHL - The Official Video Hockey League/Hit the Ice VHL - The Official Video Hockey League.sfc"
+    }
+  ],
+  "23135": [
+    {
+      "98E4921FADEAE7936190E974B92DAC87": "SNES-Super Famicom/Frank Thomas Big Hurt Baseball/Frank Thomas Big Hurt Baseball.sfc"
+    }
+  ],
+  "3003": [
+    {
+      "818CB737675B0636F17B639DDD9C3740": "SNES-Super Famicom/Heracles no Eikou III - Kamigami no Chinmoku/Heracles no Eikou III Kamigami no Chinmoku.sfc"
+    }
+  ],
+  "898": [
+    {
+      "F5D6DE2EEE13052EDF75D9AC84F9B537": "SNES-Super Famicom/Human Grand Prix | F1 Pole Position/Human Grand Prix  F1 Pole Position.sfc"
+    }
+  ],
+  "3004": [
+    {
+      "2F5BD42095038F078950DF7F1BD0D9F0": "SNES-Super Famicom/Heracles no Eikou IV - Kamigami Kara no Okurimono/Heracles no Eikou IV Kamigami Kara no Okurimono.sfc"
+    }
+  ],
+  "4634": [
+    {
+      "6EF82F3F011176C6969A9AED5845B8F7": "SNES-Super Famicom/Human Grand Prix III - F1 Triple Battle/Human Grand Prix III - F1 Triple Battle.sfc"
+    }
+  ],
+  "2856": [
+    {
+      "666CB1EAF55507431FF04CC830B506F2": "SNES-Super Famicom/Human Grand Prix II | F1 Pole Position 2/Human Grand Prix II  F1 Pole Position 2.sfc"
+    }
+  ],
+  "3039": [
+    {
+      "5D3E67F185018083A9D49FF46273D793": "SNES-Super Famicom/Hungry Dinosaurs/Hungry Dinosaurs.sfc"
+    }
+  ],
+  "5752": [
+    {
+      "6E5F7A29C72B33D684B57CA369FF8CD1": "SNES-Super Famicom/Human Grand Prix IV - F1 Dream Battle/Human Grand Prix IV - F1 Dream Battle.sfc"
+    }
+  ],
+  "2106": [
+    {
+      "C15CE67B3CC15FBC7C5C4FCB9533AF7D": "SNES-Super Famicom/Hourai Gakuen no Bouken!/Hourai Gakuen no Bouken!.smc"
+    }
+  ],
+  "943": [
+    {
+      "E86CBAE509E389450046234DC29CD62E": "SNES-Super Famicom/HyperZone/HyperZone.sfc"
+    }
+  ],
+  "21880": [
+    {
+      "3838BA14B7C686C9F4DA9A0DA6F48C11": "SNES-Super Famicom/Hurricanes/Hurricanes.sfc"
+    }
+  ],
+  "23219": [
+    {
+      "7EFF7DDDD0C944359B95C90F4C4A915D": "SNES-Super Famicom/International Tennis Tour/International Tennis Tour.sfc"
+    }
+  ],
+  "2899": [
+    {
+      "9B1E8F4BE0CECB88741F51EBEB1E05C9": "SNES-Super Famicom/Fushigi no Dungeon 2 - Fuurai no Shiren/Fushigi no Dungeon 2 Fuurai no Shiren.sfc"
+    }
+  ],
+  "953": [
+    {
+      "831FADFDF7D5DFA3F48BE8E33E072CD6": "SNES-Super Famicom/Izzy's Quest for the Olympic Rings/Izzy's Quest for the Olympic Rings.sfc"
+    }
+  ],
+  "23230": [
+    {
+      "A6F7D56D7855FD10A843FE72FE210F7A": "SNES-Super Famicom/J.League Super Soccer '94 | Virtual Soccer/J.League Super Soccer '94  Virtual Soccer.sfc"
+    }
+  ],
+  "3075": [
+    {
+      "AF5AAF6FEC949AEAB8E2CA1A7DE96721": "SNES-Super Famicom/Jeopardy!/Jeopardy!.sfc"
+    }
+  ],
+  "23233": [
+    {
+      "0AA6C2636127E15941530FE148B1C376": "SNES-Super Famicom/Jack Nicklaus Golf/Jack Nicklaus Golf.sfc"
+    }
+  ],
+  "3068": [
+    {
+      "9DF7471059E5BDD708F1E868142F02B6": "SNES-Super Famicom/James Pond 3 - Operation Starfish/James Pond 3 Operation Starfish.sfc"
+    }
+  ],
+  "957": [
+    {
+      "5F904B8C2C346C3AEFBBE7F9781998A9": "SNES-Super Famicom/Jeopardy! Deluxe Edition/Jeopardy! Deluxe Edition.sfc"
+    }
+  ],
+  "958": [
+    {
+      "80EED41A2EA019AD32CFFEC4642C217A": "SNES-Super Famicom/Jeopardy! Sports Edition/Jeopardy! Sports Edition.sfc"
+    }
+  ],
+  "2941": [
+    {
+      "C6CE4362E71935AA9B9AF2820BB5630A": "SNES-Super Famicom/Jelly Boy/Jelly Boy.sfc"
+    }
+  ],
+  "23256": [
+    {
+      "2171FDDA7427A13BE73A72E3C95B0EF5": "SNES-Super Famicom/John Madden Football/John Madden Football.sfc"
+    }
+  ],
+  "358": [
+    {
+      "305D00418B1302139FA01FB1640E2C65": "SNES-Super Famicom/90 Minutes - European Prime Goal/J.League Soccer Prime Goal 3.sfc"
+    }
+  ],
+  "19915": [
+    {
+      "F90375B1E3054EEAF217921162F34EA6": "SNES-Super Famicom/Jimmy Houston's Bass Tournament U.S.A./Jimmy Houston's Bass Tournament U.S.A..sfc"
+    }
+  ],
+  "973": [
+    {
+      "972DF83B47025D17704C06C34976C956": "SNES-Super Famicom/Ka-blooey/Ka-blooey.sfc"
+    }
+  ],
+  "974": [
+    {
+      "EEDB93428203300CD85F6B7CF441BAFD": "SNES-Super Famicom/Kawasaki Caribbean Challenge/Kawasaki Caribbean Challenge.sfc"
+    }
+  ],
+  "23276": [
+    {
+      "1C0D34FBC486FC9B9248B2BCFA02E962": "SNES-Super Famicom/Kevin Keegan's Player Manager/Kevin Keegan's Player Manager.sfc"
+    }
+  ],
+  "23234": [
+    {
+      "DFE85CF6EDFA7CC5EF63020D45775E81": "SNES-Super Famicom/Jaleco Rally Big Run - The Supreme 4WD Challenge/Jaleco Rally - Big Run The Supreme 4WD Challenge.sfc"
+    }
+  ],
+  "23277": [
+    {
+      "49F995FE928C7E8678DF171CB4F7EAA2": "SNES-Super Famicom/Kick Off/Kick Off.sfc"
+    }
+  ],
+  "23278": [
+    {
+      "211E9589DB9C1C007771E25BAB81198C": "SNES-Super Famicom/Kick Off 3 - European Challenge/Kick Off 3 - European Challenge.sfc"
+    }
+  ],
+  "969": [
+    {
+      "FF1044AD900A70DC2FD91ABDD67CE1C6": "SNES-Super Famicom/Jungle Strike/Jungle Strike.sfc"
+    }
+  ],
+  "3134": [
+    {
+      "43FF4B3824D59BCABAA933076E385785": "SNES-Super Famicom/Kidou Senshi Gundam - Cross Dimension 0079/Kidou Senshi Gundam Cross Dimension 0079.sfc"
+    }
+  ],
+  "975": [
+    {
+      "6FAC830686F1D884B52E1273E0D1BB85": "SNES-Super Famicom/Kawasaki Superbike Challenge/Kawasaki Superbike Challenge.sfc"
+    }
+  ],
+  "17477": [
+    {
+      "0114BCF4FACAA50808D665185F427D75": "SNES-Super Famicom/King of the Monsters/King of the Monsters.sfc"
+    }
+  ],
+  "980": [
+    {
+      "322FD38B919ACC72E9976381DD6052F3": "SNES-Super Famicom/King Arthur and the Knights of Justice/King Arthur and the Knights of Justice.sfc"
+    }
+  ],
+  "9568": [
+    {
+      "069B50C7DAB5D87B410B9C5CEAF0CFE7": "SNES-Super Famicom/Koryu no Mimi/Koryu no Mimi.smc"
+    }
+  ],
+  "23290": [
+    {
+      "4F1E1E9B1BA5A07B747DB8087BB8B95C": "SNES-Super Famicom/Kouryuu Densetsu Villgust - Kieta Shoujo/Kouryuu Densetsu Villgust Kieta Shoujo.sfc"
+    }
+  ],
+  "1410": [
+    {
+      "143A81B3435036B64282EC71BB3ADEDD": "SNES-Super Famicom/Kunio-kun no Dodgeball - Dayo Zenin Shuugou!/Kunio-kun no Dodgeball Dayo Zenin Shuugou!.smc"
+    }
+  ],
+  "23298": [
+    {
+      "ABA471475BFCE2021E948A7D4950B744": "SNES-Super Famicom/Kyle Petty's No Fear Racing | Circuit USA/Kyle Petty's No Fear Racing  Circuit USA.sfc"
+    }
+  ],
+  "983": [
+    {
+      "6682D57546FA6CB29109F76645D7C93C": "SNES-Super Famicom/King of the Monsters 2/King of the Monsters 2.sfc"
+    }
+  ],
+  "977": [
+    {
+      "14B975818D4120FBE91F56128F0A4A30": "SNES-Super Famicom/Ken Griffey Jr.s Winning Run/Ken Griffey Jr.s Winning Run.sfc"
+    }
+  ],
+  "997": [
+    {
+      "29A70ECF317EDE4EC1C19365A76E8201": "SNES-Super Famicom/Lethal Weapon/Lethal Weapon.sfc"
+    }
+  ],
+  "3188": [
+    {
+      "D4B9BC21EBAC1DE16739DD6DAA3BA1C6": "SNES-Super Famicom/Lennus II - Fuuin no Shito/Lennus II Fuuin no Shito.sfc"
+    }
+  ],
+  "3174": [
+    {
+      "241B6F268D58326679AFB56D80F2BDF8": "SNES-Super Famicom/Kyuuyaku Megami Tensei - Megami Tensei I - II/Kyuuyaku Megami Tensei Megami Tensei I - II.sfc"
+    }
+  ],
+  "626": [
+    {
+      "76A5CF0BA713446CBEC55D072E20528B": "SNES-Super Famicom/Lock On | Super Air Diver/Lock On  Super Air Diver.sfc"
+    }
+  ],
+  "23311": [
+    {
+      "EECCC95C602695265BFF04D461B0AEDC": "SNES-Super Famicom/MACS Basic Rifle Marksmanship/MACS Basic Rifle Marksmanship.sfc"
+    }
+  ],
+  "23314": [
+    {
+      "58CAADDA4254884A65AE3DB95394AA9A": "SNES-Super Famicom/Madden NFL 96/Madden NFL 96.sfc"
+    }
+  ],
+  "23315": [
+    {
+      "84279A0957E800BBAA0C90E6A0B0BA88": "SNES-Super Famicom/Madden NFL 97/Madden NFL 97.sfc"
+    }
+  ],
+  "23305": [
+    {
+      "E78225E115A0AD655454CB0E970717E6": "SNES-Super Famicom/Liberty or Death/Liberty or Death.sfc"
+    }
+  ],
+  "23316": [
+    {
+      "3A361826AD0EB7C4AB3E295AECDD3F64": "SNES-Super Famicom/Madden NFL 98/Madden NFL 98.sfc"
+    }
+  ],
+  "23312": [
+    {
+      "DE29C57948C9E53B1B4E1CA9ABA5B3EB": "SNES-Super Famicom/Madden NFL '94/Madden NFL '94.sfc"
+    }
+  ],
+  "3210": [
+    {
+      "3831D62ECCAEFE7AD74E981C051EA6C5": "SNES-Super Famicom/Magna Braban - Henreki no Yuusha/Magna Braban Henreki no Yuusha.sfc"
+    }
+  ],
+  "3207": [
+    {
+      "91481208A6BB5CA43C193AD58484A264": "SNES-Super Famicom/Magical Drop/Magical Drop.smc"
+    }
+  ],
+  "17927": [
+    {
+      "85ED4B60F6527E7FA60AFB1DFB1E5502": "SNES-Super Famicom/Mahou Poi Poi Poitto!/Mahou Poi Poi Poitto!.sfc"
+    }
+  ],
+  "23313": [
+    {
+      "592F4C8DC4AAF84857154C63E9A533AB": "SNES-Super Famicom/Madden NFL '95/Madden NFL '95.sfc"
+    }
+  ],
+  "23331": [
+    {
+      "173ED5858C54F9D9A57F8B470F4EA176": "SNES-Super Famicom/Math Blaster - Episode 1/Math Blaster Episode 1.sfc"
+    }
+  ],
+  "23327": [
+    {
+      "BEA29A6D71E2DEE435E0B647B52B2462": "SNES-Super Famicom/Manchester United Championship Soccer/Manchester United Championship Soccer.sfc"
+    }
+  ],
+  "23334": [
+    {
+      "D75F476B1EBF207AA939F7322D53DC36": "SNES-Super Famicom/Mecarobot Golf/Mecarobot Golf.sfc"
+    }
+  ],
+  "3232": [
+    {
+      "3982F2846969F59F19B02CB1238713F3": "SNES-Super Famicom/Marko's Magic Football/Marko's Magic Football.sfc"
+    }
+  ],
+  "3239": [
+    {
+      "7A67D33F2CFC8C284F772CB681C411A2": "SNES-Super Famicom/Mega lo Mania/Mega lo Mania.sfc"
+    }
+  ],
+  "1015": [
+    {
+      "623E2961454D44A07D7D5270CA9D6400": "SNES-Super Famicom/Mary Shelley's Frankenstein/Mary Shelley's Frankenstein.sfc"
+    }
+  ],
+  "23328": [
+    {
+      "C63395B43E4DA7AEB95786EA38E49BB1": "SNES-Super Famicom/Mark Davis' The Fishing Master/Mark Davis' The Fishing Master.sfc"
+    }
+  ],
+  "21879": [
+    {
+      "C935C0D7AAFB53D86BC519A756695E6F": "SNES-Super Famicom/Metal Morph/Metal Morph.sfc"
+    }
+  ],
+  "1030": [
+    {
+      "08F47C5F448E1FC8E07B89E14BD7461E": "SNES-Super Famicom/Might and Magic III - Isles of Terra/Might and Magic III Isles of Terra.sfc"
+    }
+  ],
+  "20008": [
+    {
+      "8874A87E4E0CCFA742E244017B6C544C": "SNES-Super Famicom/Michael Andretti's Indy Car Challenge/Michael Andretti's Indy Car Challenge.sfc"
+    }
+  ],
+  "1035": [
+    {
+      "8D975752C0F2608F2D8179CA0627EC8F": "SNES-Super Famicom/MLBPA Baseball/MLBPA Baseball.sfc"
+    }
+  ],
+  "3247": [
+    {
+      "B05BCB14251F61ABF83D666A36BD4A0F": "SNES-Super Famicom/Might and Magic II - Gates to Another World/Might and Magic II Gates to Another World.sfc"
+    }
+  ],
+  "23355": [
+    {
+      "87E2235173DDE35B21AE6816561E4E26": "SNES-Super Famicom/NBA All-Star Challenge/NBA All-Star Challenge.sfc"
+    }
+  ],
+  "15733": [
+    {
+      "E9A46430216CA4CBCC3D58DADB4E3FF1": "SNES-Super Famicom/NBA Hang Time/NBA Hang Time.sfc"
+    }
+  ],
+  "1053": [
+    {
+      "FBBC69E91C2AA544B37C97395C67486F": "SNES-Super Famicom/NBA Live 98/NBA Live 98.sfc"
+    }
+  ],
+  "23359": [
+    {
+      "C89D5FBC1047DFAE5C256410C4056B3B": "SNES-Super Famicom/NBA Showdown/NBA Showdown.sfc"
+    }
+  ],
+  "23362": [
+    {
+      "2AE8390A41F010A5C97A16C28839A76C": "SNES-Super Famicom/NCAA Football/NCAA Football.sfc"
+    }
+  ],
+  "23361": [
+    {
+      "76A13CEB63C98BA797F7405C8BFE39E8": "SNES-Super Famicom/NCAA Final Four Basketball/NCAA Final Four Basketball.sfc"
+    }
+  ],
+  "1047": [
+    {
+      "5B6433C5C709D9F054F06F4E90485D06": "SNES-Super Famicom/NBA Give N Go/NBA Give N Go.sfc"
+    }
+  ],
+  "1062": [
+    {
+      "DEEA8F94027F374D432DEA56E0C72917": "SNES-Super Famicom/NHL 95/NHL 95.sfc"
+    }
+  ],
+  "1063": [
+    {
+      "5558AA840D9F842B7A6C97B26C80C244": "SNES-Super Famicom/NHL 96/NHL 96.sfc"
+    }
+  ],
+  "1061": [
+    {
+      "A93FFED8EA7198A8CD23D698933E2CD9": "SNES-Super Famicom/NHL '94/NHL '94.sfc"
+    }
+  ],
+  "23356": [
+    {
+      "9299BD183EB84D5AE7A3661438002E31": "SNES-Super Famicom/NBA Live 96/NBA Live 96.sfc"
+    }
+  ],
+  "1050": [
+    {
+      "86021F9150C5A03E00D7F9E688A5A981": "SNES-Super Famicom/NBA Live 95/NBA Live 95.sfc"
+    }
+  ],
+  "23370": [
+    {
+      "D036D484F2F2A50A45B34F45FC6FD360": "SNES-Super Famicom/NFL Quarterback Club 96/NFL Quarterback Club 96.sfc"
+    }
+  ],
+  "1066": [
+    {
+      "54DC56A5CF3199E53B556775AE0304C7": "SNES-Super Famicom/NHL Stanley Cup/NHL Stanley Cup.sfc"
+    }
+  ],
+  "23357": [
+    {
+      "362C3BFBA31038172DBA396CCE3C1EEC": "SNES-Super Famicom/NBA Live 97/NBA Live 97.sfc"
+    }
+  ],
+  "23372": [
+    {
+      "9FAAB82508FC7D377882CDDEE785D422": "SNES-Super Famicom/Nickelodeon Guts/Nickelodeon Guts.sfc"
+    }
+  ],
+  "13248": [
+    {
+      "794859D57FA38A5D5D55B11408BA391D": "SNES-Super Famicom/Nobunaga's Ambition - Lord of Darkness/Nobunaga's Ambition Lord of Darkness.sfc"
+    }
+  ],
+  "23368": [
+    {
+      "90CAD22930418D69BC55BB8BE81B9654": "SNES-Super Famicom/NFL Quarterback Club/NFL Quarterback Club.sfc"
+    }
+  ],
+  "1067": [
+    {
+      "D78FD637750AE93B422F90EB68B5638B": "SNES-Super Famicom/NHLPA Hockey 93/NHLPA Hockey 93.sfc"
+    }
+  ],
+  "23366": [
+    {
+      "A95DA08BB65079B75CFFD45A8ED19317": "SNES-Super Famicom/NFL Football/NFL Football.sfc"
+    }
+  ],
+  "1071": [
+    {
+      "E4D7CA6333E7A05ACFD409B169F1A1C2": "SNES-Super Famicom/Nobunaga's Ambition/Nobunaga's Ambition.sfc"
+    }
+  ],
+  "23380": [
+    {
+      "C5556CF995097E3DBB6E7B11D6ADA61E": "SNES-Super Famicom/No Escape/No Escape.sfc"
+    }
+  ],
+  "23383": [
+    {
+      "A8D00FEECB22269F8330206D54B12603": "SNES-Super Famicom/Obitus/Obitus.sfc"
+    }
+  ],
+  "1367": [
+    {
+      "8D684564175BE2683EFBBB15E9BF0F4C": "SNES-Super Famicom/NHL 97/NHL 97.sfc"
+    }
+  ],
+  "1083": [
+    {
+      "8AE0A302B1312691AEE276B91E9714BF": "SNES-Super Famicom/Outlander/Outlander.sfc"
+    }
+  ],
+  "1086": [
+    {
+      "DD7DAC19618D89C1735885B65A1EFCDD": "SNES-Super Famicom/Pac-Attack/Pac-Attack.sfc"
+    }
+  ],
+  "1080": [
+    {
+      "9CBBA211206B477E31A45C3C2A122708": "SNES-Super Famicom/Oscar/Oscar.sfc"
+    }
+  ],
+  "23381": [
+    {
+      "4810FBCDE1039C3F3DC674C08DC8017E": "SNES-Super Famicom/Nolan Ryan's Baseball/Nolan Ryan's Baseball.sfc"
+    }
+  ],
+  "1085": [
+    {
+      "A4625E6F8CEC21D11998FB3763C08937": "SNES-Super Famicom/Pacific Theater of Operations II/Pacific Theater of Operations II.sfc"
+    }
+  ],
+  "1065": [
+    {
+      "2B4A2F7722CA9C2C305F72D4A9D4E83E": "SNES-Super Famicom/NHL 98/NHL 98.sfc"
+    }
+  ],
+  "1084": [
+    {
+      "31C4A72FCF0D62BBF104F466308024EB": "SNES-Super Famicom/Pacific Theater of Operations/Pacific Theater of Operations.sfc"
+    }
+  ],
+  "541": [
+    {
+      "55112A9E516A1D74EB4F446588616C85": "SNES-Super Famicom/Paperboy 2/Paperboy 2.sfc"
+    }
+  ],
+  "23424": [
+    {
+      "F517CA4CFFBA9E977B243B06434C7972": "SNES-Super Famicom/PGA European Tour/PGA European Tour.sfc"
+    }
+  ],
+  "16355": [
+    {
+      "80D91F6EEDAF3F3F4F34398AEBBE183D": "SNES-Super Famicom/Packy & Marlon/Packy & Marlon.sfc"
+    }
+  ],
+  "1100": [
+    {
+      "BEC467ACE53B6D457B22DA8F828AE17A": "SNES-Super Famicom/Pit-Fighter/Pit-Fighter.sfc"
+    }
+  ],
+  "23389": [
+    {
+      "0EEE67AF3D35A1654C2343911FE529A1": "SNES-Super Famicom/Operation Europe - Path to Victory 1939-45/Operation Europe - Path to Victory 1939-45.sfc"
+    }
+  ],
+  "4401": [
+    {
+      "E28FAB630E73176BDCB8FC18BF30DDAB": "SNES-Super Famicom/Popeye - Ijiwaru Majo Sea Hag no Maki/Popeye Ijiwaru Majo Sea Hag no Maki.sfc"
+    }
+  ],
+  "1107": [
+    {
+      "DC20901FCBBEACEB539208EBE7BBA48C": "SNES-Super Famicom/Power Moves/Power Moves.sfc"
+    }
+  ],
+  "3383": [
+    {
+      "6DDCE6FDBF50DA1A3D8089844A7BDBF6": "SNES-Super Famicom/Populous II - Trials of the Olympian Gods/Populous II Trials of the Olympian Gods.sfc"
+    }
+  ],
+  "3387": [
+    {
+      "CC6EBDA0842675456A8D6A5372E19683": "SNES-Super Famicom/Power Monger/Power Monger.sfc"
+    }
+  ],
+  "23435": [
+    {
+      "B49089A31E5DF57E08B7A4309D46417C": "SNES-Super Famicom/Pro Quarterback/Pro Quarterback.sfc"
+    }
+  ],
+  "3385": [
+    {
+      "710893291C4848EACC054B020AADB8EF": "SNES-Super Famicom/Power Drive/Power Drive.sfc"
+    }
+  ],
+  "1115": [
+    {
+      "1BBC6D1C1E162603F9C99E1E4A846A7D": "SNES-Super Famicom/Pro Sport Hockey/Pro Sport Hockey.sfc"
+    }
+  ],
+  "4005": [
+    {
+      "D3664D3F30BE16B2586B74108F8F3914": "SNES-Super Famicom/Radical Rex/Radical Rex.sfc"
+    }
+  ],
+  "1121": [
+    {
+      "7AAE64AA4F169EF71D879152EAC273B7": "SNES-Super Famicom/Realm/Realm.sfc"
+    }
+  ],
+  "23443": [
+    {
+      "BC4B5B11B75E0D701C8275A6D93574E2": "SNES-Super Famicom/Rap Jam - Volume One/Rap Jam - Volume One.sfc"
+    }
+  ],
+  "1120": [
+    {
+      "F7FE3D7B170CD85D4B008E6338B23FE9": "SNES-Super Famicom/Rampart/Rampart.sfc"
+    }
+  ],
+  "2937": [
+    {
+      "F8FAA664C096FCBC3AB853BBAA30EC7D": "SNES-Super Famicom/Redline - F1 Racer/Redline F1 Racer.sfc"
+    }
+  ],
+  "1129": [
+    {
+      "757A4F4BCB7FA4781EBD083E2E0CD71C": "SNES-Super Famicom/Riddick Bowe Boxing/Riddick Bowe Boxing.sfc"
+    }
+  ],
+  "18389": [
+    {
+      "9B50EF63A155BBA8468E24FEF63B7CD1": "SNES-Super Famicom/Rex Ronan - Experimental Surgeon/Rex Ronan Experimental Surgeon.sfc"
+    }
+  ],
+  "23450": [
+    {
+      "722D1C53FBB8767ADA8008C733CE83E7": "SNES-Super Famicom/Rise of the Phoenix/Rise of the Phoenix.sfc"
+    }
+  ],
+  "1096": [
+    {
+      "4BEE856AE5344291C10A10DA2BEA8D8D": "SNES-Super Famicom/Phantom 2040/Phantom 2040.sfc"
+    }
+  ],
+  "3406": [
+    {
+      "27A26ED8B125A68508AF6549BE26CD0E": "SNES-Super Famicom/Putty Squad/Putty Squad.sfc"
+    }
+  ],
+  "23454": [
+    {
+      "F9F9DDA0C2FA908E2ED377C8549B1674": "SNES-Super Famicom/Road Riot 4WD/Road Riot 4WD.sfc"
+    }
+  ],
+  "1142": [
+    {
+      "369162BF31DC37AC4D014E275CE2E3F5": "SNES-Super Famicom/Romance of the Three Kingdoms IV - Wall of Fire | Sangokushi IV/Romance of the Three Kingdoms IV Wall of Fire  Sangokushi IV.sfc"
+    }
+  ],
+  "3423": [
+    {
+      "1B373F73DCADD3DAB6830BF07D36584B": "SNES-Super Famicom/Romancing SaGa/Romancing SaGa.sfc"
+    }
+  ],
+  "1137": [
+    {
+      "08DD2DF63A638D46AC30C83E1530AE7E": "SNES-Super Famicom/Rocko's Modern Life - Spunky's Dangerous Day/Rocko's Modern Life Spunky's Dangerous Day.sfc"
+    }
+  ],
+  "3392": [
+    {
+      "9783D8CA0C7FA7B665A795805EA0803C": "SNES-Super Famicom/Princess Minerva/Princess Minerva.sfc"
+    }
+  ],
+  "23451": [
+    {
+      "C42164C754C0C545CC34E74583AF2B04": "SNES-Super Famicom/RPG Tsukuru - Super Dante/RPG Tsukuru Super Dante.smc"
+    }
+  ],
+  "1148": [
+    {
+      "7F419B8A17260C794C52E61030380856": "SNES-Super Famicom/seaQuest DSV/seaQuest DSV.sfc"
+    }
+  ],
+  "23446": [
+    {
+      "714A7B313164FF476E4E5DD425A41230": "SNES-Super Famicom/Relief Pitcher/Relief Pitcher.sfc"
+    }
+  ],
+  "1140": [
+    {
+      "014E13BBF8DE8B987DD2A8D597424A90": "SNES-Super Famicom/Romance of the Three Kingdoms II/Romance of the Three Kingdoms II.sfc"
+    }
+  ],
+  "1160": [
+    {
+      "0544FE7544B823F3F4886622C06B1021": "SNES-Super Famicom/Sink or Swim/Sink or Swim.sfc"
+    }
+  ],
+  "1161": [
+    {
+      "665F1A4A60EE1F70FEF1CDE6D028FE4F": "SNES-Super Famicom/Skuljagger - Revolt of the Westicans/Skuljagger - Revolt of the Westicans.sfc"
+    }
+  ],
+  "3513": [
+    {
+      "ED3F20554B52BB0E1DB1580636ABEDC8": "SNES-Super Famicom/Shodai Nekketsu Kouha Kunio-kun/Shodai Nekketsu Kouha Kunio-kun.smc"
+    }
+  ],
+  "370": [
+    {
+      "5A5F9F82B366700ECAAD6465966FDE3F": "SNES-Super Famicom/Soccer Kid/Soccer Kid.sfc"
+    }
+  ],
+  "3544": [
+    {
+      "64E20693431CBF71B52A872E6EE53430": "SNES-Super Famicom/Snoopy Concert/Snoopy Concert.smc"
+    }
+  ],
+  "23512": [
+    {
+      "40A24B9A38645950F83A4F263A44AAE5": "SNES-Super Famicom/Space Football - One on One/Space Football One on One.sfc"
+    }
+  ],
+  "18965": [
+    {
+      "E23297ADA3971709536596E4CA88EC3A": "SNES-Super Famicom/Snow White in Happily Ever After/Snow White in Happily Ever After.sfc"
+    }
+  ],
+  "1157": [
+    {
+      "A0DFA48DF792DE3DAEC2BF771122E1C5": "SNES-Super Famicom/SimEarth - The Living Planet/SimEarth The Living Planet.sfc"
+    }
+  ],
+  "1171": [
+    {
+      "925B7C04455633503842E524940A3676": "SNES-Super Famicom/Space Invaders/Space Invaders The Original Game.sfc"
+    }
+  ],
+  "3532": [
+    {
+      "C7F2D0E90AADB68E0AA0FFE7564A95C6": "SNES-Super Famicom/Slayers/Slayers.smc"
+    }
+  ],
+  "1167": [
+    {
+      "10EEC032E7BEAAA85C3E5ACE9A323C53": "SNES-Super Famicom/Sonic Blast Man/Sonic Blast Man.sfc"
+    }
+  ],
+  "2423": [
+    {
+      "FA61D22A6ECFBC59369726807C4BE474": "SNES-Super Famicom/Shin Nekketsu Kouha - Kunio-tachi no Banka/Shin Nekketsu Kouha Kunio-tachi no Banka.smc"
+    }
+  ],
+  "23513": [
+    {
+      "6944AB9626F962B1541DF378DE4C7759": "SNES-Super Famicom/Spectre/Spectre.sfc"
+    }
+  ],
+  "381": [
+    {
+      "5D3AB5B37BB1B21AC21E176E9FF4CAAA": "SNES-Super Famicom/Sports Illustrated Championship Football and Baseball/Sports Illustrated Championship Football and Baseball.sfc"
+    }
+  ],
+  "3559": [
+    {
+      "9D59F3DEF2B1A8D87F7E97CEF41A04C0": "SNES-Super Famicom/Spider-Man and the X-Men in Arcade's Revenge/Spider-Man and the X-Men in Arcade's Revenge.sfc"
+    }
+  ],
+  "4590": [
+    {
+      "700F0A4B0D161669EA4A7E7385C6C16F": "SNES-Super Famicom/Star Fox - Super Weekend - Competition Edition/Star Fox Super Weekend - Competition Edition.sfc"
+    }
+  ],
+  "1182": [
+    {
+      "95689BDD54DDDE67FEA1B05A96BCB6F4": "SNES-Super Famicom/Sporting News - Baseball/Sporting News Baseball.sfc"
+    }
+  ],
+  "23518": [
+    {
+      "E290D802C7CA9138553B03A886713062": "SNES-Super Famicom/Steel Talons/Steel Talons.sfc"
+    }
+  ],
+  "1177": [
+    {
+      "BEAAD267A307BE19F1E44FA72B3511BF": "SNES-Super Famicom/Speed Racer in My Most Dangerous Adventures/Speed Racer in My Most Dangerous Adventures.sfc"
+    }
+  ],
+  "17810": [
+    {
+      "E1440114F798FA93234ABD452F0E29B6": "SNES-Super Famicom/Stone Protectors/Stone Protectors.sfc"
+    }
+  ],
+  "1191": [
+    {
+      "15AD65E39686A928793DBF2D482164C1": "SNES-Super Famicom/Street Combat/Street Combat.sfc"
+    }
+  ],
+  "2943": [
+    {
+      "75F7951686376738196110052DD86835": "SNES-Super Famicom/Street Racer/Street Racer.sfc"
+    }
+  ],
+  "23519": [
+    {
+      "88E1BA3BEE88DA20FE3C427E4AC98BFE": "SNES-Super Famicom/Sterling Sharpe - End 2 End/Sterling Sharpe - End 2 End.sfc"
+    }
+  ],
+  "3560": [
+    {
+      "AF9A48FC80B600539CC0F60EA6CDD1C5": "SNES-Super Famicom/Spirou/Spirou.sfc"
+    }
+  ],
+  "23521": [
+    {
+      "87E5821483C8A58EEF1BF5B84BCCE7A6": "SNES-Super Famicom/Street Sports - Street Hockey '95/Street Sports Street Hockey '95.sfc"
+    }
+  ],
+  "1203": [
+    {
+      "A145B69AF53DFC9AF2B2625E7BE6104E": "SNES-Super Famicom/Super Bases Loaded 3 - License to Steal/Super Bases Loaded 3 - License to Steal.sfc"
+    }
+  ],
+  "3918": [
+    {
+      "E0C88E127A60C7D90B1EBD545FF856FF": "SNES-Super Famicom/Super Baseball Simulator 1.000 | Super Ultra Baseball/Super Baseball Simulator 1.000  Super Ultra Baseball.sfc"
+    }
+  ],
+  "1201": [
+    {
+      "343F36AF33FCB8E3264BB980374A5039": "SNES-Super Famicom/Super Bases Loaded/Super Bases Loaded.sfc"
+    }
+  ],
+  "1205": [
+    {
+      "E54701014E2A92AC21166525082B06E1": "SNES-Super Famicom/Super Battleship/Super Battleship.sfc"
+    }
+  ],
+  "833": [
+    {
+      "84EC7562B5D178951A60F85E79D3AE3E": "SNES-Super Famicom/Super Alfred Chicken/Super Alfred Chicken.sfc"
+    }
+  ],
+  "23456": [
+    {
+      "AA5D1EF421D8422132DC49E35E51AF85": "SNES-Super Famicom/Super Caesars Palace/Super Caesars Palace.sfc"
+    }
+  ],
+  "1202": [
+    {
+      "76951BA56BD1311B7A3BB3481A1A7920": "SNES-Super Famicom/Super Bases Loaded 2/Super Bases Loaded 2.sfc"
+    }
+  ],
+  "23533": [
+    {
+      "AAFED29677C46EC6511D29E8B5A39A43": "SNES-Super Famicom/Super Conflict/Super Conflict.sfc"
+    }
+  ],
+  "23546": [
+    {
+      "9E3134AA9182876854E4F40DCF23D08B": "SNES-Super Famicom/Super Dunk Star/Super Dunk Star.sfc"
+    }
+  ],
+  "23541": [
+    {
+      "B4EE9A13670738F25F588CDBC8B65930": "SNES-Super Famicom/Super Famista 1 | Super Batter Up/Super Famista 1  Super Batter Up.sfc"
+    }
+  ],
+  "12800": [
+    {
+      "6B8B709DFDDFF8CEB5C729D43CC40C77": "SNES-Super Famicom/Super Dany/Super Dany.sfc"
+    }
+  ],
+  "1217": [
+    {
+      "09D08C7F6252C64FDD3A39C82667F5F1": "SNES-Super Famicom/Super Goal! 2/Super Goal! 2.sfc"
+    }
+  ],
+  "23520": [
+    {
+      "FC649411424C5629D589CE6B89222F46": "SNES-Super Famicom/Street Sports - Jammit/Street Sports - Jammit.sfc"
+    }
+  ],
+  "23557": [
+    {
+      "BC933325357BA64FEBC4B6541039D479": "SNES-Super Famicom/Super High Impact/Super High Impact.sfc"
+    }
+  ],
+  "23558": [
+    {
+      "BA0AAB6F4E9CFF302D4313041FCD6EE9": "SNES-Super Famicom/Super Ice Hockey/Super Ice Hockey.sfc"
+    }
+  ],
+  "23586": [
+    {
+      "076DC30EC992C4EF7C90F38C6604751E": "SNES-Super Famicom/Super Play Action Football/Super Play Action Football.sfc"
+    }
+  ],
+  "2544": [
+    {
+      "6BD7B17989AFA08E9A9855A1B8F7FE6E": "SNES-Super Famicom/Super International Cricket/Super International Cricket.sfc"
+    }
+  ],
+  "539": [
+    {
+      "97FE7D7D2A1017F8480E60A365A373F0": "SNES-Super Famicom/Super Punch-Out!!/Super Punch-Out!!.sfc"
+    }
+  ],
+  "3722": [
+    {
+      "1B83CA7F9F35BD2A73C4A013764FDD6A": "SNES-Super Famicom/Super Drift Out/Super Drift Out.sfc"
+    }
+  ],
+  "1224": [
+    {
+      "71823BED4E03F2B9175F38AF26AD8871": "SNES-Super Famicom/Super Off Road - The Baja/Super Off Road The Baja.sfc"
+    }
+  ],
+  "3837": [
+    {
+      "8138253004B7CC0A3A299A07E3B2EC78": "SNES-Super Famicom/Super Robot Taisen EX/Super Robot Taisen EX.sfc"
+    }
+  ],
+  "23598": [
+    {
+      "A2097E4262ED80FCF22DD99C25AC38BE": "SNES-Super Famicom/Super Slam Dunk/Super Slam Dunk.sfc"
+    }
+  ],
+  "3799": [
+    {
+      "A17D52680CC29E46CE41DA360E8FEBE3": "SNES-Super Famicom/Super Scope 6/Super Scope 6.sfc"
+    }
+  ],
+  "19157": [
+    {
+      "BBC469D1AAAAD8B0BD736CD383B23F9C": "SNES-Super Famicom/Super Soccer Champ | Hat Trick Hero/Super Soccer Champ  Hat Trick Hero.sfc"
+    }
+  ],
+  "1235": [
+    {
+      "15BC713C9464C0E3243D1DBCF75C9BEE": "SNES-Super Famicom/Super Soccer/Super Soccer.sfc"
+    }
+  ],
+  "1236": [
+    {
+      "2810C6F1191E23ED158AE4237D0519FE": "SNES-Super Famicom/Super Solitaire/Super Solitaire.sfc"
+    }
+  ],
+  "1222": [
+    {
+      "AA9133B587272E5580A4567C72E9D43C": "SNES-Super Famicom/Super Ninja Boy/Super Ninja Boy.sfc"
+    }
+  ],
+  "1232": [
+    {
+      "EE108BEE9135634310B5DD9A3E78DD20": "SNES-Super Famicom/Super Slap Shot/Super Slap Shot.sfc"
+    }
+  ],
+  "1228": [
+    {
+      "DCF908984DDB51272CF5E9BBEAC7E9A7": "SNES-Super Famicom/Super R.B.I. Baseball/Super R.B.I. Baseball.sfc"
+    }
+  ],
+  "1237": [
+    {
+      "06AA5B85ED1D3BC61D94ECE1F96A050E": "SNES-Super Famicom/Super Star Wars - Return of the Jedi/Super Star Wars Return of the Jedi.sfc"
+    }
+  ],
+  "3854": [
+    {
+      "F912C443A57A5AE1687EEAF6F2DA49FC": "SNES-Super Famicom/Super Tetris 3/Super Tetris 3.sfc"
+    }
+  ],
+  "1240": [
+    {
+      "17ACCF8A0B3D514561CADBDB03715A71": "SNES-Super Famicom/Super Tennis/Super Tennis.sfc"
+    }
+  ],
+  "23600": [
+    {
+      "C8E1660E62581092DA3B2E85C62C7537": "SNES-Super Famicom/Super Troll Islands/Super Troll Islands.sfc"
+    }
+  ],
+  "23612": [
+    {
+      "9F749083058A08A63CC026542DC3A904": "SNES-Super Famicom/Suzuka 8 Hours/Suzuka 8 Hours.sfc"
+    }
+  ],
+  "14334": [
+    {
+      "C0B915890406970A39CD2245CBB82633": "SNES-Super Famicom/Super Strike Eagle/Super Strike Eagle.sfc"
+    }
+  ],
+  "1424": [
+    {
+      "9E9286F8971ABE77F34B0FCDA8391E8F": "SNES-Super Famicom/Super Star Wars - The Empire Strikes Back/Super Star Wars The Empire Strikes Back.sfc"
+    }
+  ],
+  "3870": [
+    {
+      "47A7E4DD19C55DA717105E1ACDD2D4A1": "SNES-Super Famicom/Sutte Hakkun/Sutte Hakkun.sfc"
+    }
+  ],
+  "3833": [
+    {
+      "50D3C9B6C0FB1ABCFC254425976B25EA": "SNES-Super Famicom/Super Puyo Puyo Tsuu/Super Puyo Puyo Tsuu.sfc"
+    }
+  ],
+  "3874": [
+    {
+      "5699A71DA776E5FD8901582C61F3D3CF": "SNES-Super Famicom/Syndicate/Syndicate.sfc"
+    }
+  ],
+  "1145": [
+    {
+      "8E9E2D07222DCEFA13ADF2BAB05B1776": "SNES-Super Famicom/SWAT Kats - The Radical Squadron/SWAT Kats The Radical Squadron.sfc"
+    }
+  ],
+  "3853": [
+    {
+      "DAD417DC031D7515D878FAFDBE8B737B": "SNES-Super Famicom/Super Tetris 2 + Bombliss/Super Tetris 2 + Bombliss.sfc"
+    }
+  ],
+  "1253": [
+    {
+      "2A97ADE8005ECD2EDD0C91439B3D4B94": "SNES-Super Famicom/Tecmo Super Bowl II - Special Edition/Tecmo Super Bowl II - Special Edition.sfc"
+    }
+  ],
+  "1254": [
+    {
+      "5EE901377B87E1C5C80C71B8AB6E2DD3": "SNES-Super Famicom/Tecmo Super Bowl III - The Final Edition/Tecmo Super Bowl III - The Final Edition.sfc"
+    }
+  ],
+  "1255": [
+    {
+      "762557921081E2ADE5D3F1EC599892E5": "SNES-Super Famicom/Tecmo Super NBA Basketball/Tecmo Super NBA Basketball.sfc"
+    }
+  ],
+  "1245": [
+    {
+      "618ABBF00946B60DA33971199CAB5BAD": "SNES-Super Famicom/Super Widget/Super Widget.sfc"
+    }
+  ],
+  "1251": [
+    {
+      "E4FD6A93B8D2F666A5B24D46AFB39DF9": "SNES-Super Famicom/Tecmo Super Baseball/Tecmo Super Baseball.sfc"
+    }
+  ],
+  "3875": [
+    {
+      "7C3329A41D04E674F355AD23E0E6EC21": "SNES-Super Famicom/Syvalion/Syvalion.sfc"
+    }
+  ],
+  "1252": [
+    {
+      "A1D58582E88A5F2CCF4394A4DADEBF3C": "SNES-Super Famicom/Tecmo Super Bowl/Tecmo Super Bowl.sfc"
+    }
+  ],
+  "4785": [
+    {
+      "6144D2C0F27233D9DDC9038C0B48674F": "SNES-Super Famicom/Tactics Ogre - Let Us Cling Together/Tactics Ogre Let Us Cling Together.smc"
+    }
+  ],
+  "7749": [
+    {
+      "80EBA5229AD4118906FBE1404FDE5AF8": "SNES-Super Famicom/The Blues Brothers/The Blues Brothers.sfc"
+    }
+  ],
+  "1031": [
+    {
+      "DCA672428CF983FA0A79AB9EC3B04285": "SNES-Super Famicom/The Adventures of Mighty Max/The Adventures of Mighty Max.sfc"
+    }
+  ],
+  "444": [
+    {
+      "EF8F6F5D9F26F5AF70B0892CC4FDEA21": "SNES-Super Famicom/The Brainies/The Brainies.sfc"
+    }
+  ],
+  "371": [
+    {
+      "6208ADE9F0FD83AE407179509B4C976D": "SNES-Super Famicom/The Adventures of Rocky and Bullwinkle and Friends/The Adventures of Rocky and Bullwinkle and Friends.sfc"
+    }
+  ],
+  "309": [
+    {
+      "02C9C7E7914F9808487704E122554D4C": "SNES-Super Famicom/Super Street Fighter II - The New Challengers/Super Street Fighter II The New Challengers.sfc"
+    }
+  ],
+  "23214": [
+    {
+      "00AA4464EAA6289C61999646549ECE48": "SNES-Super Famicom/The Humans/The Humans.sfc"
+    }
+  ],
+  "372": [
+    {
+      "BEB9FD851586AF3AD5172D07AE1A9103": "SNES-Super Famicom/The Adventures of Tintin - Prisoners of the Sun/The Adventures of Tintin Prisoners of the Sun.sfc"
+    }
+  ],
+  "952": [
+    {
+      "FA3C211A2F115CCF90518ED91097B395": "SNES-Super Famicom/The Itchy & Scratchy Game/The Itchy & Scratchy Game.sfc"
+    }
+  ],
+  "23220": [
+    {
+      "D07C40904845786944D8DAC3EC327E3B": "SNES-Super Famicom/The Irem Skins Game/The Irem Skins Game.sfc"
+    }
+  ],
+  "3184": [
+    {
+      "C72A0D2030B6B9CDFE94D64B75753DD7": "SNES-Super Famicom/The Lawnmower Man/The Lawnmower Man.sfc"
+    }
+  ],
+  "15665": [
+    {
+      "06E616E05363FB24D54409D12CDA7A35": "SNES-Super Famicom/The Ignition Factor/The Ignition Factor.sfc"
+    }
+  ],
+  "16555": [
+    {
+      "79D5478811AF9E29744FF3366F6A4E32": "SNES-Super Famicom/The Ren & Stimpy Show - Fire Dogs/The Ren & Stimpy Show Fire Dogs.sfc"
+    }
+  ],
+  "16670": [
+    {
+      "9917261EF54D9FB42048A9EEF57D1EE3": "SNES-Super Famicom/The Peace Keepers/The Peace Keepers.sfc"
+    }
+  ],
+  "994": [
+    {
+      "F5A980DA5FCCDAACADE484744FB6C8A7": "SNES-Super Famicom/The Ren & Stimpy Show - Buckaroo$!/The Ren & Stimpy Show Buckaroo$!.sfc"
+    }
+  ],
+  "3542": [
+    {
+      "5E2C747B0B106DF325E3D5904DB66615": "SNES-Super Famicom/The Smurfs 2 - The Smurfs Travel the World/The Smurfs 2 The Smurfs Travel the World.sfc"
+    }
+  ],
+  "1124": [
+    {
+      "ED49865EBE805577613453317572F5BF": "SNES-Super Famicom/The Ren & Stimpy Show - Time Warp/The Ren & Stimpy Show Time Warp.sfc"
+    }
+  ],
+  "1258": [
+    {
+      "44EA32A5A4E5600282A16B094641CE07": "SNES-Super Famicom/The Terminator/The Terminator.sfc"
+    }
+  ],
+  "3907": [
+    {
+      "B1A4A4696E579168D5B1B6E2C8BA8440": "SNES-Super Famicom/Theme Park/Theme Park.sfc"
+    }
+  ],
+  "1263": [
+    {
+      "B8249A26BFEDEB4C723CC021C23F2652": "SNES-Super Famicom/Thunder Spirits/Thunder Spirits.sfc"
+    }
+  ],
+  "23527": [
+    {
+      "5010E81AED2A0D258D1DE11D0B16725B": "SNES-Super Famicom/The Super Aquatic Games Starring the Aquabats/The Super Aquatic Games Starring the Aquabats.sfc"
+    }
+  ],
+  "23634": [
+    {
+      "7BBA0629BB668EDAC3692CAFFCA4A638": "SNES-Super Famicom/Time Slip/Time Slip.sfc"
+    }
+  ],
+  "1265": [
+    {
+      "3C5CD507217A032BBE99EB01A2AEE824": "SNES-Super Famicom/Timecop/Timecop.sfc"
+    }
+  ],
+  "1297": [
+    {
+      "1298DD0E409A13863EA444880F635E60": "SNES-Super Famicom/The Untouchables/The Untouchables.sfc"
+    }
+  ],
+  "1136": [
+    {
+      "1A564ACC13BCF290284C829095A396A1": "SNES-Super Famicom/The Rocketeer/The Rocketeer.sfc"
+    }
+  ],
+  "1272": [
+    {
+      "CE4C0781255C881E57FA370ECFFB776F": "SNES-Super Famicom/TKO Super Championship Boxing/TKO Super Championship Boxing.sfc"
+    }
+  ],
+  "1267": [
+    {
+      "ADA1ADBF0155EA67FD25A9C88645180A": "SNES-Super Famicom/Time Trax/Time Trax.sfc"
+    }
+  ],
+  "23636": [
+    {
+      "BC1ECC206489D59D9AC247127C6ED546": "SNES-Super Famicom/TNN Bass Tournament of Champions/TNN Bass Tournament of Champions.sfc"
+    }
+  ],
+  "23641": [
+    {
+      "3D37DCACE45DF8926E61E98ACA5EECEC": "SNES-Super Famicom/Tommy Moe's Winter Extreme - Skiing and Snowboarding/Tommy Moe's Winter Extreme - Skiing and Snowboarding.sfc"
+    }
+  ],
+  "23642": [
+    {
+      "EEFC344B7455835E4DC4D8CDBD26AB79": "SNES-Super Famicom/Tony Meola's Sidekicks Soccer/Tony Meola's Sidekicks Soccer.sfc"
+    }
+  ],
+  "1279": [
+    {
+      "4A781D38BCF6BDC21336B98D6FAEE664": "SNES-Super Famicom/Total Carnage/Total Carnage.sfc"
+    }
+  ],
+  "3350": [
+    {
+      "46FBDEBB1227B6068D7A44F03A0F04A4": "SNES-Super Famicom/The Pagemaster/The Pagemaster.sfc"
+    }
+  ],
+  "1281": [
+    {
+      "8B417009CEF92249FADAED884ECB5AC4": "SNES-Super Famicom/Troddlers/Troddlers.sfc"
+    }
+  ],
+  "23364": [
+    {
+      "0F262EE486A2E481D426148E4F9E26C6": "SNES-Super Famicom/True Golf Classics - Waialae Country Club/True Golf Classics Waialae Country Club.sfc"
+    }
+  ],
+  "23651": [
+    {
+      "64FFFF21336552D2DA953A6A464F2488": "SNES-Super Famicom/True Golf Classics - Pebble Beach Golf Links/True Golf Classics - Pebble Beach Golf Links.sfc"
+    }
+  ],
+  "23657": [
+    {
+      "3DFD2C576E5AD135A58D12E8197F1254": "SNES-Super Famicom/Turbo Toons/Turbo Toons.sfc"
+    }
+  ],
+  "23650": [
+    {
+      "71985780A2BF4C752CE95C76708F73BA": "SNES-Super Famicom/Troy Aikman NFL Football/Troy Aikman NFL Football.sfc"
+    }
+  ],
+  "1286": [
+    {
+      "FF5C2C53B4B82AFA4C3B960C9CC8AA95": "SNES-Super Famicom/Turn and Burn - No-Fly Zone/Turn and Burn No-Fly Zone.sfc"
+    }
+  ],
+  "1288": [
+    {
+      "27968DFCA9CBCA44B2D233083EC765EA": "SNES-Super Famicom/Ultima - Runes of Virtue II/Ultima Runes of Virtue II.sfc"
+    }
+  ],
+  "23653": [
+    {
+      "247A9452B95C71DFD0F4F08575585937": "SNES-Super Famicom/True Golf Classics - Wicked 18/True Golf Classics - Wicked 18.sfc"
+    }
+  ],
+  "1291": [
+    {
+      "FCC16838355A306851685E87EA5291E1": "SNES-Super Famicom/Ultimate Fighter/Ultimate Fighter.sfc"
+    }
+  ],
+  "1294": [
+    {
+      "39E2CAE94022E26CAE42CC1856430F20": "SNES-Super Famicom/Uncharted Waters/Uncharted Waters.sfc"
+    }
+  ],
+  "1299": [
+    {
+      "B8B521A743405AEA9E9C2CA9A5C77F9F": "SNES-Super Famicom/Utopia - The Creation of a Nation/Utopia The Creation of a Nation.sfc"
+    }
+  ],
+  "23010": [
+    {
+      "298DC54D7E9C0DBB338875F734CE4EDF": "SNES-Super Famicom/War 3010 - The Revolution/War 3010 - The Revolution.sfc"
+    }
+  ],
+  "1306": [
+    {
+      "F0B53E15D054BD3AB09B2C5DA1499276": "SNES-Super Famicom/Warlock/Warlock.sfc"
+    }
+  ],
+  "23672": [
+    {
+      "FC5719E33666B5BD73E317E3ADB75875": "SNES-Super Famicom/Wayne Gretzky and the NHLPA All-Stars/Wayne Gretzky and the NHLPA All-Stars.sfc"
+    }
+  ],
+  "1313": [
+    {
+      "674C9CE830025B4700928359B52F902C": "SNES-Super Famicom/Wheel of Fortune Deluxe!/Wheel of Fortune Deluxe!.sfc"
+    }
+  ],
+  "1307": [
+    {
+      "040E7265C0F6B33735BF63C315A15022": "SNES-Super Famicom/Warp Speed/Warp Speed.sfc"
+    }
+  ],
+  "1316": [
+    {
+      "23C8B0AEA8BC0DD0C03B252EAA98F8C6": "SNES-Super Famicom/Where in Time is Carmen Sandiego?/Where in Time is Carmen Sandiego.sfc"
+    }
+  ],
+  "23410": [
+    {
+      "B14B42CB2F7A472FCC87C1E77CA127D0": "SNES-Super Famicom/War 2410/War 2410.sfc"
+    }
+  ],
+  "1310": [
+    {
+      "9697253EAC2B9137D803271D47C402FB": "SNES-Super Famicom/WCW Super Brawl Wrestling/WCW Super Brawl Wrestling.sfc"
+    }
+  ],
+  "387": [
+    {
+      "67F764AFB3CD56CF3D96FB328353D511": "SNES-Super Famicom/Williams Arcade's Greatest Hits/Williams Arcade's Greatest Hits.sfc"
+    }
+  ],
+  "3989": [
+    {
+      "8A31C324BCA731A3F5614E66C371B165": "SNES-Super Famicom/Whizz/Whizz.sfc"
+    }
+  ],
+  "3849": [
+    {
+      "0B4B29E9BD2652510E642876DEA06016": "SNES-Super Famicom/WildC.A.T.S./WildC.A.T.S..sfc"
+    }
+  ],
+  "3967": [
+    {
+      "85038F8592B1BA565A6E44CDD1753E81": "SNES-Super Famicom/WildSnake/WildSnake.sfc"
+    }
+  ],
+  "8615": [
+    {
+      "14F3E38280BD12C6FBF90FD3A77C375F": "SNES-Super Famicom/Wings 2 - Aces High/Wings 2 Aces High.sfc"
+    }
+  ],
+  "23681": [
+    {
+      "7C06413E99C43B0EEB10201C8F10B80C": "SNES-Super Famicom/World Class Rugby/World Class Rugby.sfc"
+    }
+  ],
+  "23683": [
+    {
+      "969DF2D76DE8C0A36A13F3EB9D045035": "SNES-Super Famicom/World League Soccer/World League Soccer.sfc"
+    }
+  ],
+  "23680": [
+    {
+      "064890308850724BC7F1418FB201893C": "SNES-Super Famicom/Wordtris/Wordtris.sfc"
+    }
+  ],
+  "2942": [
+    {
+      "BCCD9673D678FD9072FD0836E6622A5B": "SNES-Super Famicom/World Soccer '94 - Road to Glory/World Soccer '94 Road to Glory.sfc"
+    }
+  ],
+  "3973": [
+    {
+      "5794995D6D7BB06BFC87FEC2F40CCC80": "SNES-Super Famicom/Winter Gold/Winter Gold.sfc"
+    }
+  ],
+  "1331": [
+    {
+      "868CA119EA2DE2A15E8ECECE66E23915": "SNES-Super Famicom/World Cup USA 94/World Cup USA 94.sfc"
+    }
+  ],
+  "1341": [
+    {
+      "A316475DFCA41B864B7BE021AFBCAD00": "SNES-Super Famicom/X-Zone/X-Zone.sfc"
+    }
+  ],
+  "23684": [
+    {
+      "205D25F1763B969A85A7B16C7F749737": "SNES-Super Famicom/World Masters Golf/World Masters Golf.sfc"
+    }
+  ],
+  "3988": [
+    {
+      "5B867100A2EE7619C55FF23F69BB4F51": "SNES-Super Famicom/Xak - The Art of Visual Stage/Xak The Art of Visual Stage.sfc"
+    }
+  ],
+  "1343": [
+    {
+      "BABBDCD3BE4F6B4806E129E0740AEFCE": "SNES-Super Famicom/X-Kaliber 2097/X-Kaliber 2097.sfc"
+    }
+  ],
+  "1342": [
+    {
+      "4369249D5F53FB9D70B1915CF533AF03": "SNES-Super Famicom/Xardion/Xardion.sfc"
+    }
+  ],
+  "1349": [
+    {
+      "C6990EB9E957568112E41439F054F0E3": "SNES-Super Famicom/Zool - Ninja of the Nth Dimension/Zool Ninja of the Nth Dimension.sfc"
+    }
+  ],
+  "23073": [
+    {
+      "710E19799985DAF3B474E5839B8FB1BF": "SNES-Super Famicom/~Prototype~ Congo - The Movie - Secret of Zinj/~Prototype~ Congo The Movie - Secret of Zinj.sfc"
+    }
+  ],
+  "23075": [
+    {
+      "04EA3633AB6FCC3268A259E35661724A": "SNES-Super Famicom/~Prototype~ Corn Buster/~Prototype~ Corn Buster.sfc"
+    }
+  ],
+  "1423": [
+    {
+      "D6338907994390837D6DBB8D3B99563F": "SNES-Super Famicom/~Prototype~ Apocalypse II/~Prototype~ Apocalypse II.sfc"
+    }
+  ],
+  "23129": [
+    {
+      "DAEA82FEE63F9F8B0892833CB538159A": "SNES-Super Famicom/~Prototype~ Firearm/~Prototype~ Firearm.sfc"
+    }
+  ],
+  "23116": [
+    {
+      "5CDC61E633335D5DBE3B45325CDC39C7": "SNES-Super Famicom/~Prototype~ Eurit/~Prototype~ Eurit.sfc"
+    }
+  ],
+  "9559": [
+    {
+      "A3705F0C8E23167994C72E6A411D75DD": "SNES-Super Famicom/~Prototype~ Lobo/~Prototype~ Lobo.sfc"
+    }
+  ],
+  "23130": [
+    {
+      "9A742DA05B50914F9F3C0AE64A877F28": "SNES-Super Famicom/~Prototype~ FireTeam Rogue/~Prototype~ FireTeam Rogue.sfc"
+    }
+  ],
+  "1028": [
+    {
+      "67E33DB27253C90FE9EDB9C5CFEC9DE9": "SNES-Super Famicom/~Prototype~ Mickey's Playtown Adventure - A Day of Discovery!/~Prototype~ Mickey's Playtown Adventure A Day of Discovery!.sfc"
+    }
+  ],
+  "23238": [
+    {
+      "ADA6DCA366A9C9CA0B108F0CED6B9824": "SNES-Super Famicom/~Prototype~ Jeff's Shoot'Em Up/~Prototype~ Jeff's Shoot'Em Up.sfc"
+    }
+  ],
+  "23448": [
+    {
+      "C03DDB0627A5D9AE94FD579B40295BEA": "SNES-Super Famicom/~Prototype~ RHI Roller Hockey '95/~Prototype~ RHI Roller Hockey '95.sfc"
+    }
+  ],
+  "23442": [
+    {
+      "5C58B54BF19FFEE86F5B6D53AACEE255": "SNES-Super Famicom/~Prototype~ Rap Basketball/~Prototype~ Rap Basketball.sfc"
+    }
+  ],
+  "23429": [
+    {
+      "893C87DB5ECBF8E90F734A610F1247E5": "SNES-Super Famicom/~Prototype~ Prime/~Prototype~ Prime.sfc"
+    }
+  ],
+  "23514": [
+    {
+      "88FBE1D0108B212E4A5E05659F68EE2E": "SNES-Super Famicom/~Prototype~ SpellCraft - Aspects of Valor/~Prototype~ SpellCraft Aspects of Valor.sfc"
+    }
+  ],
+  "23441": [
+    {
+      "F56C034933FE0613DBA01C3A8B7AA1A5": "SNES-Super Famicom/~Prototype~ Rally - The Final Round of the World Rally Championship/~Prototype~ Rally The Final Round of the World Rally Championship.sfc"
+    }
+  ],
+  "23552": [
+    {
+      "594D25AB061E52409723F519D584C732": "SNES-Super Famicom/~Prototype~ Super Full Metal/~Prototype~ Super Full Metal.sfc"
+    }
+  ],
+  "23335": [
+    {
+      "FA5BFB92D0F9BD9C27190E4C5B36DB9D": "SNES-Super Famicom/~Prototype~ Mick & Mack as the Global Gladiators/~Prototype~ Mick & Mack as the Global Gladiators.sfc"
+    }
+  ],
+  "16128": [
+    {
+      "EB4EFFEE6BF3E97632B92768AB51FA1C": "SNES-Super Famicom/~Prototype~ Super Shadow of the Beast/~Prototype~ Super Shadow of the Beast.sfc"
+    }
+  ],
+  "3977": [
+    {
+      "79BEAB3732F99794A547984B6E986943": "SNES-Super Famicom/Wizardry VI - Bane of the Cosmic Forge/Wizardry VI Bane of the Cosmic Forge.smc"
+    }
+  ],
+  "23123": [
+    {
+      "A4F382CB15E82D0B26DB818A3935497D": "SNES-Super Famicom/~Prototype~ Falcon/~Prototype~ Falcon.sfc"
+    }
+  ],
+  "6237": [
+    {
+      "FB3B39407ACD0403D6A084B10DA6F082": "SNES-Super Famicom/~Prototype~ Steven Seagal Is the Final Option/~Prototype~ Steven Seagal Is the Final Option.sfc"
+    }
+  ],
+  "23616": [
+    {
+      "9E900182C2F01DDFB61901E058C0E5E1": "SNES-Super Famicom/~Prototype~ Sylvester and Tweety/~Prototype~ Sylvester and Tweety.sfc"
+    }
+  ],
+  "23349": [
+    {
+      "22B26FD5ACE3F2714E22BABC302C2DE9": "SNES-Super Famicom/~Prototype~ Muhammad Ali Heavyweight Boxing/~Prototype~ Muhammad Ali Heavyweight Boxing.sfc"
+    }
+  ],
+  "23666": [
+    {
+      "0A389E9A974727C7DA165BF030EA9FFB": "SNES-Super Famicom/~Prototype~ Universal Soldier/~Prototype~ Universal Soldier.sfc"
+    }
+  ],
+  "23426": [
+    {
+      "DA6C28B5D285C564F42712A914C6FC09": "SNES-Super Famicom/~Unlicensed~ Pinkie/~Unlicensed~ Pinkie.sfc"
+    }
+  ],
+  "23635": [
+    {
+      "15BF8DD13E3D155739F8103B8934CC80": "SNES-Super Famicom/~Prototype~ Tinhead/~Prototype~ Tinhead.sfc"
+    }
+  ],
+  "23622": [
+    {
+      "2A5B7B6DDD3B0516CABCC5645F452140": "SNES-Super Famicom/~Unlicensed~ Taiwan 16 Mahjong II - Horoscope Girls Edition/~Unlicensed~ Taiwan 16 Mahjong II - Horoscope Girls Edition.sfc"
+    }
+  ],
+  "7151": [
+    {
+      "CC0B93E2E08DDF3BD34A6504CE283041": "SNES-Super Famicom/~Prototype~ The Shadow/~Prototype~ The Shadow.sfc"
+    }
+  ],
+  "23283": [
+    {
+      "4546F1AE84CEBDAFC86B9487D01D319E": "SNES-Super Famicom/~Unlicensed~ The King of Fighters 2000/~Unlicensed~ The King of Fighters 2000.sfc"
+    }
+  ],
+  "27267": [
+    {
+      "38A956A46522869ABBE0608D55FA346F": "SNES-Super Famicom/~Prototype~ Wile E's Revenge | Road Runner 2/~Prototype~ Wile E's Revenge  Road Runner 2.sfc"
+    }
+  ],
+  "23469": [
+    {
+      "CAC6A874FC72D1DD4504372C4B222338": "SNES-Super Famicom/~Prototype~ Shadowhawk/~Prototype~ Shadowhawk.sfc"
+    }
+  ],
+  "23347": [
+    {
+      "F763C4C066CAFC151D9F65F8470DE488": "SNES-Super Famicom/~Unlicensed~ Mr. Bloppy Saves the World/~Unlicensed~ Mr. Bloppy Saves the World.sfc"
     }
   ]
 }
