@@ -432,6 +432,15 @@ class MSXURLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/msx_source_override.json"
 
 
+class AmstradCPCURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/amstradcpc_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Amstrad CPC"
+    OVERRIDE_FILE = "Data/amstradcpc_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -471,6 +480,7 @@ class URLGeneratorFactory:
         Sega32XURLGenerator(),
         NeoGeoPocketURLGenerator(),
         MSXURLGenerator(),
+        AmstradCPCURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -611,6 +621,10 @@ if __name__ == "__main__":  # pragma: no cover
     ) == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
         "Championship%20Rally%20%20Exciting%20Rally.nes"
+    )
+
+    assert URLGeneratorFactory.generate_url("Amstrad CPC/Ikari Warriors/Ikari Warriors (UK) (1986) [a3].zip") == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/Ikari%20Warriors.dsk"
     )
 
     print("url_factory smoke check: OK")
