@@ -74357,6 +74357,54 @@
       "title": "~Homebrew~ Super Pac-Man",
       "image_icon": "https://media.retroachievements.org/Images/112889.png",
       "achievements": 13
+    },
+    "11490": {
+      "id": 11490,
+      "title": "Bill & Ted's Excellent Adventure",
+      "image_icon": "https://media.retroachievements.org/Images/108236.png",
+      "achievements": 22
+    },
+    "11235": {
+      "id": 11235,
+      "title": "Block Out",
+      "image_icon": "https://media.retroachievements.org/Images/092011.png",
+      "achievements": 11
+    },
+    "11494": {
+      "id": 11494,
+      "title": "Gates of Zendocon",
+      "image_icon": "https://media.retroachievements.org/Images/118440.png",
+      "achievements": 19
+    },
+    "10201": {
+      "id": 10201,
+      "title": "Ishidō: The Way of Stones",
+      "image_icon": "https://media.retroachievements.org/Images/122632.png",
+      "achievements": 7
+    },
+    "10242": {
+      "id": 10242,
+      "title": "Lexis",
+      "image_icon": "https://media.retroachievements.org/Images/092076.png",
+      "achievements": 18
+    },
+    "10637": {
+      "id": 10637,
+      "title": "Ninja Gaiden",
+      "image_icon": "https://media.retroachievements.org/Images/102827.png",
+      "achievements": 17
+    },
+    "25884": {
+      "id": 25884,
+      "title": "Rampart",
+      "image_icon": "https://media.retroachievements.org/Images/091347.png",
+      "achievements": 12
+    },
+    "26382": {
+      "id": 26382,
+      "title": "Tournament Cyberball",
+      "image_icon": "https://media.retroachievements.org/Images/092153.png",
+      "achievements": 12
     }
   },
   "recognized_hashes": [

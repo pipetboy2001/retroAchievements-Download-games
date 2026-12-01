@@ -808,4 +808,8 @@ if __name__ == "__main__":  # pragma: no cover
         "https://archive.org/download/"
     )
 
+    assert URLGeneratorFactory.generate_url("Atari Lynx/Baseball Heroes/Baseball Heroes (USA, Europe).zip").startswith(
+        "https://archive.org/download/"
+    )
+
     print("url_factory smoke check: OK")
