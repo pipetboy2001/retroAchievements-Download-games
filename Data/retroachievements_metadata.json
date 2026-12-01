@@ -68711,6 +68711,990 @@
       "title": "Zool: Ninja of the Nth Dimension",
       "image_icon": "https://media.retroachievements.org/Images/000001.png",
       "achievements": 0
+    },
+    "7178": {
+      "id": 7178,
+      "title": "21 Emon: Mezase Hotel Ou!!",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2151": {
+      "id": 2151,
+      "title": "After Burner II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2146": {
+      "id": 2146,
+      "title": "Aoi Blink",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33530": {
+      "id": 33530,
+      "title": "All Star Power League",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18736": {
+      "id": 18736,
+      "title": "Armed F",
+      "image_icon": "https://media.retroachievements.org/Images/086393.png",
+      "achievements": 0
+    },
+    "7801": {
+      "id": 7801,
+      "title": "Atomic Robo-Kid Special",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13664": {
+      "id": 13664,
+      "title": "Bari Bari Densetsu",
+      "image_icon": "https://media.retroachievements.org/Images/077890.png",
+      "achievements": 0
+    },
+    "13663": {
+      "id": 13663,
+      "title": "Artist Tool",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13665": {
+      "id": 13665,
+      "title": "Barunba",
+      "image_icon": "https://media.retroachievements.org/Images/104288.png",
+      "achievements": 0
+    },
+    "13667": {
+      "id": 13667,
+      "title": "Benkei Gaiden",
+      "image_icon": "https://media.retroachievements.org/Images/073797.png",
+      "achievements": 0
+    },
+    "8472": {
+      "id": 8472,
+      "title": "Battle Lode Runner",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13671": {
+      "id": 13671,
+      "title": "Bouken Danshaku Don: The Lost Sunheart",
+      "image_icon": "https://media.retroachievements.org/Images/104286.png",
+      "achievements": 0
+    },
+    "13672": {
+      "id": 13672,
+      "title": "Break In",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2282": {
+      "id": 2282,
+      "title": "Bravoman",
+      "image_icon": "https://media.retroachievements.org/Images/071973.png",
+      "achievements": 0
+    },
+    "13673": {
+      "id": 13673,
+      "title": "Bullfight Ring no Hasha",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13236": {
+      "id": 13236,
+      "title": "Busou Keiji: Cyber Cross",
+      "image_icon": "https://media.retroachievements.org/Images/091096.png",
+      "achievements": 0
+    },
+    "22749": {
+      "id": 22749,
+      "title": "Chikudenya Toubei: Kubikiri Yakata Yori",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16393": {
+      "id": 16393,
+      "title": "Circus Lido",
+      "image_icon": "https://media.retroachievements.org/Images/086396.png",
+      "achievements": 0
+    },
+    "33534": {
+      "id": 33534,
+      "title": "Chibi Maruko-chan - Quiz de Piihyara",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "12906": {
+      "id": 12906,
+      "title": "Bubblegum Crash! Knight Sabers 2034",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22748": {
+      "id": 22748,
+      "title": "Champion Wrestler",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9171": {
+      "id": 9171,
+      "title": "City Hunter",
+      "image_icon": "https://media.retroachievements.org/Images/100923.png",
+      "achievements": 18
+    },
+    "5206": {
+      "id": 5206,
+      "title": "Cross Wiber: Cyber Combat Police",
+      "image_icon": "https://media.retroachievements.org/Images/104285.png",
+      "achievements": 0
+    },
+    "13675": {
+      "id": 13675,
+      "title": "Cyber Knight",
+      "image_icon": "https://media.retroachievements.org/Images/071975.png",
+      "achievements": 0
+    },
+    "22752": {
+      "id": 22752,
+      "title": "Daichi-kun Crisis: Do Natural",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18738": {
+      "id": 18738,
+      "title": "Daisenpuu",
+      "image_icon": "https://media.retroachievements.org/Images/104302.png",
+      "achievements": 0
+    },
+    "16969": {
+      "id": 16969,
+      "title": "Davis Cup Tennis",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22751": {
+      "id": 22751,
+      "title": "Cyber Dodge",
+      "image_icon": "https://media.retroachievements.org/Images/159203.png",
+      "achievements": 21
+    },
+    "2286": {
+      "id": 2286,
+      "title": "Cratermaze",
+      "image_icon": "https://media.retroachievements.org/Images/091809.png",
+      "achievements": 21
+    },
+    "22753": {
+      "id": 22753,
+      "title": "Digital Champ: Battle Boxing",
+      "image_icon": "https://media.retroachievements.org/Images/086397.png",
+      "achievements": 11
+    },
+    "18338": {
+      "id": 18338,
+      "title": "Detana!! TwinBee",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9271": {
+      "id": 9271,
+      "title": "Darius Plus",
+      "image_icon": "https://media.retroachievements.org/Images/104284.png",
+      "achievements": 0
+    },
+    "22755": {
+      "id": 22755,
+      "title": "Don Doko Don!",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22758": {
+      "id": 22758,
+      "title": "F-1 Dream",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13281": {
+      "id": 13281,
+      "title": "Eternal City: Toshi Tenso Keikaku",
+      "image_icon": "https://media.retroachievements.org/Images/019204.png",
+      "achievements": 0
+    },
+    "19166": {
+      "id": 19166,
+      "title": "F1 Circus '91",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22760": {
+      "id": 22760,
+      "title": "F1 Triple Battle",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22759": {
+      "id": 22759,
+      "title": "F-1 Pilot: You're King of Kings",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2296": {
+      "id": 2296,
+      "title": "Fantasy Zone",
+      "image_icon": "https://media.retroachievements.org/Images/104305.png",
+      "achievements": 0
+    },
+    "18739": {
+      "id": 18739,
+      "title": "Final Blaster",
+      "image_icon": "https://media.retroachievements.org/Images/071977.png",
+      "achievements": 0
+    },
+    "22761": {
+      "id": 22761,
+      "title": "Fighting Run",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "14925": {
+      "id": 14925,
+      "title": "Fire Pro Wrestling 3: Legend Bout",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "19165": {
+      "id": 19165,
+      "title": "F1 Circus",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22762": {
+      "id": 22762,
+      "title": "Formation Soccer: Human Cup '90",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22764": {
+      "id": 22764,
+      "title": "Ganbare! Golf Boys",
+      "image_icon": "https://media.retroachievements.org/Images/171447.png",
+      "achievements": 0
+    },
+    "11641": {
+      "id": 11641,
+      "title": "Fire Pro Wrestling: Combination Tag",
+      "image_icon": "https://media.retroachievements.org/Images/102988.png",
+      "achievements": 0
+    },
+    "22763": {
+      "id": 22763,
+      "title": "Formation Soccer: On J League",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "14216": {
+      "id": 14216,
+      "title": "Gai Flame",
+      "image_icon": "https://media.retroachievements.org/Images/086400.png",
+      "achievements": 0
+    },
+    "14923": {
+      "id": 14923,
+      "title": "Fire Pro Wrestling: 2nd Bout",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22767": {
+      "id": 22767,
+      "title": "Hatris",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2410": {
+      "id": 2410,
+      "title": "Gunboat",
+      "image_icon": "https://media.retroachievements.org/Images/071978.png",
+      "achievements": 0
+    },
+    "19167": {
+      "id": 19167,
+      "title": "F1 Circus '92: The Speed of Sound",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22768": {
+      "id": 22768,
+      "title": "Hisou Kihei X-SERD",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22766": {
+      "id": 22766,
+      "title": "Hanii on the Road",
+      "image_icon": "https://media.retroachievements.org/Images/173568.png",
+      "achievements": 0
+    },
+    "22769": {
+      "id": 22769,
+      "title": "Honoo no Toukyuuji: Dodge Danpei",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8502": {
+      "id": 8502,
+      "title": "Image Fight",
+      "image_icon": "https://media.retroachievements.org/Images/071979.png",
+      "achievements": 0
+    },
+    "2323": {
+      "id": 2323,
+      "title": "Hyper Dyne Side Arms",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18740": {
+      "id": 18740,
+      "title": "Hana Taaka Daka!",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "12666": {
+      "id": 12666,
+      "title": "Jigoku Meguri",
+      "image_icon": "https://media.retroachievements.org/Images/079006.png",
+      "achievements": 0
+    },
+    "22080": {
+      "id": 22080,
+      "title": "Jack Nicklaus' Turbo Golf",
+      "image_icon": "https://media.retroachievements.org/Images/152913.png",
+      "achievements": 0
+    },
+    "18742": {
+      "id": 18742,
+      "title": "Heavy Unit",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2300": {
+      "id": 2300,
+      "title": "Impossamole",
+      "image_icon": "https://media.retroachievements.org/Images/026048.png",
+      "achievements": 0
+    },
+    "22770": {
+      "id": 22770,
+      "title": "J.League Greatest Eleven",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "5912": {
+      "id": 5912,
+      "title": "Jaseiken Necromancer",
+      "image_icon": "https://media.retroachievements.org/Images/089009.png",
+      "achievements": 0
+    },
+    "7885": {
+      "id": 7885,
+      "title": "Kaizou Choujin Shubibinman",
+      "image_icon": "https://media.retroachievements.org/Images/078993.png",
+      "achievements": 0
+    },
+    "2302": {
+      "id": 2302,
+      "title": "Klax",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22772": {
+      "id": 22772,
+      "title": "Jinmu Denshou",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "12849": {
+      "id": 12849,
+      "title": "Knight Rider Special",
+      "image_icon": "https://media.retroachievements.org/Images/078968.png",
+      "achievements": 0
+    },
+    "7053": {
+      "id": 7053,
+      "title": "Kattobi! Takuhai-kun",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22774": {
+      "id": 22774,
+      "title": "Kore ga Pro Yakyuu '90",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16970": {
+      "id": 16970,
+      "title": "King of Casino",
+      "image_icon": "https://media.retroachievements.org/Images/086401.png",
+      "achievements": 0
+    },
+    "28591": {
+      "id": 28591,
+      "title": "Mahjong Gokuu Special",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33545": {
+      "id": 33545,
+      "title": "Mahjong Haouden - Kaiser's Quest",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "14217": {
+      "id": 14217,
+      "title": "Lode Runner: Lost Labyrinth",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22773": {
+      "id": 22773,
+      "title": "Kore ga Pro Yakyuu '89",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33544": {
+      "id": 33544,
+      "title": "Mahjong Gakuen - Touma Soushirou Toujou",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33546": {
+      "id": 33546,
+      "title": "Mahjong Shikaku Retsuden - Mahjong Wars",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8718": {
+      "id": 8718,
+      "title": "Maison Ikkoku: Omoide no Photograph",
+      "image_icon": "https://media.retroachievements.org/Images/106962.png",
+      "achievements": 0
+    },
+    "17334": {
+      "id": 17334,
+      "title": "Mizubaku Daibouken",
+      "image_icon": "https://media.retroachievements.org/Images/096721.png",
+      "achievements": 0
+    },
+    "22779": {
+      "id": 22779,
+      "title": "Momotarou Densetsu II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22778": {
+      "id": 22778,
+      "title": "Momotarou Densetsu Gaiden: Dai-1-shuu",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22781": {
+      "id": 22781,
+      "title": "Momotarou Densetsu Turbo",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "6668": {
+      "id": 6668,
+      "title": "Momotarou Katsugeki",
+      "image_icon": "https://media.retroachievements.org/Images/070909.png",
+      "achievements": 0
+    },
+    "29028": {
+      "id": 29028,
+      "title": "Maniac Pro Wres: Asu e no Tatakai",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22782": {
+      "id": 22782,
+      "title": "Morita Shougi PC",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18744": {
+      "id": 18744,
+      "title": "Mr. Heli no Daibouken",
+      "image_icon": "https://media.retroachievements.org/Images/104128.png",
+      "achievements": 0
+    },
+    "22783": {
+      "id": 22783,
+      "title": "Moto Roader II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "15586": {
+      "id": 15586,
+      "title": "Nekketsu Koukou Dodgeball-bu: PC Soccer-hen",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "15585": {
+      "id": 15585,
+      "title": "Nekketsu Koukou Dodgeball-bu: PC Bangai-hen",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "30069": {
+      "id": 30069,
+      "title": "Monster Pro Wres",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22784": {
+      "id": 22784,
+      "title": "Naxat Open",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22787": {
+      "id": 22787,
+      "title": "Necros no Yousai",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22789": {
+      "id": 22789,
+      "title": "NHK Okaasan to Issho: Niko Niko Pun",
+      "image_icon": "https://media.retroachievements.org/Images/124778.png",
+      "achievements": 14
+    },
+    "22785": {
+      "id": 22785,
+      "title": "Naxat Stadium",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22786": {
+      "id": 22786,
+      "title": "Nazo no Mascarade",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22788": {
+      "id": 22788,
+      "title": "NHK Taiga Drama: Taiheiki",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22300": {
+      "id": 22300,
+      "title": "Out Live",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "8660": {
+      "id": 8660,
+      "title": "Operation Wolf",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18746": {
+      "id": 18746,
+      "title": "P-47 - The Freedom Fighter",
+      "image_icon": "https://media.retroachievements.org/Images/104398.png",
+      "achievements": 0
+    },
+    "18745": {
+      "id": 18745,
+      "title": "Override",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22792": {
+      "id": 22792,
+      "title": "Power Drift",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22791": {
+      "id": 22791,
+      "title": "Populous",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22790": {
+      "id": 22790,
+      "title": "Obocchama-kun",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22799": {
+      "id": 22799,
+      "title": "Power Eleven",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22793": {
+      "id": 22793,
+      "title": "Power League 4",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "28013": {
+      "id": 28013,
+      "title": "Power Tennis",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "28210": {
+      "id": 28210,
+      "title": "Pachio-kun: Juuban Shoubu",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33557": {
+      "id": 33557,
+      "title": "Pro Yakyuu World Stadium '91",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "28255": {
+      "id": 28255,
+      "title": "Pro Yakyuu World Stadium",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22797": {
+      "id": 22797,
+      "title": "Power League III",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18748": {
+      "id": 18748,
+      "title": "Psycho Chaser",
+      "image_icon": "https://media.retroachievements.org/Images/082731.png",
+      "achievements": 0
+    },
+    "22798": {
+      "id": 22798,
+      "title": "Puzznic",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22795": {
+      "id": 22795,
+      "title": "Power League '93",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22796": {
+      "id": 22796,
+      "title": "Power League II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22794": {
+      "id": 22794,
+      "title": "Power League 5",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13661": {
+      "id": 13661,
+      "title": "S.C.I.: Special Criminal Investigation",
+      "image_icon": "https://media.retroachievements.org/Images/021534.png",
+      "achievements": 0
+    },
+    "22801": {
+      "id": 22801,
+      "title": "Sadakichi Seven: Hideyoshi no Ougon",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "28012": {
+      "id": 28012,
+      "title": "Sengoku Mahjong",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22802": {
+      "id": 22802,
+      "title": "Sekigahara",
+      "image_icon": "https://media.retroachievements.org/Images/073660.png",
+      "achievements": 0
+    },
+    "33550": {
+      "id": 33550,
+      "title": "Ryuukyuu",
+      "image_icon": "https://media.retroachievements.org/Images/124625.png",
+      "achievements": 0
+    },
+    "12643": {
+      "id": 12643,
+      "title": "Skweek",
+      "image_icon": "https://media.retroachievements.org/Images/086501.png",
+      "achievements": 0
+    },
+    "22803": {
+      "id": 22803,
+      "title": "Shougi Shodan Icchokusen",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "9445": {
+      "id": 9445,
+      "title": "Rastan Saga II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22804": {
+      "id": 22804,
+      "title": "Shougi Shoshinsha Muyou",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22805": {
+      "id": 22805,
+      "title": "Sindibad: Chitei no Daimakyuu",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18749": {
+      "id": 18749,
+      "title": "Rock-On",
+      "image_icon": "https://media.retroachievements.org/Images/086500.png",
+      "achievements": 0
+    },
+    "2325": {
+      "id": 2325,
+      "title": "Sinistron",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22806": {
+      "id": 22806,
+      "title": "Spin Pair",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13129": {
+      "id": 13129,
+      "title": "Space Invaders: Fukkatsu no Hi",
+      "image_icon": "https://media.retroachievements.org/Images/077916.png",
+      "achievements": 0
+    },
+    "22807": {
+      "id": 22807,
+      "title": "Spiral Wave",
+      "image_icon": "https://media.retroachievements.org/Images/089523.png",
+      "achievements": 0
+    },
+    "12490": {
+      "id": 12490,
+      "title": "Super Metal Crusher",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22800": {
+      "id": 22800,
+      "title": "Racing Damashii",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22808": {
+      "id": 22808,
+      "title": "Stratego",
+      "image_icon": "https://media.retroachievements.org/Images/103630.png",
+      "achievements": 0
+    },
+    "22810": {
+      "id": 22810,
+      "title": "Takeda Shingen",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18735": {
+      "id": 18735,
+      "title": "Tatsujin",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22780": {
+      "id": 22780,
+      "title": "Super Momotarou Dentetsu",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "12506": {
+      "id": 12506,
+      "title": "Terra Cresta II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22809": {
+      "id": 22809,
+      "title": "Susanoou Densetsu",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "14220": {
+      "id": 14220,
+      "title": "Thunder Blade",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18750": {
+      "id": 18750,
+      "title": "Tenseiryuu: Saint Dragon",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22812": {
+      "id": 22812,
+      "title": "Titan",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2332": {
+      "id": 2332,
+      "title": "Tiger Road",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2333": {
+      "id": 2333,
+      "title": "Time Cruise",
+      "image_icon": "https://media.retroachievements.org/Images/103436.png",
+      "achievements": 0
+    },
+    "22813": {
+      "id": 22813,
+      "title": "Tsuppari Oozumou: Heisei Ban",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "14639": {
+      "id": 14639,
+      "title": "Super Momotarou Dentetsu II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "2337": {
+      "id": 2337,
+      "title": "Veigues: Tactical Gladiator",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22814": {
+      "id": 22814,
+      "title": "Tsuru Teruhito no Jissen Kabushiki Bai Bai Game",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "18751": {
+      "id": 18751,
+      "title": "Toy Shop Boys",
+      "image_icon": "https://media.retroachievements.org/Images/086505.png",
+      "achievements": 0
+    },
+    "18752": {
+      "id": 18752,
+      "title": "W-Ring: The Double Rings",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "30743": {
+      "id": 30743,
+      "title": "Wai Wai Mahjong: Yukai na Janyuu-tachi",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "21968": {
+      "id": 21968,
+      "title": "Winning Shot",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33555": {
+      "id": 33555,
+      "title": "World Circuit",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22817": {
+      "id": 22817,
+      "title": "You-You Jinsei",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13130": {
+      "id": 13130,
+      "title": "Xevious: Fardraut Saga",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22819": {
+      "id": 22819,
+      "title": "Zipang",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13670": {
+      "id": 13670,
+      "title": "~Unlicensed~ Bodycon Quest II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33539": {
+      "id": 33539,
+      "title": "~Unlicensed~ Idol Hanafuda Fan Club",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33556": {
+      "id": 33556,
+      "title": "~Unlicensed~ PC Pachi-Slot: Idol Gambler",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22816": {
+      "id": 22816,
+      "title": "World Jockey",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33542": {
+      "id": 33542,
+      "title": "~Unlicensed~ Kyuukyoku Mahjong II - Super Idol Graphic",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13666": {
+      "id": 13666,
+      "title": "~Unlicensed~ AV Poker: World Gambler",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33549": {
+      "id": 33549,
+      "title": "~Unlicensed~ Quiz Toukou Shashin",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "33541": {
+      "id": 33541,
+      "title": "~Unlicensed~ Kyuukyoku Mahjong - Idol Graphic",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22815": {
+      "id": 22815,
+      "title": "Wallaby!!: Usagi no Kuni no Kangaroo Race",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
     }
   },
   "recognized_hashes": [

@@ -386,6 +386,16 @@ class GameGearURLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/gamegear_source_override.json"
 
 
+class PCEngineURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio -- todo PC Engine/TurboGrafx-16 caia en
+    BASE_URL (v5), access-restricted-item. Fuente: ver
+    Data/pcengine_source_override.json (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "PC Engine-TurboGrafx-16"
+    OVERRIDE_FILE = "Data/pcengine_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -420,6 +430,7 @@ class URLGeneratorFactory:
         GameBoyColorURLGenerator(),
         GameBoyURLGenerator(),
         GameGearURLGenerator(),
+        PCEngineURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -531,6 +542,10 @@ if __name__ == "__main__":  # pragma: no cover
     assert (
         URLGeneratorFactory.generate_url("Game Gear/5 in One FunPak/5 in One FunPak.gg")
         == "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/5%20in%20One%20FunPak.gg"
+    )
+
+    assert URLGeneratorFactory.generate_url("PC Engine-TurboGrafx-16/1943 Kai/1943 Kai (J) [a1].zip") == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/1943%20Kai.pce"
     )
 
     print("url_factory smoke check: OK")
