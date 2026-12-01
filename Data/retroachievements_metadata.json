@@ -23004,6 +23004,12 @@
       "image_icon": "https://media.retroachievements.org/Images/037229.png",
       "achievements": 23
     },
+    "10471": {
+      "id": 10471,
+      "title": "~Hack~ The Legend of Banjo-Kazooie: The Bear Waker Deluxe",
+      "image_icon": "https://media.retroachievements.org/Images/128079.png",
+      "achievements": 12
+    },
     "10472": {
       "id": 10472,
       "title": "Penguin-kun Wars 2",
@@ -33498,6 +33504,12 @@
       "image_icon": "https://media.retroachievements.org/Images/037178.png",
       "achievements": 33
     },
+    "15964": {
+      "id": 15964,
+      "title": "~Hack~ Smash Remix",
+      "image_icon": "https://media.retroachievements.org/Images/121623.png",
+      "achievements": 201
+    },
     "15967": {
       "id": 15967,
       "title": "~Hack~ The Legend of Zelda: Link's Shadow",
@@ -38339,6 +38351,12 @@
       "title": "Ys IV: Mask of the Sun [Subset - Bonus]",
       "image_icon": "https://media.retroachievements.org/Images/125342.png",
       "achievements": 10
+    },
+    "18278": {
+      "id": 18278,
+      "title": "~Hack~ Quest 64: Hard Mode",
+      "image_icon": "https://media.retroachievements.org/Images/059712.png",
+      "achievements": 69
     },
     "18279": {
       "id": 18279,
@@ -73409,6 +73427,204 @@
       "title": "~Unlicensed~ Whac-a-Critter | Mallet Legend",
       "image_icon": "https://media.retroachievements.org/Images/107505.png",
       "achievements": 8
+    },
+    "11546": {
+      "id": 11546,
+      "title": "Choro Q 64 2: Hachamecha Grand Prix Race",
+      "image_icon": "https://media.retroachievements.org/Images/033203.png",
+      "achievements": 0
+    },
+    "18135": {
+      "id": 18135,
+      "title": "~Prototype~ Doubutsu Banchou",
+      "image_icon": "https://media.retroachievements.org/Images/083627.png",
+      "achievements": 43
+    },
+    "22697": {
+      "id": 22697,
+      "title": "Diddy Kong Racing [Subset - Unorthodox Racing]",
+      "image_icon": "https://media.retroachievements.org/Images/107279.png",
+      "achievements": 94
+    },
+    "33406": {
+      "id": 33406,
+      "title": "Donkey Kong 64 [Subset - Glitch Showcase]",
+      "image_icon": "https://media.retroachievements.org/Images/110714.png",
+      "achievements": 38
+    },
+    "32798": {
+      "id": 32798,
+      "title": "Mario Kart 64 [Subset - Shortcuts]",
+      "image_icon": "https://media.retroachievements.org/Images/106281.png",
+      "achievements": 33
+    },
+    "34500": {
+      "id": 34500,
+      "title": "The Legend of Zelda: Majora's Mask [Subset - Glitch Showcase]",
+      "image_icon": "https://media.retroachievements.org/Images/118607.png",
+      "achievements": 72
+    },
+    "33643": {
+      "id": 33643,
+      "title": "Mario Kart 64 [Subset - Multiplayer]",
+      "image_icon": "https://media.retroachievements.org/Images/112670.png",
+      "achievements": 23
+    },
+    "33042": {
+      "id": 33042,
+      "title": "Mischief Makers [Subset - S-Ranks]",
+      "image_icon": "https://media.retroachievements.org/Images/108548.png",
+      "achievements": 52
+    },
+    "33050": {
+      "id": 33050,
+      "title": "Pokémon Snap [Subset - Perfect Picture]",
+      "image_icon": "https://media.retroachievements.org/Images/108721.png",
+      "achievements": 62
+    },
+    "33718": {
+      "id": 33718,
+      "title": "Quest 64 [Subset - Barbarian]",
+      "image_icon": "https://media.retroachievements.org/Images/113270.png",
+      "achievements": 8
+    },
+    "20395": {
+      "id": 20395,
+      "title": "~Prototype~ Viewpoint 2064",
+      "image_icon": "https://media.retroachievements.org/Images/129882.png",
+      "achievements": 0
+    },
+    "10927": {
+      "id": 10927,
+      "title": "Fushigi no Dungeon: Fuurai no Shiren 2 - Oni Shuurai! Shiren Jou!",
+      "image_icon": "https://media.retroachievements.org/Images/097089.png",
+      "achievements": 0
+    },
+    "10156": {
+      "id": 10156,
+      "title": "BattleTanx: Global Assault",
+      "image_icon": "https://media.retroachievements.org/Images/113927.png",
+      "achievements": 54
+    },
+    "10453": {
+      "id": 10453,
+      "title": "Blues Brothers 2000",
+      "image_icon": "https://media.retroachievements.org/Images/097046.png",
+      "achievements": 22
+    },
+    "27303": {
+      "id": 27303,
+      "title": "Super Smash Bros. [Subset - Targets and Platforms]",
+      "image_icon": "https://media.retroachievements.org/Images/115220.png",
+      "achievements": 56
+    },
+    "10326": {
+      "id": 10326,
+      "title": "Bust-A-Move '99",
+      "image_icon": "https://media.retroachievements.org/Images/097072.png",
+      "achievements": 143
+    },
+    "10869": {
+      "id": 10869,
+      "title": "Excitebike 64",
+      "image_icon": "https://media.retroachievements.org/Images/113320.png",
+      "achievements": 71
+    },
+    "10200": {
+      "id": 10200,
+      "title": "FIFA 98: Road to World Cup",
+      "image_icon": "https://media.retroachievements.org/Images/109633.png",
+      "achievements": 32
+    },
+    "10795": {
+      "id": 10795,
+      "title": "Iggy's Reckin' Balls",
+      "image_icon": "https://media.retroachievements.org/Images/121508.png",
+      "achievements": 60
+    },
+    "10165": {
+      "id": 10165,
+      "title": "Indiana Jones and the Infernal Machine",
+      "image_icon": "https://media.retroachievements.org/Images/099146.png",
+      "achievements": 77
+    },
+    "10476": {
+      "id": 10476,
+      "title": "Lode Runner 3-D",
+      "image_icon": "https://media.retroachievements.org/Images/097166.png",
+      "achievements": 39
+    },
+    "10487": {
+      "id": 10487,
+      "title": "MRC: Multi-Racing Championship",
+      "image_icon": "https://media.retroachievements.org/Images/097147.png",
+      "achievements": 25
+    },
+    "10393": {
+      "id": 10393,
+      "title": "Monster Truck Madness 64",
+      "image_icon": "https://media.retroachievements.org/Images/109809.png",
+      "achievements": 24
+    },
+    "10660": {
+      "id": 10660,
+      "title": "Paperboy",
+      "image_icon": "https://media.retroachievements.org/Images/069245.png",
+      "achievements": 88
+    },
+    "10875": {
+      "id": 10875,
+      "title": "Nightmare Creatures",
+      "image_icon": "https://media.retroachievements.org/Images/102074.png",
+      "achievements": 71
+    },
+    "10087": {
+      "id": 10087,
+      "title": "Rampage: World Tour",
+      "image_icon": "https://media.retroachievements.org/Images/072387.png",
+      "achievements": 33
+    },
+    "11514": {
+      "id": 11514,
+      "title": "Robotron 64",
+      "image_icon": "https://media.retroachievements.org/Images/078017.png",
+      "achievements": 31
+    },
+    "10430": {
+      "id": 10430,
+      "title": "Rugrats: Scavenger Hunt",
+      "image_icon": "https://media.retroachievements.org/Images/063753.png",
+      "achievements": 31
+    },
+    "10171": {
+      "id": 10171,
+      "title": "Tetris 64",
+      "image_icon": "https://media.retroachievements.org/Images/098365.png",
+      "achievements": 40
+    },
+    "10531": {
+      "id": 10531,
+      "title": "Wetrix",
+      "image_icon": "https://media.retroachievements.org/Images/025645.png",
+      "achievements": 40
+    },
+    "10131": {
+      "id": 10131,
+      "title": "Wonder Project J2: Koruro no Mori no Josette",
+      "image_icon": "https://media.retroachievements.org/Images/168195.png",
+      "achievements": 0
+    },
+    "10534": {
+      "id": 10534,
+      "title": "WWF Attitude",
+      "image_icon": "https://media.retroachievements.org/Images/083312.png",
+      "achievements": 37
+    },
+    "10091": {
+      "id": 10091,
+      "title": "World Driver Championship",
+      "image_icon": "https://media.retroachievements.org/Images/109508.png",
+      "achievements": 67
     }
   },
   "recognized_hashes": [
