@@ -69695,6 +69695,126 @@
       "title": "Wallaby!!: Usagi no Kuni no Kangaroo Race",
       "image_icon": "https://media.retroachievements.org/Images/000001.png",
       "achievements": 0
+    },
+    "13100": {
+      "id": 13100,
+      "title": "Air-Sea Battle",
+      "image_icon": "https://media.retroachievements.org/Images/101244.png",
+      "achievements": 28
+    },
+    "13017": {
+      "id": 13017,
+      "title": "Alien",
+      "image_icon": "https://media.retroachievements.org/Images/024672.png",
+      "achievements": 0
+    },
+    "16929": {
+      "id": 16929,
+      "title": "Adventures of TRON",
+      "image_icon": "https://media.retroachievements.org/Images/073011.png",
+      "achievements": 0
+    },
+    "16930": {
+      "id": 16930,
+      "title": "Airlock",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13313": {
+      "id": 13313,
+      "title": "Amidar",
+      "image_icon": "https://media.retroachievements.org/Images/023147.png",
+      "achievements": 0
+    },
+    "16932": {
+      "id": 16932,
+      "title": "Artillery Duel",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "16931": {
+      "id": 16931,
+      "title": "Armor Ambush",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "13018": {
+      "id": 13018,
+      "title": "Assault",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "12998": {
+      "id": 12998,
+      "title": "Astroblast",
+      "image_icon": "https://media.retroachievements.org/Images/080085.png",
+      "achievements": 0
+    },
+    "18691": {
+      "id": 18691,
+      "title": "Atari Video Cube",
+      "image_icon": "https://media.retroachievements.org/Images/116398.png",
+      "achievements": 10
+    },
+    "16933": {
+      "id": 16933,
+      "title": "Atlantis II",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "22520": {
+      "id": 22520,
+      "title": "~Homebrew~ Anguna",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "17740": {
+      "id": 17740,
+      "title": "~Prototype~ 3-D Genesis",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36687": {
+      "id": 36687,
+      "title": "~Prototype~ 3-D Ghost Attack",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36689": {
+      "id": 36689,
+      "title": "~Prototype~ Actionauts",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36688": {
+      "id": 36688,
+      "title": "~Prototype~ 3-D Havoc",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36690": {
+      "id": 36690,
+      "title": "~Prototype~ Alligator People",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "35098": {
+      "id": 35098,
+      "title": "~Prototype~ Atom Smasher",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "36508": {
+      "id": 36508,
+      "title": "~Unlicensed~ Astrowar",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
+    },
+    "20600": {
+      "id": 20600,
+      "title": "~Prototype~ Aquaventure",
+      "image_icon": "https://media.retroachievements.org/Images/000001.png",
+      "achievements": 0
     }
   },
   "recognized_hashes": [

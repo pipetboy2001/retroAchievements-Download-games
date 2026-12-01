@@ -396,6 +396,15 @@ class PCEngineURLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/pcengine_source_override.json"
 
 
+class Atari2600URLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/atari2600_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Atari 2600"
+    OVERRIDE_FILE = "Data/atari2600_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -431,6 +440,7 @@ class URLGeneratorFactory:
         GameBoyURLGenerator(),
         GameGearURLGenerator(),
         PCEngineURLGenerator(),
+        Atari2600URLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -546,6 +556,10 @@ if __name__ == "__main__":  # pragma: no cover
 
     assert URLGeneratorFactory.generate_url("PC Engine-TurboGrafx-16/1943 Kai/1943 Kai (J) [a1].zip") == (
         "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/1943%20Kai.pce"
+    )
+
+    assert URLGeneratorFactory.generate_url("Atari 2600/3-D Tic-Tac-Toe/3-D Tic-Tac-Toe (1978) (Atari) [!].zip") == (
+        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/3-D%20Tic-Tac-Toe.a26"
     )
 
     print("url_factory smoke check: OK")
