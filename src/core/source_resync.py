@@ -1,7 +1,7 @@
 """
-Resincroniza la fuente de descarga de una consola contra un item nuevo de
-archive.org, cuando el item viejo murio y el nuevo tiene una estructura de
-carpetas/nombres distinta.
+Resincroniza la fuente de descarga de una consola contra uno o varios items
+nuevos de archive.org, cuando el item viejo murio y el/los nuevo(s) tienen
+una estructura de carpetas/nombres distinta.
 
 No alcanza con comparar nombres de archivo (la nomenclatura puede diferir
 entre colecciones) ni con el MD5 que expone la metadata de archive.org (es
@@ -10,6 +10,12 @@ este script descarga cada candidato, lo descomprime, calcula el hash al
 estilo RetroAchievements sobre la ROM de adentro, y matchea contra los
 hashes que ya tenemos en Data/TamperMonkeyRetroachievements.json. Lo que no
 matchea queda listado aparte para resolver a mano.
+
+El override queda {rom_path: {"url": ..., "torrent": ...}} -- la URL final
+ya resuelta, no el nombre de archivo -- para poder acumular matches de
+varios items distintos sin que el URLGenerator necesite saber de cual vino
+cada uno. Cada corrida mezcla con lo que ya habia en el archivo: una fuente
+nueva nunca borra un match que otra fuente ya habia confirmado antes.
 """
 
 import hashlib
@@ -19,7 +25,7 @@ import os
 import sys
 import time
 import zipfile
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple, Union
 
 import requests
 
@@ -66,33 +72,49 @@ def _get_with_retries(url: str, **kwargs) -> requests.Response:
     raise RuntimeError(f"{url}: {last_error} (despues de {MAX_ATTEMPTS} intentos)")
 
 
-class SourceResync:
-    """Orquesta el resync de la fuente de descarga de una consola."""
+def item_download_url(item: str, filename: str) -> str:
+    """URL de descarga de un archivo suelto en la raiz de un item de archive.org."""
+    return f"https://archive.org/download/{item}/{requests.utils.quote(filename, safe='')}"
 
-    def __init__(self, console: str, item: str, label: str = None, header_modulus: int = 8192):
+
+def item_torrent_url(item: str) -> str:
+    """URL del .torrent que archive.org genera automaticamente por item."""
+    return f"https://archive.org/download/{item}/{item}_archive.torrent"
+
+
+class SourceResync:
+    """Orquesta el resync de la fuente de descarga de una consola contra uno
+    o varios items candidatos de archive.org."""
+
+    # Extensiones de ROM cruda que se hashean directo, sin descomprimir.
+    RAW_EXTENSIONS = (".pce", ".sgx", ".sfc", ".smc", ".nes", ".bin", ".gb", ".gbc", ".gba")
+
+    def __init__(self, console: str, item: Union[str, List[str]], label: str = None, header_modulus: int = 8192):
         # `console` puede ser una sola consola o varias separadas por coma
         # (ej: "TurboGrafx-16,PC Engine" -- dos valores distintos de
         # get_console_from_rom_path que en la practica son la misma
         # plataforma, por un merge viejo de datos con folders distintos).
         self.consoles = [c.strip() for c in console.split(",")]
-        self.item = item
-        self.base_url = f"https://archive.org/download/{item}/"
+        # Uno o varios items candidatos -- se prueban todos en una corrida y
+        # se mezclan los matches, nunca se pisan entre si.
+        self.items = [item] if isinstance(item, str) else list(item)
         file_label = (label or self.consoles[0]).lower().replace(" ", "_")
         self.override_file = f"Data/{file_label}_source_override.json"
         self.missing_file = f"Data/{file_label}_missing_sources.txt"
-        # Cache de resumen (hash por archivo ya calculado) -- el job puede
-        # tardar bastante (un archivo por request a archive.org) y cortarse
-        # a mitad de camino, esto evita perder el progreso ya hecho.
-        self.cache_file = f"Data/.{file_label}_hash_cache.json"
         self.header_modulus = header_modulus
 
-    # Extensiones de ROM cruda que se hashean directo, sin descomprimir.
-    RAW_EXTENSIONS = (".pce", ".sgx", ".sfc", ".smc", ".nes", ".bin", ".gb", ".gbc", ".gba")
+    def _cache_file_for(self, item: str) -> str:
+        # Cache de resumen (hash por archivo ya calculado) por item -- el
+        # job puede tardar bastante (un archivo por request a archive.org) y
+        # cortarse a mitad de camino, esto evita perder el progreso ya
+        # hecho. Por item, no por consola/label: si el mismo item ya se
+        # hasheo para otra corrida, no repite el trabajo.
+        return f"Data/.{item.replace('/', '_')}_hash_cache.json"
 
-    def _fetch_item_files(self) -> List[Tuple[str, int]]:
-        """Devuelve [(nombre, tamano)] de los archivos descargables del item
-        nuevo (.zip, o ROMs crudas sin comprimir)."""
-        response = _get_with_retries(f"https://archive.org/metadata/{self.item}")
+    def _fetch_item_files(self, item: str) -> List[Tuple[str, int]]:
+        """Devuelve [(nombre, tamano)] de los archivos descargables de `item`
+        (.zip, o ROMs crudas sin comprimir)."""
+        response = _get_with_retries(f"https://archive.org/metadata/{item}")
         data = response.json()
         return [
             (f["name"], int(f.get("size", 0)))
@@ -100,12 +122,12 @@ class SourceResync:
             if f.get("name", "").lower().endswith((".zip",) + self.RAW_EXTENSIONS)
         ]
 
-    def _hash_candidate(self, filename: str) -> str | None:
-        """Descarga un archivo del item nuevo y devuelve el hash estilo RA
-        de la ROM. Si es .zip, extrae el archivo mas grande de adentro;
-        si no, hashea el archivo tal cual (ya es la ROM cruda). None si
-        algo sale mal (zip corrupto, vacio, etc. -- se reporta y se sigue)."""
-        url = self.base_url + requests.utils.quote(filename, safe="")
+    def _hash_candidate(self, item: str, filename: str) -> Optional[str]:
+        """Descarga un archivo de `item` y devuelve el hash estilo RA de la
+        ROM. Si es .zip, extrae el archivo mas grande de adentro; si no, ya
+        es la ROM cruda. None si algo sale mal (zip corrupto, vacio, etc. --
+        se reporta y se sigue)."""
+        url = item_download_url(item, filename)
         try:
             content = _get_with_retries(url).content
             if filename.lower().endswith(".zip"):
@@ -129,68 +151,84 @@ class SourceResync:
             data = json.load(f)
         ours: Dict[str, str] = {}
         for game_id, versions in data.items():
-            for item in versions:
-                for hash_value, rom_path in item.items():
+            for entry in versions:
+                for hash_value, rom_path in entry.items():
                     if get_console_from_rom_path(rom_path) in self.consoles:
                         ours[hash_value.upper()] = rom_path
         return ours
 
+    def _load_existing_override(self) -> Dict[str, dict]:
+        try:
+            with open(self.override_file, encoding="utf-8") as f:
+                return json.load(f)
+        except (FileNotFoundError, json.JSONDecodeError):
+            return {}
+
     def run(self):
         consoles_label = ", ".join(self.consoles)
-        print(f"Resync de {consoles_label} contra el item '{self.item}' de archive.org...")
-
         our_hashes = self._load_our_hashes()
         print(f"{len(our_hashes)} hashes de {consoles_label} en nuestra base.")
 
-        files = self._fetch_item_files()
-        print(f"{len(files)} archivos en el item nuevo. Descargando y hasheando...")
+        # hash -> (item, filename) de todo lo encontrado en esta corrida, a
+        # traves de todos los items candidatos (se acumula, no se pisa).
+        found: Dict[str, Tuple[str, str]] = {}
 
-        # filename -> hash (o "" si no se pudo hashear), cacheado en disco por
-        # si el job se corta a mitad de camino -- al reiniciar, se saltea lo
-        # que ya esta en el cache en vez de volver a descargar todo.
-        cache: Dict[str, str] = {}
-        if os.path.exists(self.cache_file):
-            with open(self.cache_file, encoding="utf-8") as f:
-                cache = json.load(f)
-            print(f"Retomando desde cache: {len(cache)}/{len(files)} ya hasheados.")
+        for item in self.items:
+            print(f"\nResync contra el item '{item}' de archive.org...")
+            files = self._fetch_item_files(item)
+            print(f"{len(files)} archivos en el item. Descargando y hasheando...")
 
-        for i, (filename, _size) in enumerate(files, start=1):
-            if filename in cache:
-                continue
-            print(f"[{i}/{len(files)}] {_safe_console_text(filename)}")
-            h = self._hash_candidate(filename) or ""
-            cache[filename] = h
-            if i % 20 == 0:
-                with open(self.cache_file, "w", encoding="utf-8") as f:
-                    json.dump(cache, f)
+            cache_file = self._cache_file_for(item)
+            cache: Dict[str, str] = {}
+            if os.path.exists(cache_file):
+                with open(cache_file, encoding="utf-8") as f:
+                    cache = json.load(f)
+                print(f"Retomando desde cache: {len(cache)}/{len(files)} ya hasheados.")
 
-        with open(self.cache_file, "w", encoding="utf-8") as f:
-            json.dump(cache, f)
+            for i, (filename, _size) in enumerate(files, start=1):
+                if filename in cache:
+                    continue
+                print(f"[{i}/{len(files)}] {_safe_console_text(filename)}")
+                h = self._hash_candidate(item, filename) or ""
+                cache[filename] = h
+                if i % 20 == 0:
+                    with open(cache_file, "w", encoding="utf-8") as f:
+                        json.dump(cache, f)
 
-        self.write_outputs(cache, our_hashes, partial=False)
+            with open(cache_file, "w", encoding="utf-8") as f:
+                json.dump(cache, f)
 
-    def write_outputs(self, cache: Dict[str, str], our_hashes: Dict[str, str] = None, partial: bool = True):
-        """Arma override_file/missing_file a partir de lo que haya en el
-        cache en este momento. Se puede llamar con un cache a medio
-        terminar (partial=True) para tener un preview mientras el resync
-        completo sigue corriendo -- se reescribe igual al final con el
-        cache completo."""
+            for filename, h in cache.items():
+                if h:
+                    found[h.upper()] = (item, filename)
+
+            self.write_outputs(found, our_hashes, partial=True)
+
+        self.write_outputs(found, our_hashes, partial=False)
+
+    def write_outputs(self, found: Dict[str, Tuple[str, str]], our_hashes: Dict[str, str] = None, partial: bool = True):
+        """Arma override_file/missing_file mezclando lo que ya hubiera en el
+        override con los matches de esta corrida (`found`). Una fuente nueva
+        nunca borra lo que otra ya habia confirmado -- si esta corrida no la
+        vuelve a encontrar, la entrada vieja se mantiene igual."""
         if our_hashes is None:
             our_hashes = self._load_our_hashes()
 
-        new_hash_to_filename: Dict[str, str] = {}
-        for filename, h in cache.items():
-            if h:
-                new_hash_to_filename[h.upper()] = filename
-
-        override: Dict[str, str] = {}
-        missing: List[Tuple[str, str, str]] = []  # (nombre, rom_path, hash)
+        override = self._load_existing_override()
         for hash_value, rom_path in our_hashes.items():
-            filename = new_hash_to_filename.get(hash_value)
-            if filename:
-                override[rom_path] = filename
-            else:
-                missing.append((extract_game_name(rom_path), rom_path, hash_value))
+            match = found.get(hash_value)
+            if match:
+                item, filename = match
+                override[rom_path] = {
+                    "url": item_download_url(item, filename),
+                    "torrent": item_torrent_url(item),
+                }
+
+        missing = [
+            (extract_game_name(rom_path), rom_path, hash_value)
+            for hash_value, rom_path in our_hashes.items()
+            if rom_path not in override
+        ]
 
         os.makedirs("Data", exist_ok=True)
         with open(self.override_file, "w", encoding="utf-8") as f:
@@ -215,4 +253,27 @@ if __name__ == "__main__":
     assert _ra_hash(b"x" * 8192) == hashlib.md5(b"x" * 8192).hexdigest()
     headered = b"h" * 512 + b"x" * 8192
     assert _ra_hash(headered) == hashlib.md5(b"x" * 8192).hexdigest()
+
+    # write_outputs: una fuente nueva nunca borra lo que otra ya confirmo.
+    import shutil
+    import tempfile
+
+    tmpdir = tempfile.mkdtemp()
+    cwd = os.getcwd()
+    os.chdir(tmpdir)
+    try:
+        os.makedirs("Data", exist_ok=True)
+        resync = SourceResync(console="TestConsole", item=["itemA", "itemB"], label="test_console")
+        our_hashes = {"HASH1": "TestConsole/Game1/Game1.zip", "HASH2": "TestConsole/Game2/Game2.zip"}
+        resync.write_outputs({"HASH1": ("itemA", "Game1.zip")}, our_hashes, partial=True)
+        resync.write_outputs({"HASH2": ("itemB", "Game2.zip")}, our_hashes, partial=False)
+        with open(resync.override_file, encoding="utf-8") as f:
+            override = json.load(f)
+        assert set(override.keys()) == set(our_hashes.values()), override
+        assert override["TestConsole/Game1/Game1.zip"]["url"] == item_download_url("itemA", "Game1.zip")
+        assert override["TestConsole/Game2/Game2.zip"]["url"] == item_download_url("itemB", "Game2.zip")
+    finally:
+        os.chdir(cwd)
+        shutil.rmtree(tmpdir, ignore_errors=True)
+
     print("source_resync smoke check: OK")

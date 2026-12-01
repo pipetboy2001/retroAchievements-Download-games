@@ -113,6 +113,11 @@ export default function GameCard({ game }: { game: Game }) {
           <label>{t("gamecard.mirror")}</label>
           <div className="mirror-row">
             <span className="mirror-chip active">archive.org</span>
+            {active?.torrent_url && (
+              <a className="mirror-chip" href={active.torrent_url} target="_blank" rel="noopener">
+                {t("common.downloadTorrent")}
+              </a>
+            )}
           </div>
         </div>
 
