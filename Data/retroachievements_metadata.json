@@ -73193,6 +73193,222 @@
       "title": "~Homebrew~ Vampire Night Shift",
       "image_icon": "https://media.retroachievements.org/Images/124392.png",
       "achievements": 8
+    },
+    "31908": {
+      "id": 31908,
+      "title": "~Homebrew~ 2048",
+      "image_icon": "https://media.retroachievements.org/Images/123009.png",
+      "achievements": 10
+    },
+    "4138": {
+      "id": 4138,
+      "title": "A Ressha de Ikou MD",
+      "image_icon": "https://media.retroachievements.org/Images/068361.png",
+      "achievements": 0
+    },
+    "37602": {
+      "id": 37602,
+      "title": "Garfield: Caught in the Act - The Lost Levels",
+      "image_icon": "https://media.retroachievements.org/Images/122570.png",
+      "achievements": 12
+    },
+    "2392": {
+      "id": 2392,
+      "title": "Madou Monogatari I",
+      "image_icon": "https://media.retroachievements.org/Images/068517.png",
+      "achievements": 38
+    },
+    "408": {
+      "id": 408,
+      "title": "Phantasy Star II: Text Adventures",
+      "image_icon": "https://media.retroachievements.org/Images/168714.png",
+      "achievements": 56
+    },
+    "29031": {
+      "id": 29031,
+      "title": "~Homebrew~ Foxy Land",
+      "image_icon": "https://media.retroachievements.org/Images/102771.png",
+      "achievements": 22
+    },
+    "37607": {
+      "id": 37607,
+      "title": "~Homebrew~ Waffle Painter",
+      "image_icon": "https://media.retroachievements.org/Images/122130.png",
+      "achievements": 26
+    },
+    "24356": {
+      "id": 24356,
+      "title": "Air Hockey",
+      "image_icon": "https://media.retroachievements.org/Images/119508.png",
+      "achievements": 6
+    },
+    "277": {
+      "id": 277,
+      "title": "~Unlicensed~ Action 52",
+      "image_icon": "https://media.retroachievements.org/Images/097354.png",
+      "achievements": 183
+    },
+    "7039": {
+      "id": 7039,
+      "title": "Barbie: Super Model",
+      "image_icon": "https://media.retroachievements.org/Images/118163.png",
+      "achievements": 12
+    },
+    "4159": {
+      "id": 4159,
+      "title": "Battle Golfer Yui",
+      "image_icon": "https://media.retroachievements.org/Images/107692.png",
+      "achievements": 28
+    },
+    "9902": {
+      "id": 9902,
+      "title": "Ballz 3D: Fighting at its Ballziest",
+      "image_icon": "https://media.retroachievements.org/Images/110448.png",
+      "achievements": 40
+    },
+    "4180": {
+      "id": 4180,
+      "title": "Bugs Bunny in Double Trouble",
+      "image_icon": "https://media.retroachievements.org/Images/121831.png",
+      "achievements": 30
+    },
+    "8914": {
+      "id": 8914,
+      "title": "Chester Cheetah: Wild Wild Quest",
+      "image_icon": "https://media.retroachievements.org/Images/112841.png",
+      "achievements": 32
+    },
+    "4221": {
+      "id": 4221,
+      "title": "Daffy Duck in Hollywood",
+      "image_icon": "https://media.retroachievements.org/Images/121691.png",
+      "achievements": 22
+    },
+    "6153": {
+      "id": 6153,
+      "title": "Cyberball",
+      "image_icon": "https://media.retroachievements.org/Images/118167.png",
+      "achievements": 27
+    },
+    "4229": {
+      "id": 4229,
+      "title": "Devilish: The Next Possession",
+      "image_icon": "https://media.retroachievements.org/Images/048038.png",
+      "achievements": 32
+    },
+    "31684": {
+      "id": 31684,
+      "title": "Darius",
+      "image_icon": "https://media.retroachievements.org/Images/109217.png",
+      "achievements": 38
+    },
+    "29787": {
+      "id": 29787,
+      "title": "~Homebrew~ Gravibots",
+      "image_icon": "https://media.retroachievements.org/Images/100504.png",
+      "achievements": 25
+    },
+    "30033": {
+      "id": 30033,
+      "title": "~Homebrew~ FX Unit Yuki: The Henshin Engine",
+      "image_icon": "https://media.retroachievements.org/Images/122282.png",
+      "achievements": 33
+    },
+    "4310": {
+      "id": 4310,
+      "title": "James Pond 3: Operation Starfish",
+      "image_icon": "https://media.retroachievements.org/Images/108489.png",
+      "achievements": 231
+    },
+    "9395": {
+      "id": 9395,
+      "title": "~Homebrew~ Metal Gear",
+      "image_icon": "https://media.retroachievements.org/Images/125215.png",
+      "achievements": 52
+    },
+    "90": {
+      "id": 90,
+      "title": "Mickey's Ultimate Challenge",
+      "image_icon": "https://media.retroachievements.org/Images/099526.png",
+      "achievements": 17
+    },
+    "224": {
+      "id": 224,
+      "title": "Olympic Gold: Barcelona '92",
+      "image_icon": "https://media.retroachievements.org/Images/100950.png",
+      "achievements": 23
+    },
+    "33403": {
+      "id": 33403,
+      "title": "~Homebrew~ Old Towers",
+      "image_icon": "https://media.retroachievements.org/Images/110192.png",
+      "achievements": 16
+    },
+    "9939": {
+      "id": 9939,
+      "title": "PGA Tour Golf III",
+      "image_icon": "https://media.retroachievements.org/Images/170386.png",
+      "achievements": 59
+    },
+    "15328": {
+      "id": 15328,
+      "title": "Powerball",
+      "image_icon": "https://media.retroachievements.org/Images/109421.png",
+      "achievements": 27
+    },
+    "24618": {
+      "id": 24618,
+      "title": "~Unlicensed~ Pokémon Crazy Drummer",
+      "image_icon": "https://media.retroachievements.org/Images/107931.png",
+      "achievements": 36
+    },
+    "4397": {
+      "id": 4397,
+      "title": "Psy-O-Blade",
+      "image_icon": "https://media.retroachievements.org/Images/022863.png",
+      "achievements": 0
+    },
+    "33999": {
+      "id": 33999,
+      "title": "~Homebrew~ Ryuthela",
+      "image_icon": "https://media.retroachievements.org/Images/114186.png",
+      "achievements": 8
+    },
+    "7684": {
+      "id": 7684,
+      "title": "~Unlicensed~ Super Donkey Kong 99",
+      "image_icon": "https://media.retroachievements.org/Images/107532.png",
+      "achievements": 14
+    },
+    "30901": {
+      "id": 30901,
+      "title": "Tetris (M2)",
+      "image_icon": "https://media.retroachievements.org/Images/101893.png",
+      "achievements": 17
+    },
+    "2394": {
+      "id": 2394,
+      "title": "~Prototype~ Time Trax",
+      "image_icon": "https://media.retroachievements.org/Images/113080.png",
+      "achievements": 23
+    },
+    "4231": {
+      "id": 4231,
+      "title": "Tom Mason's Dinosaurs for Hire",
+      "image_icon": "https://media.retroachievements.org/Images/079273.png",
+      "achievements": 17
+    },
+    "20340": {
+      "id": 20340,
+      "title": "Vixen 357",
+      "image_icon": "https://media.retroachievements.org/Images/120599.png",
+      "achievements": 0
+    },
+    "4331": {
+      "id": 4331,
+      "title": "~Unlicensed~ Whac-a-Critter | Mallet Legend",
+      "image_icon": "https://media.retroachievements.org/Images/107505.png",
+      "achievements": 8
     }
   },
   "recognized_hashes": [
