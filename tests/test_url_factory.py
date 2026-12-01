@@ -16,7 +16,9 @@ from src.factories.url_factory import (
     DefaultURLGenerator,
     DSiOctober2025URLGenerator,
     GameCubeURLGenerator,
+    N64URLGenerator,
     NESURLGenerator,
+    PokemonMiniURLGenerator,
     PS1URLGenerator,
     PS2URLGenerator,
     PSPURLGenerator,
@@ -37,15 +39,25 @@ def test_snes_without_override_falls_back_to_dead_source():
 def test_snes_with_override_uses_replacement_source():
     with open(SNESURLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
         override = json.load(f)
-    rom_path, filename = next(iter(override.items()))
+    rom_path, entry = next(iter(override.items()))
 
     url = URLGeneratorFactory.generate_url(rom_path)
 
-    assert url == SNESURLGenerator.BASE_URL_REPLACEMENT + quote(filename, safe="/-_.")
+    assert url == entry["url"]
 
 
-def test_nes():
-    rom_path = "NES-Famicom/Super Mario Bros/Super Mario Bros. - 25th Anniversary (J-VC).zip"
+def test_nes_with_override_uses_replacement_source_and_torrent():
+    with open(NESURLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
+        override = json.load(f)
+    rom_path, entry = next(iter(override.items()))
+
+    assert NESURLGenerator().can_handle(rom_path)
+    assert URLGeneratorFactory.generate_url(rom_path) == entry["url"]
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) == entry["torrent"]
+
+
+def test_nes_without_override_falls_back_to_dead_source():
+    rom_path = "NES-Famicom/~Nonexistent Test Game~/~Nonexistent Test Game~ (U).zip"
     assert NESURLGenerator().can_handle(rom_path)
     url = URLGeneratorFactory.generate_url(rom_path)
     assert url == NESURLGenerator.BASE_URL + quote(rom_path, safe="/-_.")
@@ -97,6 +109,54 @@ def test_sega_genesis_mega_drive():
 def test_sega_cd():
     rom_path = "Sega CD/~Homebrew~ Mighty Mighty Missile!/Mighty Mighty Missile (USA) (Unl).zip"
     assert SegaURLGenerator().can_handle(rom_path)
+
+
+def test_sega_with_override_uses_replacement_source_and_torrent():
+    with open(SegaURLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
+        override = json.load(f)
+    rom_path, entry = next(iter(override.items()))
+
+    assert URLGeneratorFactory.generate_url(rom_path) == entry["url"]
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) == entry["torrent"]
+
+
+def test_sega_without_override_has_no_torrent():
+    rom_path = "Genesis-Mega Drive/Sonic the Hedgehog/Sonic The Hedgehog (W) (REV00) [T+Rus_NewGame].zip"
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) is None
+
+
+def test_n64_with_override_uses_replacement_source_and_torrent():
+    with open(N64URLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
+        override = json.load(f)
+    rom_path, entry = next(iter(override.items()))
+
+    assert N64URLGenerator().can_handle(rom_path)
+    assert URLGeneratorFactory.generate_url(rom_path) == entry["url"]
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) == entry["torrent"]
+
+
+def test_n64_without_override_falls_back_to_dead_source():
+    rom_path = "Nintendo 64/Super Mario 64/Super Mario 64 (USA).zip"
+    url = URLGeneratorFactory.generate_url(rom_path)
+    assert url == N64URLGenerator.BASE_URL + quote(rom_path, safe="/-_.")
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) is None
+
+
+def test_pokemon_mini_with_override_uses_replacement_source_and_torrent():
+    with open(PokemonMiniURLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
+        override = json.load(f)
+    rom_path, entry = next(iter(override.items()))
+
+    assert PokemonMiniURLGenerator().can_handle(rom_path)
+    assert URLGeneratorFactory.generate_url(rom_path) == entry["url"]
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) == entry["torrent"]
+
+
+def test_pokemon_mini_without_override_falls_back_to_dead_source():
+    rom_path = "Pokemon Mini/Pokemon Party mini/Pokemon Party Mini (Japan).zip"
+    url = URLGeneratorFactory.generate_url(rom_path)
+    assert url == PokemonMiniURLGenerator.BASE_URL + quote(rom_path, safe="/-_.")
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) is None
 
 
 def test_arcade_is_case_insensitive_and_strips_folder():

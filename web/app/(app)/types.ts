@@ -37,6 +37,7 @@ export interface Version {
   hash: string;
   rom_path: string;
   info: VersionInfo;
+  torrent_url?: string | null;
 }
 
 export interface VersionsResponse {
@@ -47,6 +48,7 @@ export interface VersionsResponse {
 export interface SearchResult {
   success: boolean;
   download_url?: string;
+  torrent_url?: string | null;
   link_ok?: boolean;
   ra_recognized?: boolean;
   name?: string;
