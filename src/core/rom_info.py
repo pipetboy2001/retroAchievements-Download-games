@@ -99,6 +99,7 @@ def get_console_from_rom_path(rom_path: str) -> str:
         # Otros
         "3do": "3DO",
         "amiga": "Amiga",
+        "colecovision": "ColecoVision",
         "amiga cd32": "Amiga CD32",
         # Sega SG-1000
         "sg 1000": "SG-1000",
