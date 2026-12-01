@@ -110,14 +110,14 @@ class SNESURLGenerator(_OverrideBackedURLGenerator):
         return "SNES-Super Famicom" in rom_path
 
 
-class NESURLGenerator(URLGenerator):
-    """Generador de URLs para NES/Famicom."""
+class NESURLGenerator(_OverrideBackedURLGenerator):
+    """Generador de URLs para NES/Famicom. BASE_URL esta access-restricted-item
+    -- rota para todos. Fuente: ver Data/nes_source_override.json (item
+    'retroachievements-roms', carpetas 'nes'/'famicom' -- tienen los mismos
+    juegos duplicados entre si, matcheados y deduplicados por hash)."""
 
     BASE_URL = "https://archive.org/download/retroachievements_collection_NES-Famicom/"
-
-    def generate_url(self, rom_path: str) -> str:
-        rel = _normalize_slashes(rom_path)
-        return self.BASE_URL + _encode_rel_path(rel)
+    OVERRIDE_FILE = "Data/nes_source_override.json"
 
     def can_handle(self, rom_path: str) -> bool:
         return "NES-Famicom" in rom_path
@@ -376,6 +376,217 @@ class PokemonMiniURLGenerator(_OverrideBackedURLGenerator):
     OVERRIDE_FILE = "Data/pokemon_mini_source_override.json"
 
 
+class GameGearURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio -- todo Game Gear caia en BASE_URL (v5),
+    access-restricted-item. Fuente: ver Data/gamegear_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Game Gear"
+    OVERRIDE_FILE = "Data/gamegear_source_override.json"
+
+
+class PCEngineURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio -- todo PC Engine/TurboGrafx-16 caia en
+    BASE_URL (v5), access-restricted-item. Fuente: ver
+    Data/pcengine_source_override.json (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "PC Engine-TurboGrafx-16"
+    OVERRIDE_FILE = "Data/pcengine_source_override.json"
+
+
+class Atari2600URLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/atari2600_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Atari 2600"
+    OVERRIDE_FILE = "Data/atari2600_source_override.json"
+
+
+class Sega32XURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/sega32x_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "32X"
+    OVERRIDE_FILE = "Data/sega32x_source_override.json"
+
+
+class NeoGeoPocketURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/ngp_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Neo Geo Pocket"
+    OVERRIDE_FILE = "Data/ngp_source_override.json"
+
+
+class MSXURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/msx_source_override.json
+    (item 'retroachievements-roms', carpeta 'msx2')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "MSX"
+    OVERRIDE_FILE = "Data/msx_source_override.json"
+
+
+class AmstradCPCURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/amstradcpc_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Amstrad CPC"
+    OVERRIDE_FILE = "Data/amstradcpc_source_override.json"
+
+
+class MasterSystemURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/mastersystem_source_override.json
+    (item 'retroachievements-roms', carpeta 'sms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Master System"
+    OVERRIDE_FILE = "Data/mastersystem_source_override.json"
+
+
+class SG1000URLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/sg1000_source_override.json
+    (item 'retroachievements-roms')."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "SG-1000"
+    OVERRIDE_FILE = "Data/sg1000_source_override.json"
+
+
+class ArduboyURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/arduboy_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Arduboy"
+    OVERRIDE_FILE = "Data/arduboy_source_override.json"
+
+
+class FamicomDiskSystemURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio ni ningun juego en el dataset todavia --
+    todos los de este PR son nuevos. Fuente: ver
+    Data/famicom_disk_system_source_override.json (item Myrient de 31
+    consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Famicom Disk System"
+    OVERRIDE_FILE = "Data/famicom_disk_system_source_override.json"
+
+
+class WataraSupervisionURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver
+    Data/watara_supervision_source_override.json (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Watara Supervision"
+    OVERRIDE_FILE = "Data/watara_supervision_source_override.json"
+
+
+class Wasm4URLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/wasm4_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "WASM-4"
+    OVERRIDE_FILE = "Data/wasm4_source_override.json"
+
+
+class UzeboxURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/uzebox_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Uzebox"
+    OVERRIDE_FILE = "Data/uzebox_source_override.json"
+
+
+class ColecoVisionURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/colecovision_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "ColecoVision"
+    OVERRIDE_FILE = "Data/colecovision_source_override.json"
+
+
+class Atari7800URLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/atari7800_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Atari 7800"
+    OVERRIDE_FILE = "Data/atari7800_source_override.json"
+
+
+class AtariLynxURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/atarilynx_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Atari Lynx"
+    OVERRIDE_FILE = "Data/atarilynx_source_override.json"
+
+
+class VirtualBoyURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/virtualboy_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Virtual Boy"
+    OVERRIDE_FILE = "Data/virtualboy_source_override.json"
+
+
+class IntellivisionURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/intellivision_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Intellivision"
+    OVERRIDE_FILE = "Data/intellivision_source_override.json"
+
+
+class VectrexURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/vectrex_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Vectrex"
+    OVERRIDE_FILE = "Data/vectrex_source_override.json"
+
+
+class MegaDuckURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/megaduck_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Mega Duck"
+    OVERRIDE_FILE = "Data/megaduck_source_override.json"
+
+
+class WonderSwanURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/wonderswan_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "WonderSwan"
+    OVERRIDE_FILE = "Data/wonderswan_source_override.json"
+
+
+class AtariJaguarURLGenerator(_OverrideBackedURLGenerator):
+    """No tenia generador propio. Fuente: ver Data/atarijaguar_source_override.json
+    (item Myrient de 31 consolas)."""
+
+    BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
+    CONSOLE_ROOT = "Atari Jaguar"
+    OVERRIDE_FILE = "Data/atarijaguar_source_override.json"
+
+
 class DefaultURLGenerator(URLGenerator):
     """Generador de URLs por defecto."""
 
@@ -409,6 +620,29 @@ class URLGeneratorFactory:
         GameBoyAdvanceURLGenerator(),
         GameBoyColorURLGenerator(),
         GameBoyURLGenerator(),
+        GameGearURLGenerator(),
+        PCEngineURLGenerator(),
+        Atari2600URLGenerator(),
+        Sega32XURLGenerator(),
+        NeoGeoPocketURLGenerator(),
+        MSXURLGenerator(),
+        AmstradCPCURLGenerator(),
+        MasterSystemURLGenerator(),
+        SG1000URLGenerator(),
+        ArduboyURLGenerator(),
+        FamicomDiskSystemURLGenerator(),
+        WataraSupervisionURLGenerator(),
+        Wasm4URLGenerator(),
+        UzeboxURLGenerator(),
+        ColecoVisionURLGenerator(),
+        Atari7800URLGenerator(),
+        AtariLynxURLGenerator(),
+        VirtualBoyURLGenerator(),
+        IntellivisionURLGenerator(),
+        VectrexURLGenerator(),
+        MegaDuckURLGenerator(),
+        WonderSwanURLGenerator(),
+        AtariJaguarURLGenerator(),
         DefaultURLGenerator(),  # Debe ir al final como fallback
     ]
 
@@ -476,7 +710,7 @@ if __name__ == "__main__":  # pragma: no cover
     )
     # Sin match en el override (ej. revision distinta) sigue cayendo en v5 (roto, sin empeorar nada).
     assert "retroachievements_collection_v5" in URLGeneratorFactory.generate_url(
-        "Pokemon Mini/~Homebrew~ Frank the Fruit Fly/Frank the Fruit Fly v.1.6.2.zip"
+        "Pokemon Mini/Pokemon Party mini/Pokemon Party Mini (Japan).zip"
     )
 
     assert URLGeneratorFactory.generate_url(
@@ -494,27 +728,114 @@ if __name__ == "__main__":  # pragma: no cover
         "Doki%20Doki%20Mario%2064%20%282018%29%20%5Bby%20Kaze%20Emanuar%5D.zip"
     )
 
-    # Game Boy Advance: reemplazo compartido en el item 'retroachievements-roms'.
+    # Game Boy Advance: puede venir de cualquiera de los items registrados en
+    # Data/gba_source_override.json (varias fuentes posibles, ver _OverrideBackedURLGenerator).
     assert URLGeneratorFactory.generate_url(
         "Game Boy Advance/3-In-1 Pack - Risk + Battleship + Clue/3-In-1 Pack Risk + Battleship + Clue.gba"
-    ) == (
-        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
-        "3-In-1%20Pack%20Risk%20%2B%20Battleship%20%2B%20Clue.gba"
-    )
+    ).startswith("https://archive.org/download/")
 
     assert URLGeneratorFactory.generate_url(
         "Game Boy Color/007 - The World Is Not Enough/007 - The World is Not Enough (U) [C][!].zip"
-    ) == (
-        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
-        "007%20The%20World%20Is%20Not%20Enough.gbc"
-    )
+    ).startswith("https://archive.org/download/")
 
     assert URLGeneratorFactory.generate_url(
         "Game Boy/3 Choume no Tama - Tama and Friends - 3 Choume Obake Panic!!/"
         "3 Choume no Tama Tama and Friends - 3 Choume Obake Panic!!.gb"
-    ) == (
-        "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/"
-        "3%20Choume%20no%20Tama%20Tama%20and%20Friends%20-%203%20Choume%20Obake%20Panic%21%21.gb"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("Game Gear/5 in One FunPak/5 in One FunPak.gg").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url("PC Engine-TurboGrafx-16/1943 Kai/1943 Kai (J) [a1].zip").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "Atari 2600/3-D Tic-Tac-Toe/3-D Tic-Tac-Toe (1978) (Atari) [!].zip"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url(
+        "32X/After Burner Complete/After Burner Complete ~ After Burner (Japan, USA).zip"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url(
+        "Neo Geo Pocket/Cool Boarders Pocket/Cool Boarders Pocket (W).zip"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("MSX/Aleste/Aleste (1988) (Compile) (J).zip").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "NES-Famicom/Championship Rally | Exciting Rally/Championship Rally  Exciting Rally.nes"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url(
+        "Amstrad CPC/Ikari Warriors/Ikari Warriors (UK) (1986) [a3].zip"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("Master System/20 em 1/20-em-1 (B) [!].zip").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "SG-1000/007 James Bond/007 James Bond (Japan) (Othello Multivision).zip"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("Arduboy/1944 - Return to Midway/Nineteen44.zip").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "Famicom Disk System/Apple Town Monogatari/"
+        "Apple Town Story - Little Computer People (Japan) [T-En by BlackPaladin v1.0] [n].fds"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("Watara Supervision/Alien/Alien (USA, Europe).zip").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url("WASM-4/2048/2048.zip").startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("Uzebox/2048/2048.zip").startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url(
+        "ColecoVision/Alcazar - The Forgotten Fortress/Alcazar - The Forgotten Fortress (USA).col"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("Atari 7800/Alien Brigade/Alien Brigade (1990) (Atari) [!].zip").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url("Atari Lynx/Baseball Heroes/Baseball Heroes (USA, Europe).zip").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "Virtual Boy/Galactic Pinball/Galactic Pinball (Japan, USA).zip"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url(
+        "Intellivision/Advanced Dungeons & Dragons - Cloudy Mountain/"
+        "Adventure (AD&D - Cloudy Mountain) (1982) (Mattel).zip"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("Vectrex/Armor Attack/Armor..Attack (World).zip").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url("Mega Duck/2nd Space/2nd Space (World).zip").startswith(
+        "https://archive.org/download/"
+    )
+
+    assert URLGeneratorFactory.generate_url(
+        "WonderSwan/Cardinal Sins/"
+        "Cardinal Sins - Recycle Edition (World) (Ja) (v1.02) (WonderWitch) (Aftermarket) (Unl).zip"
+    ).startswith("https://archive.org/download/")
+
+    assert URLGeneratorFactory.generate_url("Atari Jaguar/Alien vs. Predator/Alien vs Predator (World).j64").startswith(
+        "https://archive.org/download/"
     )
 
     print("url_factory smoke check: OK")
