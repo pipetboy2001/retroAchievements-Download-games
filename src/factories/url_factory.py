@@ -800,4 +800,8 @@ if __name__ == "__main__":  # pragma: no cover
 
     assert URLGeneratorFactory.generate_url("Uzebox/2048/2048.zip").startswith("https://archive.org/download/")
 
+    assert URLGeneratorFactory.generate_url(
+        "ColecoVision/Alcazar - The Forgotten Fortress/Alcazar - The Forgotten Fortress (USA).col"
+    ).startswith("https://archive.org/download/")
+
     print("url_factory smoke check: OK")

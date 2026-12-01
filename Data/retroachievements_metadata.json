@@ -74249,6 +74249,72 @@
       "title": "Frogger",
       "image_icon": "https://media.retroachievements.org/Images/103249.png",
       "achievements": 11
+    },
+    "33722": {
+      "id": 33722,
+      "title": "~Homebrew~ Dragon's Lair",
+      "image_icon": "https://media.retroachievements.org/Images/113153.png",
+      "achievements": 13
+    },
+    "29939": {
+      "id": 29939,
+      "title": "~Homebrew~ Multiverse",
+      "image_icon": "https://media.retroachievements.org/Images/098463.png",
+      "achievements": 18
+    },
+    "34944": {
+      "id": 34944,
+      "title": "~Homebrew~ Where's Derpy?",
+      "image_icon": "https://media.retroachievements.org/Images/118782.png",
+      "achievements": 9
+    },
+    "29868": {
+      "id": 29868,
+      "title": "~Homebrew~ Pac-Man Collection",
+      "image_icon": "https://media.retroachievements.org/Images/099422.png",
+      "achievements": 51
+    },
+    "17273": {
+      "id": 17273,
+      "title": "Alcazar: The Forgotten Fortress",
+      "image_icon": "https://media.retroachievements.org/Images/113858.png",
+      "achievements": 9
+    },
+    "12770": {
+      "id": 12770,
+      "title": "BurgerTime",
+      "image_icon": "https://media.retroachievements.org/Images/124322.png",
+      "achievements": 18
+    },
+    "14273": {
+      "id": 14273,
+      "title": "Congo Bongo",
+      "image_icon": "https://media.retroachievements.org/Images/113900.png",
+      "achievements": 10
+    },
+    "14067": {
+      "id": 14067,
+      "title": "Cosmic Avenger",
+      "image_icon": "https://media.retroachievements.org/Images/103248.png",
+      "achievements": 23
+    },
+    "14274": {
+      "id": 14274,
+      "title": "Defender",
+      "image_icon": "https://media.retroachievements.org/Images/119232.png",
+      "achievements": 14
+    },
+    "14000": {
+      "id": 14000,
+      "title": "Frenzy",
+      "image_icon": "https://media.retroachievements.org/Images/110102.png",
+      "achievements": 8
+    },
+    "17292": {
+      "id": 17292,
+      "title": "Monkey Academy",
+      "image_icon": "https://media.retroachievements.org/Images/106094.png",
+      "achievements": 22
     }
   },
   "recognized_hashes": [
