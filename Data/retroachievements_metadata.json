@@ -73667,6 +73667,114 @@
       "title": "~Homebrew~ Wipeout 2600",
       "image_icon": "https://media.retroachievements.org/Images/099891.png",
       "achievements": 10
+    },
+    "37773": {
+      "id": 37773,
+      "title": "~Hack~ Sonic the Hedgehog 2: Frenzy",
+      "image_icon": "https://media.retroachievements.org/Images/124857.png",
+      "achievements": 19
+    },
+    "10754": {
+      "id": 10754,
+      "title": "Air Rescue",
+      "image_icon": "https://media.retroachievements.org/Images/104949.png",
+      "achievements": 21
+    },
+    "10051": {
+      "id": 10051,
+      "title": "After Burner",
+      "image_icon": "https://media.retroachievements.org/Images/103582.png",
+      "achievements": 33
+    },
+    "11657": {
+      "id": 11657,
+      "title": "Batman Returns",
+      "image_icon": "https://media.retroachievements.org/Images/105605.png",
+      "achievements": 25
+    },
+    "10556": {
+      "id": 10556,
+      "title": "Danan: The Jungle Fighter",
+      "image_icon": "https://media.retroachievements.org/Images/017710.png",
+      "achievements": 29
+    },
+    "11586": {
+      "id": 11586,
+      "title": "Dragon Crystal",
+      "image_icon": "https://media.retroachievements.org/Images/064876.png",
+      "achievements": 64
+    },
+    "14364": {
+      "id": 14364,
+      "title": "Dr. Robotnik's Mean Bean Machine",
+      "image_icon": "https://media.retroachievements.org/Images/108656.png",
+      "achievements": 20
+    },
+    "10879": {
+      "id": 10879,
+      "title": "Fantasy Zone: The Maze",
+      "image_icon": "https://media.retroachievements.org/Images/102033.png",
+      "achievements": 67
+    },
+    "10712": {
+      "id": 10712,
+      "title": "Lord of the Sword",
+      "image_icon": "https://media.retroachievements.org/Images/106212.png",
+      "achievements": 40
+    },
+    "20480": {
+      "id": 20480,
+      "title": "The Lion King",
+      "image_icon": "https://media.retroachievements.org/Images/109150.png",
+      "achievements": 23
+    },
+    "11947": {
+      "id": 11947,
+      "title": "Mortal Kombat",
+      "image_icon": "https://media.retroachievements.org/Images/106629.png",
+      "achievements": 25
+    },
+    "10814": {
+      "id": 10814,
+      "title": "Running Battle",
+      "image_icon": "https://media.retroachievements.org/Images/098764.png",
+      "achievements": 19
+    },
+    "10735": {
+      "id": 10735,
+      "title": "Sonic Spinball",
+      "image_icon": "https://media.retroachievements.org/Images/109372.png",
+      "achievements": 36
+    },
+    "16375": {
+      "id": 16375,
+      "title": "~Unlicensed~ Super Boy 4",
+      "image_icon": "https://media.retroachievements.org/Images/106050.png",
+      "achievements": 15
+    },
+    "11501": {
+      "id": 11501,
+      "title": "Super Smash T.V.",
+      "image_icon": "https://media.retroachievements.org/Images/114943.png",
+      "achievements": 13
+    },
+    "10122": {
+      "id": 10122,
+      "title": "Where in the World is Carmen Sandiego?",
+      "image_icon": "https://media.retroachievements.org/Images/102572.png",
+      "achievements": 9
+    },
+    "10032": {
+      "id": 10032,
+      "title": "Ultima IV: Quest of the Avatar",
+      "image_icon": "https://media.retroachievements.org/Images/110105.png",
+      "achievements": 70
+    },
+    "10776": {
+      "id": 10776,
+      "title": "Wonder Boy in Monster World",
+      "image_icon": "https://media.retroachievements.org/Images/109737.png",
+      "achievements": 53
     }
   },
   "recognized_hashes": [
