@@ -74219,6 +74219,36 @@
       "title": "Strikeforce",
       "image_icon": "https://media.retroachievements.org/Images/116559.png",
       "achievements": 6
+    },
+    "24731": {
+      "id": 24731,
+      "title": "Columns",
+      "image_icon": "https://media.retroachievements.org/Images/121507.png",
+      "achievements": 12
+    },
+    "30696": {
+      "id": 30696,
+      "title": "Outpost in the Dragon's Maw",
+      "image_icon": "https://media.retroachievements.org/Images/122306.png",
+      "achievements": 13
+    },
+    "27961": {
+      "id": 27961,
+      "title": "Sokoban World 2",
+      "image_icon": "https://media.retroachievements.org/Images/121391.png",
+      "achievements": 60
+    },
+    "24772": {
+      "id": 24772,
+      "title": "Solitaire",
+      "image_icon": "https://media.retroachievements.org/Images/100759.png",
+      "achievements": 7
+    },
+    "24740": {
+      "id": 24740,
+      "title": "Frogger",
+      "image_icon": "https://media.retroachievements.org/Images/103249.png",
+      "achievements": 11
     }
   },
   "recognized_hashes": [
