@@ -73793,6 +73793,24 @@
       "title": "Psychic World",
       "image_icon": "https://media.retroachievements.org/Images/115984.png",
       "achievements": 29
+    },
+    "32107": {
+      "id": 32107,
+      "title": "The King of Fighters: Battle de Paradise",
+      "image_icon": "https://media.retroachievements.org/Images/121640.png",
+      "achievements": 41
+    },
+    "14271": {
+      "id": 14271,
+      "title": "The Last Blade: Beyond the Destiny",
+      "image_icon": "https://media.retroachievements.org/Images/105531.png",
+      "achievements": 98
+    },
+    "23731": {
+      "id": 23731,
+      "title": "~Homebrew~ Another Day in Hell",
+      "image_icon": "https://media.retroachievements.org/Images/092532.png",
+      "achievements": 10
     }
   },
   "recognized_hashes": [
