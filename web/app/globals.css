@@ -190,7 +190,7 @@ main.app-main { flex: 1; width: 100%; max-width: 1312px; margin: 0 auto; padding
 .remove:hover { color: var(--negative); }
 
 /* --- Filtros por consola (pills) --- */
-.pill-row { display: flex; gap: 8px; margin-bottom: 20px; overflow-x: auto; padding-bottom: 4px; }
+.pill-row { display: flex; gap: 8px; margin-bottom: 10px; overflow-x: auto; padding-bottom: 4px; }
 .pill {
   display: inline-flex; align-items: center; gap: 6px;
   flex-shrink: 0; height: 30px; padding: 0 14px; border-radius: 999px; font-size: 12px;
@@ -200,6 +200,23 @@ main.app-main { flex: 1; width: 100%; max-width: 1312px; margin: 0 auto; padding
 .pill:hover { color: var(--text-bright); border-color: var(--accent-border); }
 .pill.active { background: var(--accent); border-color: var(--accent); color: var(--ground); }
 .pill-icon { width: 14px; height: 14px; object-fit: contain; flex-shrink: 0; }
+
+/* --- Filtros secundarios: atributos del juego (tipo/set/logros), separados
+   de la fila de plataformas (borde superior sutil) para no competir
+   visualmente -- pills mas chicas y apagadas; en mobile envuelven a una
+   segunda linea en vez de scrollear (son pocas, no hace falta). --- */
+.pill-row-secondary {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  padding-top: 10px; margin-bottom: 20px; border-top: 1px solid var(--rule);
+}
+.pill-secondary {
+  display: inline-flex; align-items: center; gap: 5px;
+  flex-shrink: 0; height: 26px; padding: 0 11px; border-radius: 999px; font-size: 11px;
+  font-weight: 600; white-space: nowrap; cursor: pointer; background: transparent;
+  border: 1px solid var(--rule); color: var(--faint);
+}
+.pill-secondary:hover { color: var(--text-bright); border-color: var(--accent-border); }
+.pill-secondary.active { background: rgba(204, 153, 0, 0.15); border-color: var(--accent-border); color: var(--accent); font-weight: 700; }
 .console-dropdown {
   position: absolute; z-index: 40; width: 260px;
   background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 8px;

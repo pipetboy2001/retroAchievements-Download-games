@@ -365,7 +365,11 @@ export default function GamesView() {
                 }}
               />
             ))}
+          </div>
+
+          <div className="pill-row-secondary">
             <FilterDropdown
+              pillClassName="pill-secondary"
               label={t("filters.gameType")}
               options={[
                 { name: "", label: t("dropdown.all") },
@@ -384,6 +388,7 @@ export default function GamesView() {
               }}
             />
             <FilterDropdown
+              pillClassName="pill-secondary"
               label={t("filters.setType")}
               options={[
                 { name: "", label: t("dropdown.all") },
@@ -402,6 +407,7 @@ export default function GamesView() {
               }}
             />
             <FilterDropdown
+              pillClassName="pill-secondary"
               label={t("filters.hasAchievements")}
               options={[
                 { name: "", label: t("dropdown.all") },
