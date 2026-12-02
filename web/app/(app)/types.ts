@@ -1,3 +1,6 @@
+export type GameType = "oficial" | "hack" | "homebrew" | "prototipo" | "sin_licencia" | "demo";
+export type SetType = "principal" | "subset";
+
 export interface Game {
   id: string;
   name: string;
@@ -6,12 +9,19 @@ export interface Game {
   sample_rom_path: string | null;
   image_icon: string | null;
   achievements: number | null;
+  game_type: GameType;
+  set_type: SetType;
 }
 
 export interface ConsoleCount {
   name: string;
   count: number;
   icon_url: string | null;
+}
+
+export interface FieldCount {
+  name: string;
+  count: number;
 }
 
 export interface GamesResponse {
@@ -22,6 +32,8 @@ export interface GamesResponse {
   total: number;
   total_pages: number;
   consoles: ConsoleCount[];
+  game_types: FieldCount[];
+  set_types: FieldCount[];
 }
 
 export interface VersionInfo {

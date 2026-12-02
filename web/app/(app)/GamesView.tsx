@@ -1,24 +1,64 @@
 "use client";
 
+import type { ComponentType } from "react";
 import { useEffect, useRef, useState } from "react";
+import type { LucideProps } from "lucide-react";
 import { useRouter, useSearchParams } from "next/navigation";
 import ConsoleFilterDropdown from "./ConsoleFilterDropdown";
 import { COMPANY_ORDER, companyOf } from "./consoleCompanies";
+import FilterDropdown from "./FilterDropdown";
 import GameCard from "./GameCard";
 import GameCardSkeleton from "./GameCardSkeleton";
 import { useCart } from "./CartContext";
 import { useRaAccount } from "./RaAccountContext";
 import { downloadGame } from "./download";
-import { BoltIcon, CheckIcon, HeartIcon, SearchIcon } from "./icons";
-import type { ConsoleCount, Game, GamesResponse, SearchResult } from "./types";
+import {
+  BoltIcon,
+  CheckIcon,
+  GameTypeDemoIcon,
+  GameTypeHackIcon,
+  GameTypeHomebrewIcon,
+  GameTypeOficialIcon,
+  GameTypePrototipoIcon,
+  GameTypeSinLicenciaIcon,
+  HasAchievementsNoIcon,
+  HasAchievementsYesIcon,
+  HeartIcon,
+  SearchIcon,
+  SetTypePrincipalIcon,
+  SetTypeSubsetIcon,
+} from "./icons";
+import type { ConsoleCount, FieldCount, Game, GamesResponse, SearchResult } from "./types";
 import { lookupHash } from "./verifyHash";
 import { fetchWantToPlay } from "./wantToPlay";
 import { resultsCount } from "./i18n";
+import type { Key } from "./i18n";
 import { useLocale } from "./useLocale";
 
 const PAGE_SIZES = [10, 20, 50, 100];
 const HASH_RE = /^[0-9a-f]{8,}$/i;
 const SKELETON_COUNT = 12;
+
+// Orden fijo para mostrar en el dropdown (el backend devuelve los facets
+// ordenados alfabeticamente por valor, no por relevancia), con su label y
+// su icono -- mismo patron visual que los iconos de consola, pero propios
+// ya que no hay un icono "oficial" de RA para estas categorias.
+const GAME_TYPE_CONFIG: Array<{ name: string; labelKey: Key; Icon: ComponentType<LucideProps> }> = [
+  { name: "oficial", labelKey: "filters.gameTypeOficial", Icon: GameTypeOficialIcon },
+  { name: "hack", labelKey: "filters.gameTypeHack", Icon: GameTypeHackIcon },
+  { name: "homebrew", labelKey: "filters.gameTypeHomebrew", Icon: GameTypeHomebrewIcon },
+  { name: "prototipo", labelKey: "filters.gameTypePrototipo", Icon: GameTypePrototipoIcon },
+  { name: "sin_licencia", labelKey: "filters.gameTypeSinLicencia", Icon: GameTypeSinLicenciaIcon },
+  { name: "demo", labelKey: "filters.gameTypeDemo", Icon: GameTypeDemoIcon },
+];
+const SET_TYPE_CONFIG: Array<{ name: string; labelKey: Key; Icon: ComponentType<LucideProps> }> = [
+  { name: "principal", labelKey: "filters.setTypePrincipal", Icon: SetTypePrincipalIcon },
+  { name: "subset", labelKey: "filters.setTypeSubset", Icon: SetTypeSubsetIcon },
+];
+const HAS_ACHIEVEMENTS_CONFIG: Array<{ name: string; labelKey: Key; Icon: ComponentType<LucideProps> }> = [
+  { name: "yes", labelKey: "filters.hasAchievementsYes", Icon: HasAchievementsYesIcon },
+  { name: "no", labelKey: "filters.hasAchievementsNo", Icon: HasAchievementsNoIcon },
+];
 
 function Pager({ page, totalPages, onChange }: { page: number; totalPages: number; onChange: (page: number) => void }) {
   return (
@@ -52,6 +92,9 @@ export default function GamesView() {
   const [input, setInput] = useState("");
   const [q, setQ] = useState("");
   const [consoleFilter, setConsoleFilter] = useState("");
+  const [gameTypeFilter, setGameTypeFilter] = useState("");
+  const [setTypeFilter, setSetTypeFilter] = useState("");
+  const [hasAchievementsFilter, setHasAchievementsFilter] = useState("");
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(50);
 
@@ -72,6 +115,8 @@ export default function GamesView() {
   const [total, setTotal] = useState(0);
   const [totalPages, setTotalPages] = useState(1);
   const [consoles, setConsoles] = useState<ConsoleCount[]>([]);
+  const [gameTypes, setGameTypes] = useState<FieldCount[]>([]);
+  const [setTypes, setSetTypes] = useState<FieldCount[]>([]);
   const [allTotal, setAllTotal] = useState(0);
 
   const [wtpActive, setWtpActive] = useState(false);
@@ -99,6 +144,9 @@ export default function GamesView() {
     const params = new URLSearchParams();
     if (q) params.set("q", q);
     if (consoleFilter) params.set("console", consoleFilter);
+    if (gameTypeFilter) params.set("game_type", gameTypeFilter);
+    if (setTypeFilter) params.set("set_type", setTypeFilter);
+    if (hasAchievementsFilter) params.set("has_achievements", hasAchievementsFilter);
     params.set("page", String(page));
     params.set("page_size", String(pageSize));
 
@@ -111,10 +159,12 @@ export default function GamesView() {
         setTotal(data.total || 0);
         setTotalPages(data.total_pages || 1);
         setConsoles(data.consoles || []);
+        setGameTypes(data.game_types || []);
+        setSetTypes(data.set_types || []);
       })
       .catch(() => {}) // API caída o respuesta no-JSON: se mantiene lo último mostrado
       .finally(() => setLoading(false));
-  }, [q, consoleFilter, page, pageSize, isHash, wtpActive]);
+  }, [q, consoleFilter, gameTypeFilter, setTypeFilter, hasAchievementsFilter, page, pageSize, isHash, wtpActive]);
 
   useEffect(() => {
     if (!wtpActive || !account) return;
@@ -209,7 +259,12 @@ export default function GamesView() {
   const filteredWtpItems = wtpItems.filter((g) => {
     const matchesConsole = !consoleFilter || g.consoles.includes(consoleFilter);
     const matchesQuery = !q || g.name.toLowerCase().includes(q.toLowerCase());
-    return matchesConsole && matchesQuery;
+    const matchesGameType = !gameTypeFilter || g.game_type === gameTypeFilter;
+    const matchesSetType = !setTypeFilter || g.set_type === setTypeFilter;
+    const matchesAchievements =
+      !hasAchievementsFilter ||
+      (hasAchievementsFilter === "yes" ? (g.achievements || 0) > 0 : !((g.achievements || 0) > 0));
+    return matchesConsole && matchesQuery && matchesGameType && matchesSetType && matchesAchievements;
   });
   const wtpTotalPages = Math.max(1, Math.ceil(filteredWtpItems.length / pageSize));
   const pagedWtpItems = filteredWtpItems.slice((page - 1) * pageSize, page * pageSize);
@@ -310,6 +365,65 @@ export default function GamesView() {
                 }}
               />
             ))}
+          </div>
+
+          <div className="pill-row-secondary">
+            <FilterDropdown
+              pillClassName="pill-secondary"
+              label={t("filters.gameType")}
+              options={[
+                { name: "", label: t("dropdown.all") },
+                ...GAME_TYPE_CONFIG.map(({ name, labelKey, Icon }) => ({
+                  name,
+                  label: t(labelKey),
+                  icon: <Icon size={14} />,
+                  count: gameTypes.find((f) => f.name === name)?.count ?? 0,
+                })),
+              ]}
+              value={gameTypeFilter}
+              selected={gameTypeFilter !== ""}
+              onChange={(name) => {
+                setGameTypeFilter(name);
+                setPage(1);
+              }}
+            />
+            <FilterDropdown
+              pillClassName="pill-secondary"
+              label={t("filters.setType")}
+              options={[
+                { name: "", label: t("dropdown.all") },
+                ...SET_TYPE_CONFIG.map(({ name, labelKey, Icon }) => ({
+                  name,
+                  label: t(labelKey),
+                  icon: <Icon size={14} />,
+                  count: setTypes.find((f) => f.name === name)?.count ?? 0,
+                })),
+              ]}
+              value={setTypeFilter}
+              selected={setTypeFilter !== ""}
+              onChange={(name) => {
+                setSetTypeFilter(name);
+                setPage(1);
+              }}
+            />
+            <FilterDropdown
+              pillClassName="pill-secondary"
+              label={t("filters.hasAchievements")}
+              options={[
+                { name: "", label: t("dropdown.all") },
+                ...HAS_ACHIEVEMENTS_CONFIG.map(({ name, labelKey, Icon }) => ({
+                  name,
+                  label: t(labelKey),
+                  icon: <Icon size={14} />,
+                })),
+              ]}
+              value={hasAchievementsFilter}
+              selected={hasAchievementsFilter !== ""}
+              onChange={(name) => {
+                setHasAchievementsFilter(name);
+                setPage(1);
+              }}
+            />
           </div>
 
           <div className="grid-head">

@@ -13,7 +13,7 @@ import config
 from src.core.data_manager import RetroAchievementsDataManager
 from src.core.link_checker import is_download_url_reachable, is_hash_recognized_by_ra
 from src.core.retroachievements_api import RetroAchievementsAPIError, RetroAchievementsClient
-from src.core.rom_info import analyze_rom_info, extract_game_name, get_console_from_rom_path
+from src.core.rom_info import analyze_rom_info, classify_game, extract_game_name, get_console_from_rom_path
 from src.factories.url_factory import URLGeneratorFactory
 
 load_dotenv(config.ENV_FILE)
@@ -109,6 +109,9 @@ def build_games_index():
                     game_name = current_name
                 consoles.add(get_console_from_rom_path(rom_path))
         ra_info = ra_metadata.get(game_id)
+        classification = (
+            classify_game(sample_rom_path) if sample_rom_path else {"game_type": "oficial", "set_type": "principal"}
+        )
         games.append(
             {
                 "id": game_id,
@@ -118,6 +121,8 @@ def build_games_index():
                 "sample_rom_path": sample_rom_path,
                 "image_icon": ra_info.get("image_icon") if ra_info else None,
                 "achievements": ra_info.get("achievements") if ra_info else None,
+                "game_type": classification["game_type"],
+                "set_type": classification["set_type"],
             }
         )
     games.sort(key=lambda g: (g["name"] or "").lower())
@@ -154,12 +159,25 @@ def _console_list_with_icons(games):
     return [{"name": c, "count": n, "icon_url": icons.get(c)} for c, n in _console_counts(games)]
 
 
+# Conteos por valor de un campo (usado por game_type/set_type en /api/games,
+# mismo patrón que _console_counts: siempre sobre la lista completa, no sobre
+# el resultado ya filtrado).
+def _field_counts(games, field):
+    counts = {}
+    for g in games:
+        counts[g[field]] = counts.get(g[field], 0) + 1
+    return [{"name": name, "count": n} for name, n in sorted(counts.items(), key=lambda x: x[0])]
+
+
 # API para obtener juegos filtrados/paginados
 @app.route("/api/games")
 def api_games():
     games = build_games_index()
     q = request.args.get("q", "", type=str).strip().lower()
     console = request.args.get("console", "", type=str).strip()
+    game_type = request.args.get("game_type", "", type=str).strip()
+    set_type = request.args.get("set_type", "", type=str).strip()
+    has_achievements = request.args.get("has_achievements", "", type=str).strip().lower()
     page = max(1, request.args.get("page", 1, type=int))
     page_size = min(400, max(10, request.args.get("page_size", 50, type=int)))
 
@@ -167,6 +185,14 @@ def api_games():
     if console:
         c_l = console.lower()
         filtered = [g for g in filtered if any((cc or "").lower() == c_l for cc in g["consoles"])]
+    if game_type:
+        filtered = [g for g in filtered if g["game_type"] == game_type]
+    if set_type:
+        filtered = [g for g in filtered if g["set_type"] == set_type]
+    if has_achievements == "yes":
+        filtered = [g for g in filtered if (g["achievements"] or 0) > 0]
+    elif has_achievements == "no":
+        filtered = [g for g in filtered if not (g["achievements"] or 0) > 0]
     if q:
         filtered = [g for g in filtered if q in (g["name"] or "").lower()]
 
@@ -186,6 +212,8 @@ def api_games():
         "total": total,
         "total_pages": total_pages,
         "consoles": _console_list_with_icons(games),
+        "game_types": _field_counts(games, "game_type"),
+        "set_types": _field_counts(games, "set_type"),
     }
 
 

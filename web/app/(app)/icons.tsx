@@ -1,19 +1,27 @@
 import {
   AlertTriangle,
   ArrowUp,
+  Ban,
   Check,
   CheckCircle2,
+  CircleSlash,
   Copy,
   Fingerprint,
+  FlaskConical,
   Heart,
+  Home,
+  Layers,
+  PlayCircle,
   Plus,
   Search,
   ShieldCheck,
   ShoppingCart,
+  Star,
   Trash2,
   Trophy,
   Upload,
   User,
+  Wrench,
   X,
   Zap,
   type LucideProps,
@@ -37,6 +45,19 @@ export const ShieldCheckIcon = (props: LucideProps) => <ShieldCheck size={14} {.
 export const CheckCircleIcon = (props: LucideProps) => <CheckCircle2 size={16} {...props} />;
 export const WarningIcon = (props: LucideProps) => <AlertTriangle size={16} {...props} />;
 export const HeartIcon = (props: LucideProps) => <Heart size={14} {...props} />;
+
+// Iconos de los filtros de tipo de juego / tipo de set (ConsoleFilterDropdown
+// usa el icon_url de RA; estos son categorias propias, sin un icono oficial).
+export const GameTypeOficialIcon = (props: LucideProps) => <ShieldCheck size={14} {...props} />;
+export const GameTypeHackIcon = (props: LucideProps) => <Wrench size={14} {...props} />;
+export const GameTypeHomebrewIcon = (props: LucideProps) => <Home size={14} {...props} />;
+export const GameTypePrototipoIcon = (props: LucideProps) => <FlaskConical size={14} {...props} />;
+export const GameTypeSinLicenciaIcon = (props: LucideProps) => <Ban size={14} {...props} />;
+export const GameTypeDemoIcon = (props: LucideProps) => <PlayCircle size={14} {...props} />;
+export const SetTypePrincipalIcon = (props: LucideProps) => <Star size={14} {...props} />;
+export const SetTypeSubsetIcon = (props: LucideProps) => <Layers size={14} {...props} />;
+export const HasAchievementsYesIcon = (props: LucideProps) => <Trophy size={14} {...props} />;
+export const HasAchievementsNoIcon = (props: LucideProps) => <CircleSlash size={14} {...props} />;
 
 // Logo del sitio: trofeo en pixel-art (ver pixelTrophy.ts). Usa currentColor
 // para heredar el color de texto del contenedor (.brand .mark).
