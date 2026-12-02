@@ -1,6 +1,8 @@
 "use client";
 
+import type { ComponentType } from "react";
 import { useEffect, useRef, useState } from "react";
+import type { LucideProps } from "lucide-react";
 import { useRouter, useSearchParams } from "next/navigation";
 import ConsoleFilterDropdown from "./ConsoleFilterDropdown";
 import { COMPANY_ORDER, companyOf } from "./consoleCompanies";
@@ -10,11 +12,27 @@ import GameCardSkeleton from "./GameCardSkeleton";
 import { useCart } from "./CartContext";
 import { useRaAccount } from "./RaAccountContext";
 import { downloadGame } from "./download";
-import { BoltIcon, CheckIcon, HeartIcon, SearchIcon } from "./icons";
+import {
+  BoltIcon,
+  CheckIcon,
+  GameTypeDemoIcon,
+  GameTypeHackIcon,
+  GameTypeHomebrewIcon,
+  GameTypeOficialIcon,
+  GameTypePrototipoIcon,
+  GameTypeSinLicenciaIcon,
+  HasAchievementsNoIcon,
+  HasAchievementsYesIcon,
+  HeartIcon,
+  SearchIcon,
+  SetTypePrincipalIcon,
+  SetTypeSubsetIcon,
+} from "./icons";
 import type { ConsoleCount, FieldCount, Game, GamesResponse, SearchResult } from "./types";
 import { lookupHash } from "./verifyHash";
 import { fetchWantToPlay } from "./wantToPlay";
 import { resultsCount } from "./i18n";
+import type { Key } from "./i18n";
 import { useLocale } from "./useLocale";
 
 const PAGE_SIZES = [10, 20, 50, 100];
@@ -22,21 +40,25 @@ const HASH_RE = /^[0-9a-f]{8,}$/i;
 const SKELETON_COUNT = 12;
 
 // Orden fijo para mostrar en el dropdown (el backend devuelve los facets
-// ordenados alfabeticamente por valor, no por relevancia).
-const GAME_TYPE_ORDER = ["oficial", "hack", "homebrew", "prototipo", "sin_licencia", "demo"];
-const SET_TYPE_ORDER = ["principal", "subset"];
-const GAME_TYPE_LABEL_KEY: Record<string, "filters.gameTypeOficial" | "filters.gameTypeHack" | "filters.gameTypeHomebrew" | "filters.gameTypePrototipo" | "filters.gameTypeSinLicencia" | "filters.gameTypeDemo"> = {
-  oficial: "filters.gameTypeOficial",
-  hack: "filters.gameTypeHack",
-  homebrew: "filters.gameTypeHomebrew",
-  prototipo: "filters.gameTypePrototipo",
-  sin_licencia: "filters.gameTypeSinLicencia",
-  demo: "filters.gameTypeDemo",
-};
-const SET_TYPE_LABEL_KEY: Record<string, "filters.setTypePrincipal" | "filters.setTypeSubset"> = {
-  principal: "filters.setTypePrincipal",
-  subset: "filters.setTypeSubset",
-};
+// ordenados alfabeticamente por valor, no por relevancia), con su label y
+// su icono -- mismo patron visual que los iconos de consola, pero propios
+// ya que no hay un icono "oficial" de RA para estas categorias.
+const GAME_TYPE_CONFIG: Array<{ name: string; labelKey: Key; Icon: ComponentType<LucideProps> }> = [
+  { name: "oficial", labelKey: "filters.gameTypeOficial", Icon: GameTypeOficialIcon },
+  { name: "hack", labelKey: "filters.gameTypeHack", Icon: GameTypeHackIcon },
+  { name: "homebrew", labelKey: "filters.gameTypeHomebrew", Icon: GameTypeHomebrewIcon },
+  { name: "prototipo", labelKey: "filters.gameTypePrototipo", Icon: GameTypePrototipoIcon },
+  { name: "sin_licencia", labelKey: "filters.gameTypeSinLicencia", Icon: GameTypeSinLicenciaIcon },
+  { name: "demo", labelKey: "filters.gameTypeDemo", Icon: GameTypeDemoIcon },
+];
+const SET_TYPE_CONFIG: Array<{ name: string; labelKey: Key; Icon: ComponentType<LucideProps> }> = [
+  { name: "principal", labelKey: "filters.setTypePrincipal", Icon: SetTypePrincipalIcon },
+  { name: "subset", labelKey: "filters.setTypeSubset", Icon: SetTypeSubsetIcon },
+];
+const HAS_ACHIEVEMENTS_CONFIG: Array<{ name: string; labelKey: Key; Icon: ComponentType<LucideProps> }> = [
+  { name: "yes", labelKey: "filters.hasAchievementsYes", Icon: HasAchievementsYesIcon },
+  { name: "no", labelKey: "filters.hasAchievementsNo", Icon: HasAchievementsNoIcon },
+];
 
 function Pager({ page, totalPages, onChange }: { page: number; totalPages: number; onChange: (page: number) => void }) {
   return (
@@ -347,9 +369,10 @@ export default function GamesView() {
               label={t("filters.gameType")}
               options={[
                 { name: "", label: t("dropdown.all") },
-                ...GAME_TYPE_ORDER.map((name) => ({
+                ...GAME_TYPE_CONFIG.map(({ name, labelKey, Icon }) => ({
                   name,
-                  label: t(GAME_TYPE_LABEL_KEY[name]),
+                  label: t(labelKey),
+                  icon: <Icon size={14} />,
                   count: gameTypes.find((f) => f.name === name)?.count ?? 0,
                 })),
               ]}
@@ -364,9 +387,10 @@ export default function GamesView() {
               label={t("filters.setType")}
               options={[
                 { name: "", label: t("dropdown.all") },
-                ...SET_TYPE_ORDER.map((name) => ({
+                ...SET_TYPE_CONFIG.map(({ name, labelKey, Icon }) => ({
                   name,
-                  label: t(SET_TYPE_LABEL_KEY[name]),
+                  label: t(labelKey),
+                  icon: <Icon size={14} />,
                   count: setTypes.find((f) => f.name === name)?.count ?? 0,
                 })),
               ]}
@@ -381,8 +405,11 @@ export default function GamesView() {
               label={t("filters.hasAchievements")}
               options={[
                 { name: "", label: t("dropdown.all") },
-                { name: "yes", label: t("filters.hasAchievementsYes") },
-                { name: "no", label: t("filters.hasAchievementsNo") },
+                ...HAS_ACHIEVEMENTS_CONFIG.map(({ name, labelKey, Icon }) => ({
+                  name,
+                  label: t(labelKey),
+                  icon: <Icon size={14} />,
+                })),
               ]}
               value={hasAchievementsFilter}
               selected={hasAchievementsFilter !== ""}

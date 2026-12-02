@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { SearchIcon } from "./icons";
@@ -11,7 +12,10 @@ export interface FilterDropdownOption {
   /** Texto a mostrar; si falta, se usa `name`. */
   label?: string;
   count?: number;
+  /** Icono por imagen (ej. el icon_url de RA para consolas). */
   icon_url?: string | null;
+  /** Icono por componente (ej. lucide-react) -- para categorias sin icono propio. */
+  icon?: ReactNode;
 }
 
 export default function FilterDropdown({
@@ -88,6 +92,7 @@ export default function FilterDropdown({
           // eslint-disable-next-line @next/next/no-img-element
           <img src={selectedOption.icon_url} alt="" className="pill-icon" />
         )}
+        {selectedOption?.icon}
         {selected ? selectedOption?.label ?? value : label}
       </button>
       {open &&
@@ -131,6 +136,7 @@ export default function FilterDropdown({
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={o.icon_url} alt="" className="console-dropdown-icon" />
                     )}
+                    {o.icon}
                     {o.label ?? o.name}
                   </span>
                   {o.count != null && <span className="console-dropdown-count">{o.count}</span>}
