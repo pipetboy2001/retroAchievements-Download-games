@@ -197,29 +197,28 @@ class SegaURLGenerator(_OverrideBackedURLGenerator):
         return any(console in rom_path for console in ["Genesis-Mega Drive", "Sega CD"])
 
 
-class ArcadeURLGenerator(URLGenerator):
+class ArcadeURLGenerator(_OverrideBackedURLGenerator):
     """Generador de URLs para Arcade.
 
-    Bug encontrado (no es un problema de fuente muerta, como SNES): los
-    rom_path reales usan "arcade\\" en minúscula (ej. "arcade\\sailormn.zip"),
-    pero can_handle() comparaba contra "Arcade" con mayúscula -- ningún
-    juego de Arcade pasaba nunca por este generador, caían todos en el
-    DefaultURLGenerator (BASE_URL de v5, rotos). Y aunque entraran, BASE_URL
-    ya termina en ".../arcade/" y el rom_path también empieza con
-    "arcade/", así que sin strip quedaba duplicado
-    (".../arcade/arcade/...", también roto). Confirmado con la colección
-    real: https://archive.org/download/fbnarcade-fullnonmerged/arcade/<archivo>
-    sí funciona."""
+    La colección vieja (fbnarcade-fullnonmerged, el set FBNeo full
+    non-merged completo) quedó access-restricted-item: devuelve 401 para
+    todos, logueado o no. El reemplazo vive en
+    Data/arcade_source_override.json, apuntando al pack FBNeo del item
+    'fbneo_202305' (un único fbneo.zip con una ROM .zip por juego adentro,
+    plano: .../fbneo.zip/<set>.zip). Cubre 168 de los 505 sets del
+    catálogo; el resto sigue cayendo en el BASE_URL viejo (roto, igual que
+    antes de esto).
 
-    BASE_URL = "https://archive.org/download/fbnarcade-fullnonmerged/arcade/"
+    El rom_path ya empieza con "arcade/", así que BASE_URL no lo repite
+    (antes terminaba en ".../arcade/" y había que strippear el segmento).
+    can_handle compara en minúscula porque los rom_path reales usan
+    "arcade\\" (ej. "arcade\\sailormn.zip"), no "Arcade"."""
 
-    def generate_url(self, rom_path: str) -> str:
-        rel = _strip_first_segment_if_matches(rom_path, "arcade")
-        return self.BASE_URL + _encode_rel_path(rel)
+    BASE_URL = "https://archive.org/download/fbnarcade-fullnonmerged/"
+    OVERRIDE_FILE = "Data/arcade_source_override.json"
 
     def can_handle(self, rom_path: str) -> bool:
-        first_segment = _normalize_slashes(rom_path).split("/", 1)[0]
-        return first_segment.lower() == "arcade"
+        return _normalize_slashes(rom_path).split("/", 1)[0].lower() == "arcade"
 
 
 class WiiURLGenerator(URLGenerator):
