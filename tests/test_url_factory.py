@@ -159,11 +159,23 @@ def test_pokemon_mini_without_override_falls_back_to_dead_source():
     assert URLGeneratorFactory.generate_torrent_url(rom_path) is None
 
 
-def test_arcade_is_case_insensitive_and_strips_folder():
-    rom_path = "arcade\\sailormn.zip"
+def test_arcade_is_case_insensitive_and_falls_back_to_dead_source():
+    rom_path = "arcade\\sailormn.zip"  # no está en el pack fbneo_202305
     assert ArcadeURLGenerator().can_handle(rom_path)
     url = URLGeneratorFactory.generate_url(rom_path)
-    assert url == ArcadeURLGenerator.BASE_URL + "sailormn.zip"
+    assert url == ArcadeURLGenerator.BASE_URL + "arcade/sailormn.zip"
+
+
+def test_arcade_with_override_uses_fbneo_pack():
+    with open(ArcadeURLGenerator.OVERRIDE_FILE, encoding="utf-8") as f:
+        override = json.load(f)
+    rom_path, entry = next(iter(override.items()))
+    # El rom_path del catálogo usa "\", el override la forma normalizada.
+    assert URLGeneratorFactory.generate_url(rom_path.replace("/", "\\")) == entry["url"]
+    assert URLGeneratorFactory.generate_torrent_url(rom_path) == entry["torrent"]
+    # En Arcade el hash de RA es el MD5 del nombre del set (rc_hash_arcade),
+    # así que el archivo apuntado tiene que llamarse igual que el rom_path.
+    assert entry["url"].rsplit("/", 1)[-1].lower() == rom_path.rsplit("/", 1)[-1].lower()
 
 
 def test_wii_disc_uses_filename_only():
