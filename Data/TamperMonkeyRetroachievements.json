@@ -67228,5 +67228,505 @@
     {
       "D934ACB23E0D9EE46D2A050146B876B0": "Atari Jaguar/Evolution - Dino Dudes/Evolution - Dino Dudes (World).j64"
     }
+  ],
+  "11954": [
+    {
+      "7AF6266CC52234B5AA339B16695F7FC4": "arcade\\1941.zip"
+    }
+  ],
+  "11958": [
+    {
+      "33A48137BD598345260024F173986B35": "arcade\\19xx.zip"
+    }
+  ],
+  "11813": [
+    {
+      "7EE7CDE16A82FE5E8615F01D75C0B642": "arcade\\3wonders.zip"
+    }
+  ],
+  "12451": [
+    {
+      "2922B7ACD0D1ECA0C927D4904638C0C1": "arcade\\airbustr.zip"
+    }
+  ],
+  "11972": [
+    {
+      "0103136B3BF5AD61E4F5187168797BCB": "arcade\\aliensyn.zip"
+    }
+  ],
+  "11973": [
+    {
+      "70E84B059C577F9523C0A25AA8046AD9": "arcade\\alphamis.zip"
+    }
+  ],
+  "14993": [
+    {
+      "7C9FB847D117531433435B68B61F91F6": "arcade\\alpine.zip"
+    }
+  ],
+  "11847": [
+    {
+      "78058AC600E032B172A7463EB13162AB": "arcade\\amidar.zip"
+    }
+  ],
+  "11977": [
+    {
+      "BA25209012C27B19870AC1182709AF40": "arcade\\anteater.zip"
+    }
+  ],
+  "11980": [
+    {
+      "C7FEB023A2A07070ACC912E39F336CEC": "arcade\\arkanoid.zip"
+    }
+  ],
+  "11985": [
+    {
+      "8121318DBBCE13FF471C91132160E998": "arcade\\astorm.zip"
+    }
+  ],
+  "15070": [
+    {
+      "0454AA97682235DF3ED1A3456BC86E62": "arcade\\athena.zip"
+    }
+  ],
+  "11989": [
+    {
+      "7E665C8CC6D9A3003CC878390E03EAA8": "arcade\\avspirit.zip"
+    }
+  ],
+  "15087": [
+    {
+      "DAE6836307C6B9DB62FD874161342689": "arcade\\badlands.zip"
+    }
+  ],
+  "15747": [
+    {
+      "B2E5B61BB96676E967906E3F790C2FF5": "arcade\\bankp.zip"
+    }
+  ],
+  "12452": [
+    {
+      "EC14BD60BF585CED03F0A611FD246164": "arcade\\baraduke.zip"
+    }
+  ],
+  "11995": [
+    {
+      "D9EA0786148CB2D437C6FF4EBB92AB3C": "arcade\\bbmanw.zip"
+    }
+  ],
+  "15039": [
+    {
+      "5095A576FC147ACCB6EC751030ACC2FC": "arcade\\berzerk.zip"
+    }
+  ],
+  "15108": [
+    {
+      "1E0AD2EC7E8C3CC595A9EC2E3762B117": "arcade\\blaster.zip"
+    }
+  ],
+  "12004": [
+    {
+      "A03F856CBADFFAA93C40579852404A30": "arcade\\bloxeed.zip"
+    }
+  ],
+  "15566": [
+    {
+      "0C36BD624045DD4055B005C08AA97A2C": "arcade\\bnzabros.zip"
+    }
+  ],
+  "12011": [
+    {
+      "89200B01515AC5483690875F00901B08": "arcade\\bombjack.zip"
+    }
+  ],
+  "12461": [
+    {
+      "CED46190EF09156DEAA2E11F7BD0E09A": "arcade\\boxyboy.zip"
+    }
+  ],
+  "12617": [
+    {
+      "E62289E5C5533840F77B6E842A93572C": "arcade\\bshark.zip"
+    }
+  ],
+  "11912": [
+    {
+      "1A06E384836545DBB4D4C20553AC9498": "arcade\\bucky.zip"
+    }
+  ],
+  "15079": [
+    {
+      "9E742AF1997432E8C775C561F23655FC": "arcade\\bwidow.zip"
+    }
+  ],
+  "15018": [
+    {
+      "F259BE1F4AB164A9181D5C36166AF0C8": "arcade\\bzone.zip"
+    }
+  ],
+  "13251": [
+    {
+      "428A170ECAFC811D605DF7A9740B3018": "arcade\\captavenu.zip"
+    }
+  ],
+  "11883": [
+    {
+      "30E74CE9AB4F90150919617C227C779B": "arcade\\cninja.zip"
+    }
+  ],
+  "15762": [
+    {
+      "443FD8C93D17446BAD49472AF0E22DC3": "arcade\\congo.zip"
+    }
+  ],
+  "13613": [
+    {
+      "B500065C31D6CDD7717940453A76E6B6": "arcade\\contcirc.zip"
+    }
+  ],
+  "12075": [
+    {
+      "90A624F1F9653941EBA3B8589F75C041": "arcade\\darius.zip"
+    }
+  ],
+  "12076": [
+    {
+      "0BCF46BB45CE206DD7FB32FB8FC400A5": "arcade\\dariusg.zip"
+    }
+  ],
+  "12085": [
+    {
+      "3CB6A88957D06C3CB9737132AD3C2ACA": "arcade\\deadconx.zip"
+    }
+  ],
+  "12092": [
+    {
+      "41A0650143C8ECB5A8DC5B2EF2938E00": "arcade\\digdug2.zip"
+    }
+  ],
+  "12097": [
+    {
+      "4937334230C9928783DDA56CA4F5C00E": "arcade\\docastle.zip"
+    }
+  ],
+  "11898": [
+    {
+      "26D362B97C82EF1C1AA9E56C6AC0E479": "arcade\\ecofghtr.zip"
+    }
+  ],
+  "15062": [
+    {
+      "59249C4410F9F8B9DDB61000A38D13C6": "arcade\\elevator.zip"
+    }
+  ],
+  "13859": [
+    {
+      "D60D1EDFDD181B16CE6D2DEE4F9E214F": "arcade\\espgal.zip"
+    }
+  ],
+  "13284": [
+    {
+      "CECFE940A0BA0B7BD6CBB7433BEAFFC8": "arcade\\fghthist.zip"
+    }
+  ],
+  "12611": [
+    {
+      "D017020969FAC0EE115087816C18C788": "arcade\\gaiden.zip"
+    }
+  ],
+  "12140": [
+    {
+      "372EC6BF0D3EE67B7BB9578DFF9FF044": "arcade\\galaga88.zip"
+    }
+  ],
+  "12077": [
+    {
+      "F9328B039873C877F41042257086A9D1": "arcade\\gatedoom.zip"
+    }
+  ],
+  "12151": [
+    {
+      "399FB23C18671A045F49AEF80B8385C3": "arcade\\gigawing.zip"
+    }
+  ],
+  "29663": [
+    {
+      "B0824F3DB08C9C51435448ACCE4A0A18": "arcade\\gladiatr.zip"
+    }
+  ],
+  "12153": [
+    {
+      "5B7F2BE0359B0770EB844E6518769A68": "arcade\\gloc.zip"
+    }
+  ],
+  "15080": [
+    {
+      "66290536A3C25585763D26DBEE36AD8F": "arcade\\gravitar.zip"
+    }
+  ],
+  "13588": [
+    {
+      "BAC7D1AC90DE58D5AFC9D76026F16EAF": "arcade\\gunlock.zip"
+    }
+  ],
+  "12177": [
+    {
+      "BF0BD183A0A6474DBB1488EF0A2C98E9": "arcade\\hbarrel.zip"
+    }
+  ],
+  "12472": [
+    {
+      "1B95D8777759AFFF9BAD193026DF7030": "arcade\\hopmappy.zip"
+    }
+  ],
+  "11869": [
+    {
+      "F9F78F8432452A24447903CB07884316": "arcade\\inthunt.zip"
+    }
+  ],
+  "15026": [
+    {
+      "9B17D9B51D0D090939CA6FF11C7D8C1B": "arcade\\jedi.zip"
+    }
+  ],
+  "11817": [
+    {
+      "F5F66E2DAD4D99670DA708A39AE3459C": "arcade\\jojoba.zip"
+    }
+  ],
+  "12191": [
+    {
+      "BFB15E976E21C08502545E7B7A42256C": "arcade\\jrpacman.zip"
+    }
+  ],
+  "14890": [
+    {
+      "A9E888A7A1585F349FFD77CC99BB2996": "arcade\\kov.zip"
+    }
+  ],
+  "14893": [
+    {
+      "87CA6AE89B1FB54735DA2A19DB96EA78": "arcade\\kov2.zip"
+    }
+  ],
+  "12199": [
+    {
+      "7EEF7295C50D70615433858746056BCA": "arcade\\ladybug.zip"
+    }
+  ],
+  "12297": [
+    {
+      "A8F7667EF18AC0F8D206FAA6BDD52CD6": "arcade\\liquidk.zip"
+    }
+  ],
+  "12299": [
+    {
+      "5224CD08B735887698120B0A086014C1": "arcade\\mappy.zip"
+    }
+  ],
+  "15106": [
+    {
+      "0A5D972E65CFA114EECDEAD24A8B0644": "arcade\\matmania.zip"
+    }
+  ],
+  "12304": [
+    {
+      "424FEF162065778E0B75E20769A34856": "arcade\\metalb.zip"
+    }
+  ],
+  "15016": [
+    {
+      "21F9168BCE854AD413FE0DC883995DF3": "arcade\\milliped.zip"
+    }
+  ],
+  "12306": [
+    {
+      "4FF5D1D03E562385D46962DC4D501E4A": "arcade\\mmaze.zip"
+    }
+  ],
+  "12220": [
+    {
+      "C1DC271028E86C212584B3A0510B3157": "arcade\\msword.zip"
+    }
+  ],
+  "15674": [
+    {
+      "7F9D5004C906AEFCFDD840C3A28934C0": "arcade\\mystwarr.zip"
+    }
+  ],
+  "12327": [
+    {
+      "4736176283CD0C7428727BA545E7BE6B": "arcade\\nrallyx.zip"
+    }
+  ],
+  "12675": [
+    {
+      "2F18128B8D3ADC968B0F993968175EFD": "arcade\\opwolf.zip"
+    }
+  ],
+  "11873": [
+    {
+      "FBD2C46EEE483945592EF763041CBD39": "arcade\\outzone.zip"
+    }
+  ],
+  "12193": [
+    {
+      "88F75C681D985805B3D2C500F21F6DB2": "arcade\\pacland.zip"
+    }
+  ],
+  "12222": [
+    {
+      "3A610E07DC157ECF7A784AA10DC27524": "arcade\\pang3.zip"
+    }
+  ],
+  "11914": [
+    {
+      "7CDB5EFE98F456512DF2E90DE54AC85E": "arcade\\pengo.zip"
+    }
+  ],
+  "12482": [
+    {
+      "A2F8D5378116D3C5F8108EF96B864002": "arcade\\phozon.zip"
+    }
+  ],
+  "13791": [
+    {
+      "17DE5EC2342B3018C892A13E3CB37660": "arcade\\plegends.zip"
+    }
+  ],
+  "12341": [
+    {
+      "9F5C99C44C69A3610465B0D6517E7975": "arcade\\powerins.zip"
+    }
+  ],
+  "12350": [
+    {
+      "EF85A049D9F4CB0E23A26A95C1E284F3": "arcade\\pwrinst2.zip"
+    }
+  ],
+  "15158": [
+    {
+      "1A8DBA0E84B07D9100B47B280923F8B1": "arcade\\qix.zip"
+    }
+  ],
+  "15140": [
+    {
+      "58477CBECBA217743C16473B3DB1C001": "arcade\\raiden.zip"
+    }
+  ],
+  "12860": [
+    {
+      "6E9DC186824CBAE962338CFB6F751D83": "arcade\\raiden2.zip"
+    }
+  ],
+  "12360": [
+    {
+      "B28D81FD5C81AB464843FED52834691B": "arcade\\rastan.zip"
+    }
+  ],
+  "12774": [
+    {
+      "DCA1E1BBF2DD8825021EA8264F8B136B": "arcade\\redearth.zip"
+    }
+  ],
+  "3924": [
+    {
+      "3DB5384DEF2DA89AE6FF0642E79D51DC": "arcade\\retofinv.zip"
+    }
+  ],
+  "12227": [
+    {
+      "8C3AA38F1A711497CA884B310CD2C90C": "arcade\\ringdest.zip"
+    }
+  ],
+  "15565": [
+    {
+      "5BD89E3945DCD7212C5E1682F32D3159": "arcade\\ringking.zip"
+    }
+  ],
+  "12365": [
+    {
+      "A8A5D7EF0ADBE978A3B1179EF6D0533B": "arcade\\roadf.zip"
+    }
+  ],
+  "12374": [
+    {
+      "8576400C31FE99F3BE5B7AC2E02A828D": "arcade\\rthunder.zip"
+    }
+  ],
+  "12239": [
+    {
+      "110196A9E2732D9088959EF2E59FBA1C": "arcade\\sbbros.zip"
+    }
+  ],
+  "15160": [
+    {
+      "78AB5F405B8C5F733036301FE75B7684": "arcade\\sdungeon.zip"
+    }
+  ],
+  "12407": [
+    {
+      "3548F065B58393D52A24761EE87937BF": "arcade\\sharrier.zip"
+    }
+  ],
+  "29682": [
+    {
+      "474F55E11BD7930E9213472EB2396CFD": "arcade\\smashtv.zip"
+    }
+  ],
+  "12236": [
+    {
+      "209CE030A7F237FB382D0E0F33B1A7BD": "arcade\\snowbros.zip"
+    }
+  ],
+  "12509": [
+    {
+      "174B64B3AAF1967325BFB76D768108E1": "arcade\\thundfox.zip"
+    }
+  ],
+  "15004": [
+    {
+      "F22152AFEC12017F351F1CB7A6285863": "arcade\\timber.zip"
+    }
+  ],
+  "11902": [
+    {
+      "712417F8D15C9CEBD3F2FD22A99ABA84": "arcade\\timeplt.zip"
+    }
+  ],
+  "30748": [
+    {
+      "CCC1B6FF901B20B877D58B838D150EEE": "arcade\\tkdensho.zip"
+    }
+  ],
+  "11857": [
+    {
+      "C3593542999F3C2787D8D7AA3D8CA6BD": "arcade\\triothep.zip"
+    }
+  ],
+  "11850": [
+    {
+      "0BA3C3D737C1D354AD291410CE4B9E2F": "arcade\\tumblep.zip"
+    }
+  ],
+  "12420": [
+    {
+      "DF6C9CF116BF3709501BBC19829DE43C": "arcade\\uopoko.zip"
+    }
+  ],
+  "15209": [
+    {
+      "587BB16B7AE57A697C5381B20253E80A": "arcade\\vanguard.zip"
+    }
+  ],
+  "12246": [
+    {
+      "653A65CF189F34C5B0F3822BFB5DD35A": "arcade\\vsav2.zip"
+    }
+  ],
+  "13384": [
+    {
+      "8ADAEBB87BD876848C7AA46875244E4D": "arcade\\zombraid.zip"
+    }
   ]
 }
