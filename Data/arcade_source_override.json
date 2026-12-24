@@ -1,4 +1,8 @@
 {
+  "arcade/1941.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/1941.zip"
+  },
   "arcade/1942.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/1942.zip"
@@ -7,9 +11,21 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/1943.zip"
   },
+  "arcade/19xx.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/19xx.zip"
+  },
+  "arcade/3wonders.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/3wonders.zip"
+  },
   "arcade/64street.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/64street.zip"
+  },
+  "arcade/airbustr.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/airbustr.zip"
   },
   "arcade/alcon.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -19,9 +35,33 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/aliens.zip"
   },
+  "arcade/aliensyn.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/aliensyn.zip"
+  },
+  "arcade/alphamis.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/alphamis.zip"
+  },
+  "arcade/alpine.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/alpine.zip"
+  },
   "arcade/altbeast.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/altbeast.zip"
+  },
+  "arcade/amidar.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/amidar.zip"
+  },
+  "arcade/anteater.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/anteater.zip"
+  },
+  "arcade/arkanoid.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/arkanoid.zip"
   },
   "arcade/asterix.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -31,17 +71,41 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/asteroid.zip"
   },
+  "arcade/astorm.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/astorm.zip"
+  },
   "arcade/asurabld.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/asurabld.zip"
+  },
+  "arcade/athena.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/athena.zip"
   },
   "arcade/aurail.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/aurail.zip"
   },
+  "arcade/avspirit.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/avspirit.zip"
+  },
   "arcade/baddudes.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/baddudes.zip"
+  },
+  "arcade/badlands.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/badlands.zip"
+  },
+  "arcade/bankp.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bankp.zip"
+  },
+  "arcade/baraduke.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/baraduke.zip"
   },
   "arcade/batcir.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -51,13 +115,25 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/batman.zip"
   },
+  "arcade/bbmanw.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bbmanw.zip"
+  },
   "arcade/bbros.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bbros.zip"
   },
+  "arcade/berzerk.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/berzerk.zip"
+  },
   "arcade/bgaregga.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bgaregga.zip"
+  },
+  "arcade/blaster.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/blaster.zip"
   },
   "arcade/blktiger.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -67,6 +143,10 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bloodbro.zip"
   },
+  "arcade/bloxeed.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bloxeed.zip"
+  },
   "arcade/blswhstl.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/blswhstl.zip"
@@ -74,6 +154,22 @@
   "arcade/bmaster.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bmaster.zip"
+  },
+  "arcade/bnzabros.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bnzabros.zip"
+  },
+  "arcade/bombjack.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bombjack.zip"
+  },
+  "arcade/boxyboy.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/boxyboy.zip"
+  },
+  "arcade/bshark.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bshark.zip"
   },
   "arcade/btime.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -87,9 +183,25 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bubbles.zip"
   },
+  "arcade/bucky.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bucky.zip"
+  },
+  "arcade/bwidow.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bwidow.zip"
+  },
+  "arcade/bzone.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/bzone.zip"
+  },
   "arcade/cabal.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/cabal.zip"
+  },
+  "arcade/captavenu.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/captavenu.zip"
   },
   "arcade/captcomm.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -103,6 +215,18 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/cleopatr.zip"
   },
+  "arcade/cninja.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/cninja.zip"
+  },
+  "arcade/congo.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/congo.zip"
+  },
+  "arcade/contcirc.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/contcirc.zip"
+  },
   "arcade/contra.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/contra.zip"
@@ -115,6 +239,14 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/crimec.zip"
   },
+  "arcade/darius.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/darius.zip"
+  },
+  "arcade/dariusg.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/dariusg.zip"
+  },
   "arcade/dbreed.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/dbreed.zip"
@@ -123,6 +255,10 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/dbz.zip"
   },
+  "arcade/deadconx.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/deadconx.zip"
+  },
   "arcade/defender.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/defender.zip"
@@ -130,6 +266,10 @@
   "arcade/digdug.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/digdug.zip"
+  },
+  "arcade/digdug2.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/digdug2.zip"
   },
   "arcade/dino.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -151,6 +291,10 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/dmnfrnt.zip"
   },
+  "arcade/docastle.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/docastle.zip"
+  },
   "arcade/donpachi.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/donpachi.zip"
@@ -159,9 +303,21 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/dynagear.zip"
   },
+  "arcade/ecofghtr.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/ecofghtr.zip"
+  },
+  "arcade/elevator.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/elevator.zip"
+  },
   "arcade/elvactr.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/elvactr.zip"
+  },
+  "arcade/espgal.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/espgal.zip"
   },
   "arcade/esprade.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -171,6 +327,10 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/ffight.zip"
   },
+  "arcade/fghthist.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/fghthist.zip"
+  },
   "arcade/frogger.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/frogger.zip"
@@ -179,13 +339,25 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gaia.zip"
   },
+  "arcade/gaiden.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gaiden.zip"
+  },
   "arcade/galaga.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/galaga.zip"
   },
+  "arcade/galaga88.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/galaga88.zip"
+  },
   "arcade/galaxian.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/galaxian.zip"
+  },
+  "arcade/gatedoom.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gatedoom.zip"
   },
   "arcade/gblchmp.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -203,9 +375,21 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/ghouls.zip"
   },
+  "arcade/gigawing.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gigawing.zip"
+  },
   "arcade/gijoe.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gijoe.zip"
+  },
+  "arcade/gladiatr.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gladiatr.zip"
+  },
+  "arcade/gloc.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gloc.zip"
   },
   "arcade/gnbarich.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -219,6 +403,10 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/goldnaxe.zip"
   },
+  "arcade/gravitar.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gravitar.zip"
+  },
   "arcade/gunbird.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gunbird.zip"
@@ -227,6 +415,10 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gunforc2.zip"
   },
+  "arcade/gunlock.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gunlock.zip"
+  },
   "arcade/gyruss.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/gyruss.zip"
@@ -234,6 +426,10 @@
   "arcade/hangon.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/hangon.zip"
+  },
+  "arcade/hbarrel.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/hbarrel.zip"
   },
   "arcade/hcastle.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -251,21 +447,41 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/hook.zip"
   },
+  "arcade/hopmappy.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/hopmappy.zip"
+  },
   "arcade/hsf2.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/hsf2.zip"
+  },
+  "arcade/inthunt.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/inthunt.zip"
   },
   "arcade/invaders.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/invaders.zip"
   },
+  "arcade/jedi.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/jedi.zip"
+  },
   "arcade/jojo.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/jojo.zip"
   },
+  "arcade/jojoba.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/jojoba.zip"
+  },
   "arcade/joust.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/joust.zip"
+  },
+  "arcade/jrpacman.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/jrpacman.zip"
   },
   "arcade/ket.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -279,17 +495,41 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/kod.zip"
   },
+  "arcade/kov.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/kov.zip"
+  },
+  "arcade/kov2.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/kov2.zip"
+  },
   "arcade/krull.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/krull.zip"
+  },
+  "arcade/ladybug.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/ladybug.zip"
+  },
+  "arcade/liquidk.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/liquidk.zip"
   },
   "arcade/locomotn.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/locomotn.zip"
   },
+  "arcade/mappy.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/mappy.zip"
+  },
   "arcade/mario.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/mario.zip"
+  },
+  "arcade/matmania.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/matmania.zip"
   },
   "arcade/megaman.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -299,9 +539,17 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/megaman2.zip"
   },
+  "arcade/metalb.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/metalb.zip"
+  },
   "arcade/mikie.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/mikie.zip"
+  },
+  "arcade/milliped.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/milliped.zip"
   },
   "arcade/mk.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -318,6 +566,10 @@
   "arcade/mmatrix.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/mmatrix.zip"
+  },
+  "arcade/mmaze.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/mmaze.zip"
   },
   "arcade/moomesa.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -367,6 +619,10 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/mspacman.zip"
   },
+  "arcade/msword.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/msword.zip"
+  },
   "arcade/mvscu.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/mvscu.zip"
@@ -374,6 +630,10 @@
   "arcade/mwalk.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/mwalk.zip"
+  },
+  "arcade/mystwarr.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/mystwarr.zip"
   },
   "arcade/nbbatman.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -391,6 +651,14 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/nitedrvr.zip"
   },
+  "arcade/nrallyx.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/nrallyx.zip"
+  },
+  "arcade/opwolf.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/opwolf.zip"
+  },
   "arcade/osman.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/osman.zip"
@@ -398,6 +666,14 @@
   "arcade/outrun.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/outrun.zip"
+  },
+  "arcade/outzone.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/outzone.zip"
+  },
+  "arcade/pacland.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/pacland.zip"
   },
   "arcade/pacman.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -411,13 +687,29 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/pacnpal.zip"
   },
+  "arcade/pang3.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/pang3.zip"
+  },
+  "arcade/pengo.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/pengo.zip"
+  },
   "arcade/phoenix.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/phoenix.zip"
   },
+  "arcade/phozon.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/phozon.zip"
+  },
   "arcade/pkunwar.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/pkunwar.zip"
+  },
+  "arcade/plegends.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/plegends.zip"
   },
   "arcade/plotting.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -430,6 +722,10 @@
   "arcade/popeye.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/popeye.zip"
+  },
+  "arcade/powerins.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/powerins.zip"
   },
   "arcade/prehisle.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -451,6 +747,10 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/punisher.zip"
   },
+  "arcade/pwrinst2.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/pwrinst2.zip"
+  },
   "arcade/qad.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/qad.zip"
@@ -458,6 +758,18 @@
   "arcade/qbert.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/qbert.zip"
+  },
+  "arcade/qix.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/qix.zip"
+  },
+  "arcade/raiden.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/raiden.zip"
+  },
+  "arcade/raiden2.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/raiden2.zip"
   },
   "arcade/rallyx.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -467,13 +779,41 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/rambo3u.zip"
   },
+  "arcade/rastan.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/rastan.zip"
+  },
+  "arcade/redearth.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/redearth.zip"
+  },
+  "arcade/retofinv.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/retofinv.zip"
+  },
+  "arcade/ringdest.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/ringdest.zip"
+  },
+  "arcade/ringking.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/ringking.zip"
+  },
   "arcade/riotcity.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/riotcity.zip"
   },
+  "arcade/roadf.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/roadf.zip"
+  },
   "arcade/robocop.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/robocop.zip"
+  },
+  "arcade/rthunder.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/rthunder.zip"
   },
   "arcade/rushatck.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -491,9 +831,17 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/sailormnu.zip"
   },
+  "arcade/sbbros.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/sbbros.zip"
+  },
   "arcade/scontra.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/scontra.zip"
+  },
+  "arcade/sdungeon.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/sdungeon.zip"
   },
   "arcade/sf.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -531,6 +879,10 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/sgemf.zip"
   },
+  "arcade/sharrier.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/sharrier.zip"
+  },
   "arcade/shinobi.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/shinobi.zip"
@@ -546,6 +898,14 @@
   "arcade/slyspy.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/slyspy.zip"
+  },
+  "arcade/smashtv.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/smashtv.zip"
+  },
+  "arcade/snowbros.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/snowbros.zip"
   },
   "arcade/solrwarr.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -619,6 +979,22 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/tgm2p.zip"
   },
+  "arcade/thundfox.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/thundfox.zip"
+  },
+  "arcade/timber.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/timber.zip"
+  },
+  "arcade/timeplt.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/timeplt.zip"
+  },
+  "arcade/tkdensho.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/tkdensho.zip"
+  },
   "arcade/tmnt22pu.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/tmnt22pu.zip"
@@ -635,6 +1011,14 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/toki.zip"
   },
+  "arcade/triothep.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/triothep.zip"
+  },
+  "arcade/tumblep.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/tumblep.zip"
+  },
   "arcade/umk3.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/umk3.zip"
@@ -643,6 +1027,14 @@
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/unsquad.zip"
   },
+  "arcade/uopoko.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/uopoko.zip"
+  },
+  "arcade/vanguard.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/vanguard.zip"
+  },
   "arcade/vhunt2.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/vhunt2.zip"
@@ -650,6 +1042,10 @@
   "arcade/vigilant.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/vigilant.zip"
+  },
+  "arcade/vsav2.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/vsav2.zip"
   },
   "arcade/vsavu.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
@@ -670,5 +1066,9 @@
   "arcade/xybots.zip": {
     "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
     "url": "https://archive.org/download/fbneo_202305/fbneo.zip/xybots.zip"
+  },
+  "arcade/zombraid.zip": {
+    "torrent": "https://archive.org/download/fbneo_202305/fbneo_202305_archive.torrent",
+    "url": "https://archive.org/download/fbneo_202305/fbneo.zip/zombraid.zip"
   }
 }
