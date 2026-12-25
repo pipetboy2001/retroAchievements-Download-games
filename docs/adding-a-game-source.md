@@ -72,6 +72,18 @@ curl -s "https://archive.org/download/<item>/<outer>.zip/" | grep -o '<outer>\.z
 
 The inner path goes after a **literal** `/` (`.../fbneo.zip/pacman.zip`); `%2F` there gives a 404. Inside that path, `%2F` separates folders of the inner zip (see `DSiOctober2025URLGenerator`). A file the zip doesn't contain answers **503**, not 404 — don't read that as "archive.org is down".
 
+That 503 is also why the weekly health check can go green over thousands of dead links: `download_url_failure` used to count only 404/410 as broken, so every URL into a reorganized zip looked alive. It now counts a **persistent** 503 as broken (a transient rate-limit 503 recovers on retry, so it's still tolerated) — see `tests/test_link_checker.py`.
+
+### A live item can reorganize under you
+
+The override stores the **final URL**, so if the item re-uploads its zip with a different internal layout, every URL into it dies at once and nothing in the repo notices. That's what happened to `retroachievements-roms` (one 5.7 GB zip backing 16 consoles): its files moved from the zip root into per-console folders (`gb/`, `gbc/`, `snes/`, `sfc/`, `megadrive/`, …) and all 3586 entries started answering 503.
+
+If you have to remap an item like that, don't trust the name alone where it can be ambiguous:
+
+- Scope the candidate folders to the console of each override file (`snes` → `snes/` + `sfc/`, `nes` → `nes/` + `famicom/`, `genesis` → `megadrive/`, …).
+- When the same filename exists in two folders of the same console, **hash it**. Mostly they're byte-identical duplicates, but not always: `sfc/Front Mission.smc` and `snes/Front Mission.smc` are different dumps (V1.1 and the V1.0 English patch) matching two different catalog entries, so picking "the main folder" for both would have silently broken one.
+- Expect a few entries the listing shows but archive.org cannot serve (consistent 503 across retries, not a rate-limit). In `retroachievements-roms` these are 40 files whose name contains ` | ` — the listing drops the character and no spelling we tried resolves them. HEAD-check that group before writing it to the override instead of trusting the listing.
+
 ## Step 3: add to the dataset
 
 `Data/TamperMonkeyRetroachievements.json` format: `{ "<GameID>": [ { "<UPPERCASE_HASH>": "<rom_path>" } ] }`. The `rom_path` is free-form (it's not a URL yet), but follow the convention: `"<Console>/<Game folder>/<original filename>"`. The root folder (`<Console>`) is what `get_console_from_rom_path` (`src/core/rom_info.py`) uses to group/display the console — if it's a new name, make sure it works well (the fallback capitalizes space-separated words; a single squashed word like `wiiware` needs an explicit alias in `rom_info.py`'s `aliases` dict, same as we added `'wiiware': 'WiiWare'`).
