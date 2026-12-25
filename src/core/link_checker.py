@@ -34,6 +34,14 @@ def download_url_failure(url: str, retries: int = 2) -> Optional[str]:
     en el navegador (ver FAQ del proyecto) - eso NO significa que el link
     este roto, asi que solo 404/410 (confirmado no existe) cuentan como tal.
 
+    Un archivo que no existe DENTRO de un zip (las URLs
+    .../<item>/<zip>.zip/<interno>, que resuelven via view_archive.php) no da
+    404: da 503. Por eso el 503 tambien cuenta como roto, pero recien despues
+    de agotar los reintentos -- el 503 transitorio por rate-limit se
+    recupera al reintentar, el del archivo inexistente no (sin esto, las
+    3586 URLs que quedaron apuntando a la raiz del zip de
+    'retroachievements-roms' pasaron el chequeo semanal en verde).
+
     Reintenta ante error de red (timeout/conexion): un chequeo masivo de
     ~40 consolas en pocos minutos (scripts/check_sources_health.py) puede
     pegarle a un rate-limit transitorio de archive.org y marcar una consola
@@ -43,7 +51,12 @@ def download_url_failure(url: str, retries: int = 2) -> Optional[str]:
     for attempt in range(retries + 1):
         try:
             response = requests.head(url, timeout=10, allow_redirects=True)
-            return str(response.status_code) if response.status_code in (404, 410) else None
+            if response.status_code in (404, 410):
+                return str(response.status_code)
+            if response.status_code != 503:
+                return None
+            if attempt == retries:
+                return "503"
         except requests.RequestException as e:
             if attempt == retries:
                 return type(e).__name__
@@ -80,5 +93,12 @@ if __name__ == "__main__":
             "Sonic%20the%20Hedgehog/Sonic%20The%20Hedgehog%20%28W%29%20%28REV00%29%20%5BT%2BRus_NewGame%5D.zip"
         )
         is True
+    )
+    # 503: archivo inexistente DENTRO de un zip (view_archive.php no da 404)
+    assert (
+        download_url_failure(
+            "https://archive.org/download/retroachievements-roms/RetroAchievements%20ROMs.zip/NoExisteEnElZip123.sfc"
+        )
+        == "503"
     )
     print("link_checker smoke check: OK")
