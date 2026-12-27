@@ -187,8 +187,12 @@ class SegaURLGenerator(_OverrideBackedURLGenerator):
     genesis-myrient.-7z', un .7z con las roms sueltas adentro, sin
     comprimir en zip) cuyos matches viven en
     Data/genesis_source_override.json (generado por sync_source.py,
-    matcheando por hash real contra RA). Lo que no tiene match sigue
-    cayendo en BASE_URL."""
+    matcheando por hash real contra RA), junto con los del set No-Intro
+    del item 'sega-mega-drive-genesis-20210106-213105' (un .rar que
+    archive.org sí indexa: .../<set>.rar/ROMs%2F<juego>.zip, un .md por
+    zip; matcheados por el MD5 que trae su propio .dat No-Intro). Entre
+    las dos fuentes cubre 942 de los 1131 paths del catálogo; lo que no
+    tiene match sigue cayendo en BASE_URL."""
 
     BASE_URL = "https://archive.org/download/retroachievements_collection_v5/"
     OVERRIDE_FILE = "Data/genesis_source_override.json"
@@ -205,9 +209,11 @@ class ArcadeURLGenerator(_OverrideBackedURLGenerator):
     todos, logueado o no. El reemplazo vive en
     Data/arcade_source_override.json, apuntando al pack FBNeo del item
     'fbneo_202305' (un único fbneo.zip con una ROM .zip por juego adentro,
-    plano: .../fbneo.zip/<set>.zip). Cubre 168 de los 505 sets del
-    catálogo; el resto sigue cayendo en el BASE_URL viejo (roto, igual que
-    antes de esto).
+    plano: .../fbneo.zip/<set>.zip), más los items sueltos del Internet
+    Archive 'arcade_<set>' (uno por juego, .../arcade_<set>/<set>.zip) para
+    los sets que el pack FBNeo no trae. Entre las dos fuentes cubre 384 de
+    los 605 sets del catálogo; el resto sigue cayendo en el BASE_URL viejo
+    (roto, igual que antes de esto).
 
     El rom_path ya empieza con "arcade/", así que BASE_URL no lo repite
     (antes terminaba en ".../arcade/" y había que strippear el segmento).
