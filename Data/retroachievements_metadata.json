@@ -8008,7 +8008,7 @@
       "id": 2203,
       "title": "Astro Boy: Omega Factor",
       "image_icon": "https://media.retroachievements.org/Images/049845.png",
-      "achievements": 66
+      "achievements": 44
     },
     "2206": {
       "id": 2206,
@@ -22804,7 +22804,7 @@
       "id": 10340,
       "title": "~Hack~ Sonic the Hedgehog 2 XL",
       "image_icon": "https://media.retroachievements.org/Images/092254.png",
-      "achievements": 33
+      "achievements": 32
     },
     "10347": {
       "id": 10347,
@@ -25018,7 +25018,7 @@
       "id": 11369,
       "title": "Koudelka",
       "image_icon": "https://media.retroachievements.org/Images/177051.png",
-      "achievements": 110
+      "achievements": 109
     },
     "11370": {
       "id": 11370,
@@ -50871,7 +50871,7 @@
     "38303": {
       "id": 28809,
       "title": "Pikmin [Subset - 6 Day Challenge]",
-      "image_icon": "https://media.retroachievements.org/Images/098338.png",
+      "image_icon": "https://media.retroachievements.org/Images/177130.png",
       "achievements": 6
     },
     "38304": {
@@ -64318,7 +64318,7 @@
       "id": 4415,
       "title": "Risk",
       "image_icon": "https://media.retroachievements.org/Images/177021.png",
-      "achievements": 0
+      "achievements": 23
     },
     "8651": {
       "id": 8651,
@@ -75149,6 +75149,66 @@
       "title": "Zombie Raid",
       "image_icon": "https://media.retroachievements.org/Images/106437.png",
       "achievements": 23
+    },
+    "27463": {
+      "id": 27463,
+      "title": "Animal Crossing Calculator",
+      "image_icon": "https://media.retroachievements.org/Images/107678.png",
+      "achievements": 6
+    },
+    "22372": {
+      "id": 22372,
+      "title": "Bomberman Blitz",
+      "image_icon": "https://media.retroachievements.org/Images/170246.png",
+      "achievements": 40
+    },
+    "22436": {
+      "id": 22436,
+      "title": "Game & Watch: Mario's Cement Factory",
+      "image_icon": "https://media.retroachievements.org/Images/150904.png",
+      "achievements": 14
+    },
+    "26328": {
+      "id": 26328,
+      "title": "Game & Watch: Judge",
+      "image_icon": "https://media.retroachievements.org/Images/150903.png",
+      "achievements": 0
+    },
+    "27714": {
+      "id": 27714,
+      "title": "Pucca: Noodle Rush",
+      "image_icon": "https://media.retroachievements.org/Images/121426.png",
+      "achievements": 0
+    },
+    "22457": {
+      "id": 22457,
+      "title": "Animal Crossing Clock",
+      "image_icon": "https://media.retroachievements.org/Images/107675.png",
+      "achievements": 6
+    },
+    "22349": {
+      "id": 22349,
+      "title": "Bird & Beans",
+      "image_icon": "https://media.retroachievements.org/Images/113078.png",
+      "achievements": 19
+    },
+    "27674": {
+      "id": 27674,
+      "title": "Date or Ditch",
+      "image_icon": "https://media.retroachievements.org/Images/147989.png",
+      "achievements": 9
+    },
+    "26700": {
+      "id": 26700,
+      "title": "GO Series: Picdun",
+      "image_icon": "https://media.retroachievements.org/Images/088238.png",
+      "achievements": 41
+    },
+    "26490": {
+      "id": 26490,
+      "title": "X-Scape",
+      "image_icon": "https://media.retroachievements.org/Images/173027.png",
+      "achievements": 35
     }
   },
   "recognized_hashes": [
@@ -80358,6 +80418,7 @@
     "188C6E54F1676A2C3A7C133F901571B2",
     "188E4A01BF62230B7B50EAEB9355BD42",
     "188FBDD593E978648A6AB6484DBA2313",
+    "188FE16A5F28B532EDA78DF98EE29E1B",
     "1891782030C2583075CE593167EC46C3",
     "189291B5998FE8127D917CFCFE2A315F",
     "18929912972F945DFFDB21EF5EE7C8B1",
@@ -84483,6 +84544,7 @@
     "2C4EB17844E1748FAA11897433258EF3",
     "2C4F35778C7226769F722D52FAD20707",
     "2C4F8D4B0543595DD96980AFEB0C999B",
+    "2C5072382D3C3C71F1343882AB69F306",
     "2C51B55DFB7F3B36A2790526C184D6DF",
     "2C5221FBCBD75A985D68451CF7FA6C8E",
     "2C549F3BF1CDBBF6138D2B4DD05D376E",
@@ -88683,6 +88745,7 @@
     "3FD580C522B2255B335DCE3C4B9CCBA3",
     "3FD9534B78A6D8C0E8F800C1FC5C651E",
     "3FDA0C02E17C83B4B71487B13780816C",
+    "3FDD8C688BB6B3AC86D3565DB0067268",
     "3FDF12C6F6E23C96DDBEE50BD9C9951E",
     "3FDFE480A8CD859FB682F32B6DA2FB5B",
     "3FE07F0B4FBB1B5B44589BC19BB64D94",
@@ -88732,6 +88795,7 @@
     "400D0C1C41EBF3D8743FF65CF7F1B3F1",
     "400D3090F58E68E3FC7D186C370C74BE",
     "400F570CAB1C9FE639091F03D3B311BB",
+    "40104F1A5DE9BB940CE90E1CFCE3EF3A",
     "4010DB3F6E840FB420DA733A151D0E58",
     "40124EA3EFA3DBFFE94BA752121375E1",
     "4013DD37E650CF5257F1D99FD09D65F4",
@@ -88768,6 +88832,7 @@
     "4034235E6377302F1B47D98846D02E63",
     "4034B90811063E75A84FFF710CDED488",
     "4038FF152A55A769FB48989448D5DD34",
+    "4039C340712681D4E3207C35EC3EC608",
     "403A456458909D96A13251EEC5758408",
     "403A612B2A7076CC87D5229CF0DA8DB2",
     "403B82BE469BFEDAF27B3392AEAC0F44",
@@ -89489,7 +89554,6 @@
     "438E4ACDE60D196BBE18CAAD536C30CA",
     "438E5496DC5DC09D0FF3693B2AEA2F96",
     "438FBA8EA440C1CAD8B0EEC0C7080664",
-    "4392C6D819E6EBDE2AAA8D0A365A5E94",
     "4394B8031E583709BC41251A6C919D2A",
     "4395885BAE84737A5AA33CE38C048E7A",
     "439735DEF5E80581B578C3381CD5CD6D",
@@ -93777,7 +93841,6 @@
     "58495BB95BD130A980821FD1E8CA38B5",
     "5849B2B748CF1A8D483E4CE5836CA9F0",
     "5849E6FC0197997F77717B7D284A342E",
-    "584E646C96D0940BCEAB96ECA0C993B0",
     "584FA297B632CFF5B54C2DEF93C0DE2F",
     "585030D462AB6DE4C79DC434141D16E2",
     "5851671AEA79961658D0E7B0BA99FC8B",
@@ -97112,6 +97175,7 @@
     "680990800E767ABF2D64A6CF8D8474D8",
     "6809C9C330DC524D6497CCD129E1A6A6",
     "680A88DD4AC0D2631ACD04C1986522EC",
+    "680C1A4D1798C3370E31EBD4789FA4F7",
     "680C8FBB0BC15C850121EF2C929DF177",
     "680CE2B0B0B10264C344354B1035EB4E",
     "680EE04AF6792C3891947B43B98EED46",
@@ -105082,7 +105146,6 @@
     "8DDEC589F72CDCF2CD4CAAFB075EC8E4",
     "8DDED14D24313C98BBEDC323F5B15FAD",
     "8DE0DAFB21A7B1B92D13E956BFCAB124",
-    "8DE2EE0B0BDBDDE16AEFEDECFB837971",
     "8DE49115D24ED05C45873291606D75D5",
     "8DE6E8B48EED3218D69478BB82429A13",
     "8DE801EC530C80F5D04C7AEB5A01D662",
@@ -109025,6 +109088,7 @@
     "A0CEAF6EBF640A48E2BF54478D2E4A63",
     "A0D064C91023F15A10A3FB05F7D95337",
     "A0D223A5554E14D523899C6958E43A39",
+    "A0D4C126FBD7AAADE365EBFEBDE2F35C",
     "A0D5FBBC77957AB53B22F566A607CF89",
     "A0D61406B88832D387C7DEF2A1C47DBE",
     "A0D99F75D93EFB648940733601127592",
@@ -115460,6 +115524,7 @@
     "BEF73FC45C449C4940C14767B0926264",
     "BEF766D43A93C2348592479CE9B5B591",
     "BEFA319919474BAE05DFCB570CC0CF31",
+    "BEFA7FECED6CE1EC2EB75723353A1F6A",
     "BEFADDF91FD98F2D4FB659DB941A9A72",
     "BEFB3ADFA119A439C15E2F6738769A3A",
     "BEFB53B3C5C12F908712D67FC1C6CF91",
@@ -115693,7 +115758,6 @@
     "C032C2BD7017FDFBBA9A105EC50F800E",
     "C033D1ECE8A927FC88AB2AA02C5E8EF8",
     "C036F17DA82EABD50DE030BB88C81EE6",
-    "C037D4F185DEF2940AD92DAEAAD75B63",
     "C038166045D0D1933E8CA1066E0612EC",
     "C0395AC699FCF067ED0E62251917F447",
     "C03A7A0DC17A1D8EBE0AC9CA66AD0EF3",
@@ -126954,6 +127018,7 @@
     "F4D468093CF7800C97F5AA8B38D03962",
     "F4D495A63794141E3BA97EC1343DC036",
     "F4D55CBCB51B2C11010B7999FD913CEC",
+    "F4D73DD51FAB73307203A3BCB0E73B27",
     "F4D75B02D052D698111C987C1C126C33",
     "F4D77375B97AE3D668A55DF805D22B73",
     "F4D844DF592B3736C1645617C5639DFB",
@@ -127028,6 +127093,7 @@
     "F52324C42ECB60AA5687482766EC1BE7",
     "F523B8886DC72EA54F639BAA25423BD6",
     "F523FDE2C64579B04692A68A21ED7073",
+    "F524CF5B6FA7A07C47CA9BE24787376D",
     "F526D0C519F5001ADB1FC7948BFBB3CE",
     "F529360275B59CF78DF74378BF6E684A",
     "F5304A62FA8E19104DDD3D51C2E69128",
@@ -128271,7 +128337,6 @@
     "FACEA584A4C4465BCB9E028C7B36A481",
     "FAD0ABC6FA1088FB6154F13C9EAF5047",
     "FAD33D8300F3AF2E1C81D74E2F37B688",
-    "FAD4DA8E17CE12F68CDF29180CDD4A90",
     "FAD69AC51C0FFD8134EB40CBA6E3CEBA",
     "FADD4DD3BF289404520E77422CB9A635",
     "FADFC081988C0B24A2D66B5134702C7E",
