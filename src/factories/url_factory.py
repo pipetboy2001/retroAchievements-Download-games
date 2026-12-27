@@ -348,8 +348,7 @@ class DSiShop202404URLGenerator(URLGenerator):
             "200pts/Animal Crossing Calculator (USA).nds"
         ),
         (
-            "Nintendo DSi/Game & Watch - Mario's Cement Factory/"
-            "Game & Watch - Mario's Cement Factory (USA, Europe).nds"
+            "Nintendo DSi/Game & Watch - Mario's Cement Factory/Game & Watch - Mario's Cement Factory (USA, Europe).nds"
         ): "200pts/Game & Watch - Mario's Cement Factory (USA, Europe).nds",
         "Nintendo DSi/Game & Watch - Judge/Game & Watch - Judge (USA, Europe).nds": (
             "200pts/Game & Watch - Judge (USA, Europe).nds"
@@ -761,9 +760,10 @@ if __name__ == "__main__":  # pragma: no cover
         "RetroAchievements%20Nintendo%20dsi%20%28October%2025%202025%29%2F"
         "Mario%20Calculator%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
     )
-    assert URLGeneratorFactory.generate_url(
-        "Nintendo DSi/Bomberman Blitz/Bomberman Blitz (USA).nds"
-    ) == "https://archive.org/download/dsi-shop_202404/DSiWare%20Roms%20Archive/500pts/Bomberman%20Blitz%20%28USA%29.nds"
+    assert (
+        URLGeneratorFactory.generate_url("Nintendo DSi/Bomberman Blitz/Bomberman Blitz (USA).nds")
+        == "https://archive.org/download/dsi-shop_202404/DSiWare%20Roms%20Archive/500pts/Bomberman%20Blitz%20%28USA%29.nds"
+    )
     assert (
         URLGeneratorFactory.generate_torrent_url("Nintendo DSi/Bomberman Blitz/Bomberman Blitz (USA).nds")
         == "https://archive.org/download/dsi-shop_202404/dsi-shop_202404_archive.torrent"
