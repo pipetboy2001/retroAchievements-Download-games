@@ -160,10 +160,10 @@ def test_pokemon_mini_without_override_falls_back_to_dead_source():
 
 
 def test_arcade_is_case_insensitive_and_falls_back_to_dead_source():
-    rom_path = "arcade\\sailormn.zip"  # no está en el pack fbneo_202305
+    rom_path = "arcade\\sonicfgt.zip"  # no está en el pack fbneo_202305
     assert ArcadeURLGenerator().can_handle(rom_path)
     url = URLGeneratorFactory.generate_url(rom_path)
-    assert url == ArcadeURLGenerator.BASE_URL + "arcade/sailormn.zip"
+    assert url == ArcadeURLGenerator.BASE_URL + "arcade/sonicfgt.zip"
 
 
 def test_arcade_with_override_uses_fbneo_pack():
@@ -232,7 +232,7 @@ ROM_PATHS_FOR_PARITY_CHECK = [
     "PlayStation 2/Fatal Frame ! Project Zero/Fatal Frame (USA).zip",
     "PlayStation 2/Fatal Frame ! Project Zero/Project Zero (E)(Undub)(Fixes)[Widescreen].zip",
     "Genesis-Mega Drive/Sonic the Hedgehog/Sonic The Hedgehog (W) (REV00) [T+Rus_NewGame].zip",
-    "arcade\\sailormn.zip",
+    "arcade\\sonicfgt.zip",
     "Wii/Animal Crossing - City Folk (USA) (En,Fr,Es).rvz",
     "WiiWare/Adventure Island - The Beginning/Adventure Island - The Beginning (USA) (WiiWare).wad",
     "GameCube/1080 Avalanche (USA).rvz",
