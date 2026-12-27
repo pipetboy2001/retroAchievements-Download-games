@@ -323,6 +323,85 @@ class DSiOctober2025URLGenerator(URLGenerator):
         return _item_torrent_url(self.ITEM)
 
 
+class DSiShop202404URLGenerator(URLGenerator):
+    """5 juegos mas de Nintendo DSi que ni la coleccion v5 ni el item de
+    octubre 2025 traen. Fuente: item 'dsi-shop_202404', con los .nds sueltos
+    bajo 'DSiWare Roms Archive/<puntos>/' (las carpetas son el precio original
+    en DSi Points, no una categoria tecnica: hay que mapear juego -> carpeta).
+    Hashes verificados con RAHasher contra GetGameList(78); de los 26 .nds del
+    item, 18 dan un hash que RA reconoce y solo estos 5 faltaban en el dataset
+    (Judge y Pucca todavia no tienen set de logros en RA, pero el hash es el que
+    RA espera: cuando salga el set la descarga ya sirve). El resto de Nintendo
+    DSi sigue cayendo donde ya caia, sin tocar."""
+
+    ITEM = "dsi-shop_202404"
+    BASE_URL = f"https://archive.org/download/{ITEM}/DSiWare%20Roms%20Archive/"
+
+    INNER_FILES = {
+        "Nintendo DSi/Animal Crossing Calculator/Animal Crossing Calculator (USA).nds": (
+            "200pts/Animal Crossing Calculator (USA).nds"
+        ),
+        (
+            "Nintendo DSi/Game & Watch - Mario's Cement Factory/"
+            "Game & Watch - Mario's Cement Factory (USA, Europe).nds"
+        ): "200pts/Game & Watch - Mario's Cement Factory (USA, Europe).nds",
+        "Nintendo DSi/Game & Watch - Judge/Game & Watch - Judge (USA, Europe).nds": (
+            "200pts/Game & Watch - Judge (USA, Europe).nds"
+        ),
+        "Nintendo DSi/Bomberman Blitz/Bomberman Blitz (USA).nds": "500pts/Bomberman Blitz (USA).nds",
+        "Nintendo DSi/Pucca - Noodle Rush/Pucca - Noodle Rush (Europe).nds": (
+            "500pts/Pucca - Noodle Rush (Europe).nds"
+        ),
+    }
+
+    def generate_url(self, rom_path: str) -> str:
+        return self.BASE_URL + _encode_rel_path(self.INNER_FILES[_normalize_slashes(rom_path)])
+
+    def can_handle(self, rom_path: str) -> bool:
+        return _normalize_slashes(rom_path) in self.INNER_FILES
+
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        return _item_torrent_url(self.ITEM)
+
+
+class DSiDigitalCollectionURLGenerator(URLGenerator):
+    """Los ultimos 5 juegos de Nintendo DSi con set de logros que faltaban
+    (ningun otro item los tenia). Fuente: item 'theentirenintendoDSidigitalcollection'
+    (1072 .zip sueltos en la raiz del item, no restringido). Hashes verificados
+    con RAHasher contra GetGameList(78); de cada juego entra solo la region cuyo
+    hash RA reconoce, las demas se descartan.
+
+    Ojo: en este set los zips de los dumps del eShop traen el contenido como un
+    unico archivo llamado '00000000' sin extension (es un SRL valido -- de ahi
+    sale el hash correcto), hay que renombrarlo a .nds para que lo cargue el
+    emulador. Picdun y X-Scape si traen el .nds con su nombre."""
+
+    ITEM = "theentirenintendoDSidigitalcollection"
+    BASE_URL = f"https://archive.org/download/{ITEM}/"
+
+    # El archivo en el item se llama igual que el ultimo segmento del rom_path.
+    ROM_PATHS = frozenset(
+        {
+            "Nintendo DSi/Animal Crossing Clock/Animal Crossing Clock (Europe, Australia) (En,Fr,De,Es,It).zip",
+            "Nintendo DSi/Bird & Beans/Bird & Beans (USA) (En,Fr,Es).zip",
+            "Nintendo DSi/Date or Ditch/Date Or Ditch (Europe, Australia).zip",
+            "Nintendo DSi/GO Series - Picdun/GO Series - Picdun (Europe) (Rev 1).zip",
+            "Nintendo DSi/GO Series - Picdun/GO Series - Picdun (USA) (Rev 1).zip",
+            "Nintendo DSi/X-Scape/X-Scape (USA).zip",
+        }
+    )
+
+    def generate_url(self, rom_path: str) -> str:
+        filename = _normalize_slashes(rom_path).rsplit("/", 1)[-1]
+        return self.BASE_URL + quote(filename, safe="")
+
+    def can_handle(self, rom_path: str) -> bool:
+        return _normalize_slashes(rom_path) in self.ROM_PATHS
+
+    def generate_torrent_url(self, rom_path: str) -> Optional[str]:
+        return _item_torrent_url(self.ITEM)
+
+
 class GameBoyAdvanceURLGenerator(_OverrideBackedURLGenerator):
     """Fuente: ver Data/gba_source_override.json (item 'retroachievements-roms',
     no restringido -- 851/851 verificados contra RA)."""
@@ -614,6 +693,8 @@ class URLGeneratorFactory:
         WiiDiscURLGenerator(),
         GameCubeURLGenerator(),
         DSiOctober2025URLGenerator(),
+        DSiShop202404URLGenerator(),
+        DSiDigitalCollectionURLGenerator(),
         N64URLGenerator(),
         PokemonMiniURLGenerator(),
         GameBoyAdvanceURLGenerator(),
@@ -674,6 +755,18 @@ if __name__ == "__main__":  # pragma: no cover
         "RetroAchievements%20Nintendo%20dsi%20%28October%2025%202025%29%2F"
         "Mario%20Calculator%20%28USA%29%20%28En%2CFr%2CEs%29.zip"
     )
+    assert URLGeneratorFactory.generate_url(
+        "Nintendo DSi/Bomberman Blitz/Bomberman Blitz (USA).nds"
+    ) == "https://archive.org/download/dsi-shop_202404/DSiWare%20Roms%20Archive/500pts/Bomberman%20Blitz%20%28USA%29.nds"
+    assert (
+        URLGeneratorFactory.generate_torrent_url("Nintendo DSi/Bomberman Blitz/Bomberman Blitz (USA).nds")
+        == "https://archive.org/download/dsi-shop_202404/dsi-shop_202404_archive.torrent"
+    )
+
+    assert URLGeneratorFactory.generate_url("Nintendo DSi/X-Scape/X-Scape (USA).zip") == (
+        "https://archive.org/download/theentirenintendoDSidigitalcollection/X-Scape%20%28USA%29.zip"
+    )
+
     # Otros rom_path de Nintendo DSi no matcheados siguen cayendo en el fallback de siempre.
     assert "retroachievements_collection_v5" in URLGeneratorFactory.generate_url(
         "Nintendo DSi/Shantae - Risky's Revenge/Shantae - Risky's Revenge (USA).zip"
